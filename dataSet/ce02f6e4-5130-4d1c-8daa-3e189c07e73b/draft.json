@@ -1,0 +1,128 @@
+{
+ "entityType": "dataSet",
+ "category": "dataSet",
+ "data": {
+  "createdAt": "2025-07-24T07:06:02.474Z",
+  "updatedAt": "2025-07-24T07:08:22.071268Z",
+  "isDeleted": false,
+  "publishedAt": "0001-01-01T00:00:00Z",
+  "testedAt": "2025-07-24T07:08:22.069Z",
+  "entityId": "ce02f6e4-5130-4d1c-8daa-3e189c07e73b",
+  "name": "TestSanity",
+  "commitId": "commit-2113200d-4225-444f-9297-c48044ccc42d",
+  "status": "tested",
+  "lastVersion": "",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-07-24 07:06:02",
+   "timeStamp": "2025-07-24T07:06:02.471481639Z"
+  },
+  "fields": {
+   "created_at": {
+ "ColumnName": "created_at",
+ "DataType": "",
+ "Order": 1,
+ "ExecutedValue": null
+},
+   "domain": {
+ "ColumnName": "domain",
+ "DataType": "string",
+ "Order": 8,
+ "ExecutedValue": "localhost:8002"
+},
+   "id": {
+ "ColumnName": "id",
+ "DataType": "numeric",
+ "Order": 9,
+ "ExecutedValue": 3
+},
+   "infra_info": {
+ "ColumnName": "infra_info",
+ "DataType": "",
+ "Order": 2,
+ "ExecutedValue": null
+},
+   "is_deleted": {
+ "ColumnName": "is_deleted",
+ "DataType": "boolean",
+ "Order": 10,
+ "ExecutedValue": false
+},
+   "metadata": {
+ "ColumnName": "metadata",
+ "DataType": "json",
+ "Order": 11,
+ "ExecutedValue": {
+  "dailyLimit": 400
+ }
+},
+   "pre_shared_key": {
+ "ColumnName": "pre_shared_key",
+ "DataType": "string",
+ "Order": 3,
+ "ExecutedValue": "3dfd0877-8daa-4ef7-8b23-bcdbf90667f4"
+},
+   "scheme": {
+ "ColumnName": "scheme",
+ "DataType": "string",
+ "Order": 4,
+ "ExecutedValue": "http"
+},
+   "secret_key": {
+ "ColumnName": "secret_key",
+ "DataType": "string",
+ "Order": 12,
+ "ExecutedValue": "82c4e580-9276-43a4-aaf5-fd83fab69e2d"
+},
+   "type": {
+ "ColumnName": "type",
+ "DataType": "string",
+ "Order": 6,
+ "ExecutedValue": "HR"
+},
+   "updated_at": {
+ "ColumnName": "updated_at",
+ "DataType": "",
+ "Order": 7,
+ "ExecutedValue": null
+},
+   "whitelist_ips": {
+ "ColumnName": "whitelist_ips",
+ "DataType": "",
+ "Order": 5,
+ "ExecutedValue": null
+}
+  },
+  "description": "",
+  "query": "select * from agent limit 5",
+  "params": {
+   
+  },
+  "version": "draft",
+  "connectorId": "9bf86f7f-3bd2-45b2-92cf-baa8e1a17ae3",
+  "isDemo": false,
+  "settings": {
+   "durationUnit": "m",
+   "rowLimit": 1000,
+   "durationValue": 5,
+   "cacheEnabled": true,
+   "timezone": "",
+   "dateFormat": "in"
+  }
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-2113200d-4225-444f-9297-c48044ccc42d",
+   "entityType": "dataSet",
+   "entityId": "ce02f6e4-5130-4d1c-8daa-3e189c07e73b",
+   "entityVersion": "draft",
+   "entityNodeId": "connector",
+   "dependencyType": "connector",
+   "dependencyId": "9bf86f7f-3bd2-45b2-92cf-baa8e1a17ae3",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-07-24T07:06:02.492898Z",
+   "updatedAt": "2025-07-24T07:08:19.193551Z"
+  }
+ ]
+}

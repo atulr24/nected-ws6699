@@ -1,0 +1,16 @@
+{
+ "entityType": "connector",
+ "category": "restAPI",
+ "data": {
+  "createdAt": "2025-04-28T13:31:16.003Z",
+  "updatedAt": "2025-04-28T13:31:51.643303Z",
+  "isDeleted": false,
+  "entityId": "78388191-934b-4baf-9371-42abefce3fee",
+  "name": "NectedStageTest",
+  "isDemo": false,
+  "category": "api",
+  "isSource": false,
+  "isAction": true,
+  "isTrigger": true
+ }
+}

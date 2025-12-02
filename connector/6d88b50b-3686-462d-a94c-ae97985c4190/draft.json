@@ -1,0 +1,16 @@
+{
+ "entityType": "connector",
+ "category": "mysql",
+ "data": {
+  "createdAt": "2025-02-13T11:08:28.006Z",
+  "updatedAt": "2025-02-13T12:27:28.695871Z",
+  "isDeleted": false,
+  "entityId": "6d88b50b-3686-462d-a94c-ae97985c4190",
+  "name": "mysql1",
+  "isDemo": false,
+  "category": "database",
+  "isSource": true,
+  "isAction": true,
+  "isTrigger": true
+ }
+}

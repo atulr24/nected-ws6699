@@ -1,0 +1,178 @@
+{
+ "entityType": "rule",
+ "category": "ruleSet",
+ "data": {
+  "createdAt": "2025-02-11T13:24:12.953Z",
+  "updatedAt": "2025-02-11T13:24:41.700516Z",
+  "isDeleted": false,
+  "testedAt": "2025-02-11T13:24:41.7Z",
+  "publishedAt": "0001-01-01T00:00:00Z",
+  "entityId": "5e9aac43-44bb-4354-87be-0110f54e3e34",
+  "name": "rs0909",
+  "commitId": "commit-3872149c-8cd4-4562-8493-4c06c325b1e1",
+  "status": "tested",
+  "lastVersion": "",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-02-11 13:24:12",
+   "timeStamp": "2025-02-11T13:24:12.953079076Z"
+  },
+  "customInput": {
+   "Age": {
+ "name": "Age",
+ "dataType": "numeric",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": 28,
+ "config": {
+  
+ },
+ "next": "",
+ "previous": "",
+ "schemaId": ""
+},
+   "Date": {
+ "name": "Date",
+ "dataType": "date",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": "2025-02-07",
+ "config": {
+  
+ },
+ "next": "",
+ "previous": "",
+ "schemaId": ""
+},
+   "Name": {
+ "name": "Name",
+ "dataType": "string",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "Extra",
+ "sourceType": "",
+ "executedValue": "dummy ",
+ "config": {
+  
+ },
+ "next": "",
+ "previous": "",
+ "schemaId": ""
+}
+  },
+  "ruleChain": {
+   "388a5323-c311-426b-a7ac-6b9fe81ba9fa": {
+ "prevRuleId": "8db8b6a6-27c3-49f5-91af-16db05083fbf",
+ "nextRuleId": "",
+ "isEnabled": true
+},
+   "8db8b6a6-27c3-49f5-91af-16db05083fbf": {
+ "prevRuleId": "",
+ "nextRuleId": "388a5323-c311-426b-a7ac-6b9fe81ba9fa",
+ "isEnabled": true
+}
+  },
+  "decisionTable": {
+   "rows": null,
+   "properties": null,
+   "results": null,
+   "firstRow": "",
+   "firstProperty": "",
+   "firstResult": "",
+   "firstAggOutputData": ""
+  },
+  "action": {
+   "then": {
+    "outputData": null,
+    "actionNode": null,
+    "firstOutputData": "",
+    "firstActionNode": ""
+   },
+   "else": {
+    "outputData": null,
+    "actionNode": null,
+    "firstOutputData": "",
+    "firstActionNode": ""
+   }
+  },
+  "conditions": {
+   "nodes": null,
+   "startNode": ""
+  },
+  "firstCustomInput": "",
+  "firstRuleChain": "8db8b6a6-27c3-49f5-91af-16db05083fbf",
+  "ruleSetPolicy": "evaluteAll",
+  "description": "",
+  "policy": "",
+  "version": "draft",
+  "comment": "",
+  "type": "ruleSet",
+  "dataSetId": null,
+  "ruleSet": [
+   "8db8b6a6-27c3-49f5-91af-16db05083fbf",
+   "388a5323-c311-426b-a7ac-6b9fe81ba9fa"
+  ],
+  "settings": {
+   "startAt": "0001-01-01T00:00:00Z",
+   "endAt": "0001-01-01T00:00:00Z",
+   "event": null,
+   "api": {
+    "isEnabled": true,
+    "isPrivate": true
+   },
+   "isEnabled": true,
+   "auditIO": false,
+   "cachingInfo": {
+    "Enabled": false,
+    "Duration": {
+     "Value": 0,
+     "Unit": ""
+    },
+    "CacheKeys": ""
+   },
+   "timezone": "",
+   "dateFormat": "",
+   "timeout": 0,
+   "timeoutAsync": 0,
+   "timeoutCron": 0
+  },
+  "isDemo": false,
+  "warnings": null,
+  "schemaVersion": "0.1.1"
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-3872149c-8cd4-4562-8493-4c06c325b1e1",
+   "entityType": "rule",
+   "entityId": "5e9aac43-44bb-4354-87be-0110f54e3e34",
+   "entityVersion": "draft",
+   "entityNodeId": "388a5323-c311-426b-a7ac-6b9fe81ba9fa",
+   "dependencyType": "rule",
+   "dependencyId": "388a5323-c311-426b-a7ac-6b9fe81ba9fa",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-02-11T13:24:31.077269Z",
+   "updatedAt": "2025-02-11T13:24:36.174656Z"
+  },
+  {
+   "entityCommitId": "commit-3872149c-8cd4-4562-8493-4c06c325b1e1",
+   "entityType": "rule",
+   "entityId": "5e9aac43-44bb-4354-87be-0110f54e3e34",
+   "entityVersion": "draft",
+   "entityNodeId": "8db8b6a6-27c3-49f5-91af-16db05083fbf",
+   "dependencyType": "rule",
+   "dependencyId": "8db8b6a6-27c3-49f5-91af-16db05083fbf",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-02-11T13:24:21.486522Z",
+   "updatedAt": "2025-02-11T13:24:36.175526Z"
+  }
+ ]
+}

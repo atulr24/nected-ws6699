@@ -1,0 +1,83 @@
+{
+ "entityType": "dataSet",
+ "category": "dataSet",
+ "live": true,
+ "data": {
+  "createdAt": "2025-02-14T06:10:19.477Z",
+  "updatedAt": "2025-02-14T06:11:04.571Z",
+  "isDeleted": false,
+  "publishedAt": "2025-02-14T06:11:04.568Z",
+  "testedAt": "2025-02-14T06:10:27.541Z",
+  "entityId": "e200d660-e496-4c65-954b-874814616e03",
+  "name": "ssd",
+  "commitId": "commit-2902abf9-ef23-4e2e-86b4-b6ac1972a6e3",
+  "status": "published",
+  "lastVersion": "draft",
+  "isLive": true,
+  "commitInfo": {
+   "title": "Created at 2025-02-14 06:10:19",
+   "description": "v2",
+   "timeStamp": "2025-02-14T06:11:04.567Z"
+  },
+  "fields": {
+   "Issue": {
+ "ColumnName": "B",
+ "DataType": "string",
+ "Order": 2,
+ "ExecutedValue": "Adding or removing Columns in Decision Table having huge number of rows[70+] causing Page to be Unresponsive"
+},
+   "S.no": {
+ "ColumnName": "A",
+ "DataType": "numeric",
+ "Order": 1,
+ "ExecutedValue": 1
+},
+   "Status": {
+ "ColumnName": "C",
+ "DataType": "string",
+ "Order": 3,
+ "ExecutedValue": "Pass"
+}
+  },
+  "description": "",
+  "query": "",
+  "params": {
+   "file": {
+ "label": "Issues DTOptimize",
+ "value": "1JFg5UtNQlTfjeI_VEG_rdihS58fYQwkgLCBBnVxIz_w"
+},
+   "hasHeader": true,
+   "isShared": true,
+   "sheet": {
+ "label": "Sheet1",
+ "value": 0
+}
+  },
+  "version": "0.10",
+  "connectorId": "3481419d-6e22-4661-8319-e568d1a6c9b5",
+  "isDemo": false,
+  "settings": {
+   "durationUnit": "m",
+   "rowLimit": 1000,
+   "durationValue": 5,
+   "cacheEnabled": true,
+   "timezone": "",
+   "dateFormat": ""
+  }
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-2902abf9-ef23-4e2e-86b4-b6ac1972a6e3",
+   "entityType": "dataSet",
+   "entityId": "e200d660-e496-4c65-954b-874814616e03",
+   "entityVersion": "0.10",
+   "entityNodeId": "connector",
+   "dependencyType": "connector",
+   "dependencyId": "3481419d-6e22-4661-8319-e568d1a6c9b5",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-02-14T06:10:19.483421Z",
+   "updatedAt": "2025-02-14T06:11:04.580673Z"
+  }
+ ]
+}

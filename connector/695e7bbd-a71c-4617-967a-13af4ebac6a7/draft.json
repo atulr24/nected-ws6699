@@ -1,0 +1,16 @@
+{
+ "entityType": "connector",
+ "category": "gsheet",
+ "data": {
+  "createdAt": "2025-02-27T12:58:28.095Z",
+  "updatedAt": "2025-02-28T09:51:51.246975Z",
+  "isDeleted": false,
+  "entityId": "695e7bbd-a71c-4617-967a-13af4ebac6a7",
+  "name": "TestIntegration",
+  "isDemo": false,
+  "category": "third-party",
+  "isSource": true,
+  "isAction": true,
+  "isTrigger": false
+ }
+}

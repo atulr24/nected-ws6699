@@ -1,0 +1,969 @@
+{
+ "entityType": "rule",
+ "category": "decisionTable",
+ "data": {
+  "createdAt": "2025-05-29T11:27:37.743Z",
+  "updatedAt": "2025-05-29T11:54:06.197644Z",
+  "isDeleted": false,
+  "testedAt": "2025-05-29T11:50:42.227Z",
+  "publishedAt": "0001-01-01T00:00:00Z",
+  "entityId": "8a77f239-11c3-468e-bcc3-c0b8628bfc34",
+  "name": "adjkk",
+  "commitId": "commit-06967e1c-326e-4861-bbce-d7d22902b749",
+  "status": "draft",
+  "lastVersion": "",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-05-29 11:27:37",
+   "timeStamp": "2025-05-29T11:27:37.743323278Z"
+  },
+  "customInput": {
+   "Age": {
+ "name": "Age",
+ "dataType": "numeric",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": 214,
+ "config": {
+  
+ },
+ "next": "isTrue",
+ "previous": "Name",
+ "schemaId": ""
+},
+   "Name": {
+ "name": "Name",
+ "dataType": "string",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": "Atul",
+ "config": {
+  
+ },
+ "next": "Age",
+ "previous": "",
+ "schemaId": ""
+},
+   "isTrue": {
+ "name": "isTrue",
+ "dataType": "boolean",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": true,
+ "config": null,
+ "next": "",
+ "previous": "Age",
+ "schemaId": ""
+}
+  },
+  "ruleChain": null,
+  "decisionTable": {
+   "rows": {
+    "rule_01": {
+ "nextId": "rule_mb9anwj0fzvukpv1ih7",
+ "prevId": "",
+ "firstOutputData": "output_mb9akl85suyj0o5m3lb",
+ "isEnabled": true
+},
+    "rule_mb9alneghckkmph62x": {
+ "nextId": "rule_mb9ax5go8wpit617lmr",
+ "prevId": "rule_mb9azqftrpawpd77y",
+ "firstOutputData": "output_mb9alnegvuzy3c8hpng",
+ "isEnabled": true
+},
+    "rule_mb9anwj0fzvukpv1ih7": {
+ "nextId": "rule_mb9azqftrpawpd77y",
+ "prevId": "rule_01",
+ "firstOutputData": "output_mb9anwj1am6tu7kic0m",
+ "isEnabled": true
+},
+    "rule_mb9ax5go8wpit617lmr": {
+ "nextId": "rule_mb9ax7ww941i6ruuhql",
+ "prevId": "rule_mb9alneghckkmph62x",
+ "firstOutputData": "output_mb9ax5go1a8n313c60p",
+ "isEnabled": true
+},
+    "rule_mb9ax7ww941i6ruuhql": {
+ "nextId": "",
+ "prevId": "rule_mb9ax5go8wpit617lmr",
+ "firstOutputData": "output_mb9ax7wxkbi3vqhskue",
+ "isEnabled": true
+},
+    "rule_mb9azqftrpawpd77y": {
+ "nextId": "rule_mb9alneghckkmph62x",
+ "prevId": "rule_mb9anwj0fzvukpv1ih7",
+ "firstOutputData": "output_mb9azqfvsh0xp7bcjbc",
+ "isEnabled": true
+}
+   },
+   "properties": {
+    "rule_03": {
+ "nextId": "rule_mb9aj7z1bc7zq5p5ymk",
+ "prevId": "",
+ "type": "simpleCondition"
+},
+    "rule_mb9aj7z1bc7zq5p5ymk": {
+ "nextId": "rule_mb9ak69tm4iww7kyjze",
+ "prevId": "rule_03",
+ "type": "simpleCondition"
+},
+    "rule_mb9ak69tm4iww7kyjze": {
+ "nextId": "rule_mb9asn7vgf0452jgin",
+ "prevId": "rule_mb9aj7z1bc7zq5p5ymk",
+ "type": "simpleCondition"
+},
+    "rule_mb9asn7vgf0452jgin": {
+ "nextId": "rule_mb9asp8a2wr7thbf6pq",
+ "prevId": "rule_mb9ak69tm4iww7kyjze",
+ "type": "simpleCondition"
+},
+    "rule_mb9asp8a2wr7thbf6pq": {
+ "nextId": "",
+ "prevId": "rule_mb9asn7vgf0452jgin",
+ "type": "simpleCondition"
+}
+   },
+   "results": {
+    "result_mb9akl85hpak9ubg0o": {
+ "nextId": "result_mb9aq33nycpz133h73a",
+ "prevId": "",
+ "dataType": "string",
+ "keyName": "keyName",
+ "schemaId": ""
+},
+    "result_mb9aq33nycpz133h73a": {
+ "nextId": "",
+ "prevId": "result_mb9akl85hpak9ubg0o",
+ "dataType": "numeric",
+ "keyName": "keyName78",
+ "schemaId": ""
+}
+   },
+   "firstRow": "rule_01",
+   "firstProperty": "rule_03",
+   "firstResult": "result_mb9akl85hpak9ubg0o",
+   "firstAggOutputData": ""
+  },
+  "action": {
+   "then": {
+    "outputData": {
+     "output_mb9akl85suyj0o5m3lb": {
+ "name": "keyName",
+ "dataType": "string",
+ "returnType": "",
+ "value": "Value",
+ "next": "output_mb9aq33nx2exdzq0fj",
+ "executedValue": "Value",
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "output_mb9alnegvuzy3c8hpng": {
+ "name": "keyName",
+ "dataType": "string",
+ "returnType": "",
+ "value": "Value",
+ "next": "output_mb9aq33oc67g2ixlc5r",
+ "executedValue": "Value",
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "output_mb9anwj1am6tu7kic0m": {
+ "name": "keyName",
+ "dataType": "string",
+ "returnType": "",
+ "value": "Value",
+ "next": "output_mb9aq33o464589r7iut",
+ "executedValue": "Value",
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "output_mb9aq33nx2exdzq0fj": {
+ "name": "keyName78",
+ "dataType": "numeric",
+ "returnType": "",
+ "value": 0,
+ "next": "",
+ "executedValue": 0,
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "output_mb9aq33o464589r7iut": {
+ "name": "keyName78",
+ "dataType": "numeric",
+ "returnType": "",
+ "value": 0,
+ "next": "",
+ "executedValue": 0,
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "output_mb9aq33oc67g2ixlc5r": {
+ "name": "keyName78",
+ "dataType": "numeric",
+ "returnType": "",
+ "value": 0,
+ "next": "",
+ "executedValue": 0,
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "output_mb9ax5go1a8n313c60p": {
+ "name": "keyName",
+ "dataType": "string",
+ "returnType": "",
+ "value": "Value",
+ "next": "output_mb9ax5go64sqkjc2h3l",
+ "executedValue": "Value",
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "output_mb9ax5go64sqkjc2h3l": {
+ "name": "keyName78",
+ "dataType": "numeric",
+ "returnType": "",
+ "value": 0,
+ "next": "",
+ "executedValue": 0,
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "output_mb9ax7wx91o15fbtbo": {
+ "name": "keyName78",
+ "dataType": "numeric",
+ "returnType": "",
+ "value": 0,
+ "next": "",
+ "executedValue": 0,
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "output_mb9ax7wxkbi3vqhskue": {
+ "name": "keyName",
+ "dataType": "string",
+ "returnType": "",
+ "value": "Value",
+ "next": "output_mb9ax7wx91o15fbtbo",
+ "executedValue": "Value",
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "output_mb9azqfvh2ny5j6kr17": {
+ "name": "keyName78",
+ "dataType": "numeric",
+ "returnType": "",
+ "value": 0,
+ "next": "",
+ "executedValue": 0,
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "output_mb9azqfvsh0xp7bcjbc": {
+ "name": "keyName",
+ "dataType": "string",
+ "returnType": "",
+ "value": "Value",
+ "next": "output_mb9azqfvh2ny5j6kr17",
+ "executedValue": "Value",
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+}
+    },
+    "actionNode": {
+     
+    },
+    "firstOutputData": "",
+    "firstActionNode": ""
+   },
+   "else": {
+    "outputData": null,
+    "actionNode": null,
+    "firstOutputData": "",
+    "firstActionNode": ""
+   }
+  },
+  "conditions": {
+   "nodes": {
+    "rule_01": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "or",
+ "dataType": "",
+ "nodeType": "group",
+ "attribute": "",
+ "query": "",
+ "parent": "",
+ "children": [
+  "rule_02",
+  "rule_mb9ajgzg0hqq8w5d01z8",
+  "rule_mb9ann982quhm02sue",
+  "rule_mb9bfo07iu5znv9a7bq"
+ ],
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_02": {
+ "value": "",
+ "sourceType": "",
+ "name": "Any",
+ "operator": "",
+ "dataType": "jsCondition",
+ "nodeType": "jsCondition",
+ "attribute": "",
+ "query": "1===1",
+ "parent": "rule_01",
+ "children": null,
+ "leftNode": [
+  "rule_03"
+ ],
+ "rightNode": [],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_03": {
+ "value": null,
+ "sourceType": "custom",
+ "name": "",
+ "operator": "",
+ "dataType": "jsCondition",
+ "nodeType": "params",
+ "attribute": "sql",
+ "query": "",
+ "parent": "",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9aj7z1bc7zq5p5ymk": {
+ "value": null,
+ "sourceType": "customInput",
+ "name": "",
+ "operator": "",
+ "dataType": "numeric",
+ "nodeType": "params",
+ "attribute": "Age",
+ "query": "",
+ "parent": "",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9ajgzg0hqq8w5d01z8": {
+ "value": null,
+ "sourceType": "",
+ "name": "Any",
+ "operator": "bet",
+ "dataType": "numeric",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_01",
+ "children": null,
+ "leftNode": [
+  "rule_mb9aj7z1bc7zq5p5ymk"
+ ],
+ "rightNode": [
+  "rule_mb9ajivy29z9dbijjtu",
+  "rule_mb9ajivykexm0vkl8l8"
+ ],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9ajivy29z9dbijjtu": {
+ "value": 1,
+ "sourceType": "",
+ "name": "",
+ "operator": "",
+ "dataType": "numeric",
+ "nodeType": "constant",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_mb9ajgzg0hqq8w5d01z8",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9ajivykexm0vkl8l8": {
+ "value": 1239,
+ "sourceType": "",
+ "name": "",
+ "operator": "",
+ "dataType": "numeric",
+ "nodeType": "constant",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_mb9ajgzg0hqq8w5d01z8",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9ak69tm4iww7kyjze": {
+ "value": null,
+ "sourceType": "customInput",
+ "name": "",
+ "operator": "",
+ "dataType": "string",
+ "nodeType": "params",
+ "attribute": "Name",
+ "query": "",
+ "parent": "",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9alneghckkmph62x": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "or",
+ "dataType": "",
+ "nodeType": "group",
+ "attribute": "",
+ "query": "",
+ "parent": "",
+ "children": [
+  "rule_mb9avqmo3pkvrwt6qu"
+ ],
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9ann982quhm02sue": {
+ "value": null,
+ "sourceType": "",
+ "name": "Any",
+ "operator": "neq",
+ "dataType": "string",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_01",
+ "children": null,
+ "leftNode": [
+  "rule_mb9ak69tm4iww7kyjze"
+ ],
+ "rightNode": [
+  "rule_mb9anpgdaqmt1867mrg"
+ ],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9anpgdaqmt1867mrg": {
+ "value": null,
+ "sourceType": "globalVar",
+ "name": "",
+ "operator": "",
+ "dataType": "string",
+ "nodeType": "params",
+ "attribute": "DynamicNotDependent",
+ "query": "",
+ "parent": "rule_mb9ann982quhm02sue",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9anwj0fzvukpv1ih7": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "or",
+ "dataType": "",
+ "nodeType": "group",
+ "attribute": "",
+ "query": "",
+ "parent": "",
+ "children": [
+  "rule_mb9anwj113vkx0k6byg",
+  "rule_mb9anwj1v0t9v4gjavi",
+  "rule_mb9anwj10jo3woktv0w",
+  "rule_mb9bg0i838e1njcy3xo"
+ ],
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9anwj10jo3woktv0w": {
+ "value": null,
+ "sourceType": "",
+ "name": "Any",
+ "operator": "neq",
+ "dataType": "string",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_mb9anwj0fzvukpv1ih7",
+ "children": null,
+ "leftNode": [
+  "rule_mb9ak69tm4iww7kyjze"
+ ],
+ "rightNode": [
+  "rule_mb9anwj1ungkrfh83t"
+ ],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9anwj113vkx0k6byg": {
+ "value": "",
+ "sourceType": "",
+ "name": "JS Code",
+ "operator": "",
+ "dataType": "jsCondition",
+ "nodeType": "jsCondition",
+ "attribute": "",
+ "query": "AES_ENCRYPT(\"sensitive data\", \"mySecretKey123\", \"CBC\")\r\ntrue;",
+ "parent": "rule_mb9anwj0fzvukpv1ih7",
+ "children": null,
+ "leftNode": [
+  "rule_03"
+ ],
+ "rightNode": [],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9anwj19zw734uvpgr": {
+ "value": 1,
+ "sourceType": "",
+ "name": "",
+ "operator": "",
+ "dataType": "numeric",
+ "nodeType": "constant",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_mb9anwj1v0t9v4gjavi",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9anwj1iftletjktqh": {
+ "value": 1,
+ "sourceType": "",
+ "name": "",
+ "operator": "",
+ "dataType": "numeric",
+ "nodeType": "constant",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_mb9anwj1v0t9v4gjavi",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9anwj1ungkrfh83t": {
+ "value": null,
+ "sourceType": "globalVar",
+ "name": "",
+ "operator": "",
+ "dataType": "string",
+ "nodeType": "params",
+ "attribute": "DynamicNotDependent",
+ "query": "",
+ "parent": "rule_mb9anwj10jo3woktv0w",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9anwj1v0t9v4gjavi": {
+ "value": null,
+ "sourceType": "",
+ "name": "Any",
+ "operator": "bet",
+ "dataType": "numeric",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_mb9anwj0fzvukpv1ih7",
+ "children": null,
+ "leftNode": [
+  "rule_mb9aj7z1bc7zq5p5ymk"
+ ],
+ "rightNode": [
+  "rule_mb9anwj1iftletjktqh",
+  "rule_mb9anwj19zw734uvpgr"
+ ],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9asn7vgf0452jgin": {
+ "value": null,
+ "sourceType": "customInput",
+ "name": "",
+ "operator": "",
+ "dataType": "boolean",
+ "nodeType": "params",
+ "attribute": "isTrue",
+ "query": "",
+ "parent": "",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9asp8a2wr7thbf6pq": {
+ "value": null,
+ "sourceType": "custom",
+ "name": "",
+ "operator": "",
+ "dataType": "jsCondition",
+ "nodeType": "params",
+ "attribute": "sql",
+ "query": "",
+ "parent": "",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9avqmo3pkvrwt6qu": {
+ "value": "",
+ "sourceType": "",
+ "name": "Any",
+ "operator": "",
+ "dataType": "jsCondition",
+ "nodeType": "jsCondition",
+ "attribute": "",
+ "query": "1===1",
+ "parent": "rule_mb9alneghckkmph62x",
+ "children": null,
+ "leftNode": [
+  "rule_03"
+ ],
+ "rightNode": [],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9ax5go8wpit617lmr": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "or",
+ "dataType": "",
+ "nodeType": "group",
+ "attribute": "",
+ "query": "",
+ "parent": "",
+ "children": [
+  "rule_mb9ax7b64jrh92tav9p"
+ ],
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9ax7b64jrh92tav9p": {
+ "value": "",
+ "sourceType": "",
+ "name": "Any",
+ "operator": "",
+ "dataType": "jsCondition",
+ "nodeType": "jsCondition",
+ "attribute": "",
+ "query": "1===1",
+ "parent": "rule_mb9ax5go8wpit617lmr",
+ "children": null,
+ "leftNode": [
+  "rule_03"
+ ],
+ "rightNode": [],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9ax7ww941i6ruuhql": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "or",
+ "dataType": "",
+ "nodeType": "group",
+ "attribute": "",
+ "query": "",
+ "parent": "",
+ "children": [
+  "rule_mb9ax8iaxsh0g9q6s4m"
+ ],
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9ax8iaxsh0g9q6s4m": {
+ "value": "",
+ "sourceType": "",
+ "name": "Any",
+ "operator": "",
+ "dataType": "jsCondition",
+ "nodeType": "jsCondition",
+ "attribute": "",
+ "query": "1===1",
+ "parent": "rule_mb9ax7ww941i6ruuhql",
+ "children": null,
+ "leftNode": [
+  "rule_03"
+ ],
+ "rightNode": [],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9azqftrpawpd77y": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "or",
+ "dataType": "",
+ "nodeType": "group",
+ "attribute": "",
+ "query": "",
+ "parent": "",
+ "children": [
+  "rule_mb9azqftxaxfjn0be8f",
+  "rule_mb9bdcqj9pyhii2nsf",
+  "rule_mb9bde2l9rcpv8b1o7"
+ ],
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9azqftxaxfjn0be8f": {
+ "value": "",
+ "sourceType": "",
+ "name": "Any",
+ "operator": "",
+ "dataType": "jsCondition",
+ "nodeType": "jsCondition",
+ "attribute": "",
+ "query": "1===1",
+ "parent": "rule_mb9azqftrpawpd77y",
+ "children": null,
+ "leftNode": [
+  "rule_03"
+ ],
+ "rightNode": [],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9bdcqj9pyhii2nsf": {
+ "value": null,
+ "sourceType": "",
+ "name": "Any",
+ "operator": "neq",
+ "dataType": "numeric",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_mb9azqftrpawpd77y",
+ "children": null,
+ "leftNode": [
+  "rule_mb9aj7z1bc7zq5p5ymk"
+ ],
+ "rightNode": [
+  "rule_mb9bg8r2lx1ap1azfwk"
+ ],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9bde2l9rcpv8b1o7": {
+ "value": null,
+ "sourceType": "",
+ "name": "Any",
+ "operator": "sw",
+ "dataType": "string",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_mb9azqftrpawpd77y",
+ "children": null,
+ "leftNode": [
+  "rule_mb9ak69tm4iww7kyjze"
+ ],
+ "rightNode": [
+  "rule_mb9bg50k7m59qpuv769"
+ ],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9bfo07iu5znv9a7bq": {
+ "value": null,
+ "sourceType": "",
+ "name": "Any",
+ "operator": "any",
+ "dataType": "boolean",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_01",
+ "children": null,
+ "leftNode": [
+  "rule_mb9asn7vgf0452jgin"
+ ],
+ "rightNode": [],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9bg0i838e1njcy3xo": {
+ "value": null,
+ "sourceType": "",
+ "name": "Any",
+ "operator": "any",
+ "dataType": "boolean",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_mb9anwj0fzvukpv1ih7",
+ "children": null,
+ "leftNode": [
+  "rule_mb9asn7vgf0452jgin"
+ ],
+ "rightNode": [],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9bg50k7m59qpuv769": {
+ "value": "",
+ "sourceType": "",
+ "name": "",
+ "operator": "",
+ "dataType": "string",
+ "nodeType": "constant",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_mb9bde2l9rcpv8b1o7",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mb9bg8r2lx1ap1azfwk": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "",
+ "dataType": "numeric",
+ "nodeType": "constant",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_mb9bdcqj9pyhii2nsf",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "undefined": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "and",
+ "dataType": "",
+ "nodeType": "",
+ "attribute": "",
+ "query": "",
+ "parent": "",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 0,
+ "returnType": ""
+}
+   },
+   "startNode": ""
+  },
+  "firstCustomInput": "Name",
+  "firstRuleChain": "",
+  "ruleSetPolicy": "",
+  "description": "",
+  "policy": "evaluteAll",
+  "version": "draft",
+  "comment": "",
+  "type": "decisionTable",
+  "dataSetId": "",
+  "ruleSet": null,
+  "settings": {
+   "startAt": "0001-01-01T00:00:00Z",
+   "endAt": "0001-01-01T00:00:00Z",
+   "event": null,
+   "api": {
+    "isEnabled": true,
+    "isPrivate": false
+   },
+   "isEnabled": true,
+   "auditIO": false,
+   "cachingInfo": {
+    "Enabled": false,
+    "Duration": {
+     "Value": 0,
+     "Unit": "d"
+    },
+    "CacheKeys": ""
+   },
+   "timezone": "",
+   "dateFormat": "in",
+   "timeout": 0,
+   "timeoutAsync": 0,
+   "timeoutCron": 0
+  },
+  "isDemo": false,
+  "warnings": [],
+  "schemaVersion": "0.1.1"
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-06967e1c-326e-4861-bbce-d7d22902b749",
+   "entityType": "rule",
+   "entityId": "8a77f239-11c3-468e-bcc3-c0b8628bfc34",
+   "entityVersion": "draft",
+   "entityNodeId": "DynamicNotDependent",
+   "dependencyType": "variable",
+   "dependencyId": "b23fc4b1-379d-471d-b835-6d93f029d1d2",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-05-29T11:31:57.201691Z",
+   "updatedAt": "2025-05-29T11:54:06.20773Z"
+  }
+ ]
+}

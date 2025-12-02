@@ -1,0 +1,99 @@
+{
+ "entityType": "dataSet",
+ "category": "dataSet",
+ "data": {
+  "createdAt": "2025-03-07T07:31:36.502Z",
+  "updatedAt": "2025-03-17T07:44:23.920948Z",
+  "isDeleted": false,
+  "publishedAt": "0001-01-01T00:00:00Z",
+  "testedAt": "2025-03-17T07:44:23.919Z",
+  "entityId": "37761d57-1cea-4b26-9a9a-cc1e2de1fe0a",
+  "name": "Untitledn",
+  "commitId": "commit-a2ba8f4a-fb9f-4f73-a37e-8b83d57d68f5",
+  "status": "tested",
+  "lastVersion": "",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-03-07 07:31:36",
+   "timeStamp": "2025-03-07T07:31:36.501660446Z"
+  },
+  "fields": {
+   "Avg_Response_Time": {
+ "ColumnName": "C",
+ "DataType": "string",
+ "Order": 3,
+ "ExecutedValue": null
+},
+   "Avg_Throughput": {
+ "ColumnName": "E",
+ "DataType": "string",
+ "Order": 5,
+ "ExecutedValue": null
+},
+   "Concurrent_Users": {
+ "ColumnName": "B",
+ "DataType": "string",
+ "Order": 2,
+ "ExecutedValue": null
+},
+   "Error_Percentage": {
+ "ColumnName": "F",
+ "DataType": "string",
+ "Order": 6,
+ "ExecutedValue": null
+},
+   "Max_Response_Time": {
+ "ColumnName": "D",
+ "DataType": "string",
+ "Order": 4,
+ "ExecutedValue": null
+},
+   "Test_Scenario": {
+ "ColumnName": "A",
+ "DataType": "string",
+ "Order": 1,
+ "ExecutedValue": null
+}
+  },
+  "description": "",
+  "query": "",
+  "params": {
+   "file": {
+ "label": "Untitled spreadsheet",
+ "value": "1wrjY_k7UKDm9yvBFL6GkdsBKamCEmAZ18H0gyOX1Y0k"
+},
+   "hasHeader": true,
+   "isShared": false,
+   "sheet": {
+ "label": "Sheet1",
+ "value": 0
+}
+  },
+  "version": "draft",
+  "connectorId": "7a0d8a66-1847-4247-945f-273b1781189c",
+  "isDemo": false,
+  "settings": {
+   "durationUnit": "m",
+   "rowLimit": 1000,
+   "durationValue": 5,
+   "cacheEnabled": true,
+   "timezone": "Asia/Calcutta",
+   "dateFormat": "in"
+  }
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-a2ba8f4a-fb9f-4f73-a37e-8b83d57d68f5",
+   "entityType": "dataSet",
+   "entityId": "37761d57-1cea-4b26-9a9a-cc1e2de1fe0a",
+   "entityVersion": "draft",
+   "entityNodeId": "connector",
+   "dependencyType": "connector",
+   "dependencyId": "7a0d8a66-1847-4247-945f-273b1781189c",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-03-07T07:31:36.50846Z",
+   "updatedAt": "2025-03-17T07:44:22.469498Z"
+  }
+ ]
+}

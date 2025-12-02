@@ -1,0 +1,31 @@
+{
+ "entityType": "variable",
+ "data": {
+  "createdAt": "2025-05-13T10:47:22.059Z",
+  "updatedAt": "2025-05-13T10:47:22.059Z",
+  "isDeleted": false,
+  "commitId": "",
+  "status": "",
+  "lastVersion": "",
+  "isLive": null,
+  "commitInfo": {
+   "timeStamp": "0001-01-01T00:00:00Z"
+  },
+  "entityId": "95f20463-0d1c-4f73-81a5-c1a2f093dd07",
+  "name": "df",
+  "category": "globalVar",
+  "scope": "workspace",
+  "dataType": "list",
+  "value": {
+   "data": [
+    1,
+    2,
+    345
+   ],
+   "isSecret": false,
+   "canReset": true
+  },
+  "isFunction": false,
+  "functionName": ""
+ }
+}

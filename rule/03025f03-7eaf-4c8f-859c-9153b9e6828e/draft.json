@@ -1,0 +1,422 @@
+{
+ "entityType": "rule",
+ "category": "decisionTable",
+ "data": {
+  "createdAt": "2025-03-18T09:54:47.483Z",
+  "updatedAt": "2025-03-18T11:36:23.614387Z",
+  "isDeleted": false,
+  "testedAt": "2025-03-18T11:35:20.872Z",
+  "publishedAt": "0001-01-01T00:00:00Z",
+  "entityId": "03025f03-7eaf-4c8f-859c-9153b9e6828e",
+  "name": "dwedwe",
+  "commitId": "commit-c45c9a3e-4750-4e21-8e38-e5277d0c71c5",
+  "status": "draft",
+  "lastVersion": "",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-03-18 09:54:47",
+   "timeStamp": "2025-03-18T09:54:47.483308283Z"
+  },
+  "customInput": {
+   "Date1": {
+ "name": "Date1",
+ "dataType": "date",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "JoiningDate",
+ "sourceType": "dataSet",
+ "executedValue": "2025-02-21",
+ "config": {
+  
+ },
+ "next": "DateTime1",
+ "previous": "",
+ "schemaId": ""
+},
+   "DateTime1": {
+ "name": "DateTime1",
+ "dataType": "dateTime",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "DateTime1",
+ "sourceType": "dataSet",
+ "executedValue": "2025-03-10T14:30:45+08:00",
+ "config": {
+  
+ },
+ "next": "",
+ "previous": "Date1",
+ "schemaId": ""
+}
+  },
+  "ruleChain": null,
+  "decisionTable": {
+   "rows": {
+    "rule_01": {
+ "nextId": "rule_m8eeln3t1kv5eklusno",
+ "prevId": "",
+ "firstOutputData": "output_m8eema0xyyw1np1fr2r",
+ "isEnabled": true
+},
+    "rule_m8eeln3t1kv5eklusno": {
+ "nextId": "",
+ "prevId": "rule_01",
+ "firstOutputData": "output_m8eema0yg0e8t7vj3y6",
+ "isEnabled": true
+}
+   },
+   "properties": {
+    "rule_03": {
+ "nextId": "rule_m8ef3phnyo7w8lf7oda",
+ "prevId": "",
+ "type": "simpleCondition"
+},
+    "rule_m8ef3phnyo7w8lf7oda": {
+ "nextId": "",
+ "prevId": "rule_03",
+ "type": "simpleCondition"
+}
+   },
+   "results": {
+    "result_m8eema0xwwnk9w8abm": {
+ "nextId": "",
+ "prevId": "",
+ "dataType": "date",
+ "keyName": "Date",
+ "schemaId": ""
+}
+   },
+   "firstRow": "rule_01",
+   "firstProperty": "rule_03",
+   "firstResult": "result_m8eema0xwwnk9w8abm",
+   "firstAggOutputData": ""
+  },
+  "action": {
+   "then": {
+    "outputData": {
+     "output_m8eema0xyyw1np1fr2r": {
+ "name": "Date",
+ "dataType": "date",
+ "returnType": "",
+ "value": null,
+ "next": "",
+ "executedValue": "12-31-2025",
+ "attribute": "Date1",
+ "source": "customInput",
+ "schemaId": ""
+},
+     "output_m8eema0yg0e8t7vj3y6": {
+ "name": "Date",
+ "dataType": "date",
+ "returnType": "",
+ "value": null,
+ "next": "",
+ "executedValue": "12-31-2025",
+ "attribute": "Date1",
+ "source": "customInput",
+ "schemaId": ""
+}
+    },
+    "actionNode": {
+     
+    },
+    "firstOutputData": "",
+    "firstActionNode": ""
+   },
+   "else": {
+    "outputData": null,
+    "actionNode": null,
+    "firstOutputData": "",
+    "firstActionNode": ""
+   }
+  },
+  "conditions": {
+   "nodes": {
+    "rule_01": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "and",
+ "dataType": "",
+ "nodeType": "group",
+ "attribute": "",
+ "query": "",
+ "parent": "",
+ "children": [
+  "rule_02",
+  "rule_m8ef3phnigmjln0qyrr"
+ ],
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_02": {
+ "value": "",
+ "sourceType": "",
+ "name": "",
+ "operator": "eq",
+ "dataType": "date",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_01",
+ "children": null,
+ "leftNode": [
+  "rule_03"
+ ],
+ "rightNode": [
+  "rule_m8eelho961redz5ob0e"
+ ],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_03": {
+ "value": null,
+ "sourceType": "customInput",
+ "name": "",
+ "operator": "",
+ "dataType": "date",
+ "nodeType": "params",
+ "attribute": "Date1",
+ "query": "",
+ "parent": "",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_m8eelho961redz5ob0e": {
+ "value": null,
+ "sourceType": "systemVar",
+ "name": "",
+ "operator": "",
+ "dataType": "date",
+ "nodeType": "params",
+ "attribute": "Today",
+ "query": "",
+ "parent": "rule_02",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_m8eeln3t1kv5eklusno": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "and",
+ "dataType": "",
+ "nodeType": "group",
+ "attribute": "",
+ "query": "",
+ "parent": "",
+ "children": [
+  "rule_m8eeln3tn1ondtpejbo",
+  "rule_m8ef3phn6gueltr5g5y"
+ ],
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_m8eeln3tn1ondtpejbo": {
+ "value": null,
+ "sourceType": "",
+ "name": "Any",
+ "operator": "neq",
+ "dataType": "date",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_m8eeln3t1kv5eklusno",
+ "children": null,
+ "leftNode": [
+  "rule_03"
+ ],
+ "rightNode": [
+  "rule_m8eelr9v49j6dpnb9ge"
+ ],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_m8eelr9v49j6dpnb9ge": {
+ "value": null,
+ "sourceType": "globalVar",
+ "name": "",
+ "operator": "",
+ "dataType": "date",
+ "nodeType": "params",
+ "attribute": "TestDate",
+ "query": "",
+ "parent": "rule_m8eeln3tn1ondtpejbo",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_m8ef3phn6gueltr5g5y": {
+ "value": "",
+ "sourceType": "",
+ "name": "",
+ "operator": "lt",
+ "dataType": "dateTime",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_m8eeln3t1kv5eklusno",
+ "children": null,
+ "leftNode": [
+  "rule_m8ef3phnyo7w8lf7oda"
+ ],
+ "rightNode": [
+  "rule_m8ef405x1gt0fynsmxr"
+ ],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_m8ef3phnigmjln0qyrr": {
+ "value": "",
+ "sourceType": "",
+ "name": "",
+ "operator": "eq",
+ "dataType": "dateTime",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_01",
+ "children": null,
+ "leftNode": [
+  "rule_m8ef3phnyo7w8lf7oda"
+ ],
+ "rightNode": [
+  "rule_m8ef3tnz83fzpll3qd5"
+ ],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_m8ef3phnyo7w8lf7oda": {
+ "value": null,
+ "sourceType": "customInput",
+ "name": "",
+ "operator": "",
+ "dataType": "dateTime",
+ "nodeType": "params",
+ "attribute": "DateTime1",
+ "query": "",
+ "parent": "",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_m8ef3tnz83fzpll3qd5": {
+ "value": null,
+ "sourceType": "customInput",
+ "name": "",
+ "operator": "",
+ "dataType": "dateTime",
+ "nodeType": "params",
+ "attribute": "DateTime1",
+ "query": "",
+ "parent": "rule_m8ef3phnigmjln0qyrr",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_m8ef405x1gt0fynsmxr": {
+ "value": null,
+ "sourceType": "systemVar",
+ "name": "",
+ "operator": "",
+ "dataType": "dateTime",
+ "nodeType": "params",
+ "attribute": "CurrentTime",
+ "query": "",
+ "parent": "rule_m8ef3phn6gueltr5g5y",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+}
+   },
+   "startNode": ""
+  },
+  "firstCustomInput": "Date1",
+  "firstRuleChain": "",
+  "ruleSetPolicy": "",
+  "description": "",
+  "policy": "evaluteAll",
+  "version": "draft",
+  "comment": "",
+  "type": "decisionTable",
+  "dataSetId": "8d15ac2c-707d-4028-8c96-616564176c33",
+  "ruleSet": null,
+  "settings": {
+   "startAt": "0001-01-01T00:00:00Z",
+   "endAt": "0001-01-01T00:00:00Z",
+   "event": null,
+   "api": {
+    "isEnabled": true,
+    "isPrivate": true
+   },
+   "isEnabled": true,
+   "auditIO": false,
+   "cachingInfo": {
+    "Enabled": false,
+    "Duration": {
+     "Value": 0,
+     "Unit": "d"
+    },
+    "CacheKeys": ""
+   },
+   "timezone": "Asia/Irkutsk",
+   "dateFormat": "in",
+   "timeout": 0,
+   "timeoutAsync": 0,
+   "timeoutCron": 0
+  },
+  "isDemo": false,
+  "warnings": [
+   "Dataset is attached in rule input but not used inside any condition or used only with Any operator."
+  ],
+  "schemaVersion": "0.1.1"
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-c45c9a3e-4750-4e21-8e38-e5277d0c71c5",
+   "entityType": "rule",
+   "entityId": "03025f03-7eaf-4c8f-859c-9153b9e6828e",
+   "entityVersion": "draft",
+   "entityNodeId": "TestDate",
+   "dependencyType": "variable",
+   "dependencyId": "c831a45a-f5d4-4b7b-8963-8f3df9ba6154",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-03-18T11:22:14.683695Z",
+   "updatedAt": "2025-03-18T11:36:23.625077Z"
+  },
+  {
+   "entityCommitId": "commit-c45c9a3e-4750-4e21-8e38-e5277d0c71c5",
+   "entityType": "rule",
+   "entityId": "03025f03-7eaf-4c8f-859c-9153b9e6828e",
+   "entityVersion": "draft",
+   "entityNodeId": "dataSet",
+   "dependencyType": "dataSet",
+   "dependencyId": "8d15ac2c-707d-4028-8c96-616564176c33",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-18T11:21:41.119161Z",
+   "updatedAt": "2025-03-18T11:36:23.623926Z"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "entityType": "module_schema",
+ "data": {
+  "createdAt": "2025-09-03T06:21:37.704Z",
+  "updatedAt": "2025-09-03T06:21:37.704Z",
+  "isDeleted": false,
+  "entityId": "9e05366b-c74d-43d2-8c56-5babecb4351a",
+  "name": "Name4",
+  "moduleId": "e52ebbac-a7e4-4343-a651-70c8e2c9fca8",
+  "dataType": "string",
+  "usageType": "optional",
+  "options": []
+ }
+}

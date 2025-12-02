@@ -1,0 +1,31 @@
+{
+ "entityType": "variable",
+ "data": {
+  "createdAt": "2025-04-30T11:49:06.988Z",
+  "updatedAt": "2025-06-04T06:22:36.061989Z",
+  "isDeleted": false,
+  "commitId": "",
+  "status": "",
+  "lastVersion": "",
+  "isLive": null,
+  "commitInfo": {
+   "timeStamp": "0001-01-01T00:00:00Z"
+  },
+  "entityId": "fc812c0e-3be3-41cb-aa15-ce9dbf931ff4",
+  "name": "DynamicList",
+  "category": "globalVar",
+  "scope": "workspace",
+  "dataType": "list",
+  "value": {
+   "data": [
+    "ac",
+    "sda",
+    "ASd"
+   ],
+   "isSecret": false,
+   "canReset": true
+  },
+  "isFunction": false,
+  "functionName": ""
+ }
+}

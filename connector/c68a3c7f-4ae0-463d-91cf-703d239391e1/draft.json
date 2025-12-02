@@ -1,0 +1,16 @@
+{
+ "entityType": "connector",
+ "category": "restAPI",
+ "data": {
+  "createdAt": "2025-07-24T07:20:32.008Z",
+  "updatedAt": "2025-12-01T11:21:04.65089Z",
+  "isDeleted": false,
+  "entityId": "c68a3c7f-4ae0-463d-91cf-703d239391e1",
+  "name": "RestSanity2",
+  "isDemo": false,
+  "category": "api",
+  "isSource": false,
+  "isAction": true,
+  "isTrigger": true
+ }
+}

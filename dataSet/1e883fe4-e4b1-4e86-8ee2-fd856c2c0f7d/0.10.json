@@ -1,0 +1,92 @@
+{
+ "entityType": "dataSet",
+ "category": "dataSet",
+ "live": true,
+ "data": {
+  "createdAt": "2025-07-24T07:09:57.421Z",
+  "updatedAt": "2025-07-24T07:10:30.841Z",
+  "isDeleted": false,
+  "publishedAt": "2025-07-24T07:10:30.838Z",
+  "testedAt": "2025-07-24T07:10:23.478Z",
+  "entityId": "1e883fe4-e4b1-4e86-8ee2-fd856c2c0f7d",
+  "name": "mongoSanity",
+  "commitId": "commit-af377611-e0e1-4d2b-bc1b-55f255deefc7",
+  "status": "published",
+  "lastVersion": "draft",
+  "isLive": true,
+  "commitInfo": {
+   "title": "Created at 2025-07-24 07:09:57",
+   "description": "v2",
+   "timeStamp": "2025-07-24T07:10:30.837Z"
+  },
+  "fields": {
+   "_id": {
+ "ColumnName": "_id",
+ "DataType": "objectid",
+ "Order": 4,
+ "ExecutedValue": "5a9427648b0beebeb6957a22"
+},
+   "date": {
+ "ColumnName": "date",
+ "DataType": "dateTime",
+ "Order": 3,
+ "ExecutedValue": "1970-11-15T05:54:02Z"
+},
+   "email": {
+ "ColumnName": "email",
+ "DataType": "string",
+ "Order": 6,
+ "ExecutedValue": "taylor_scott@fakegmail.com"
+},
+   "movie_id": {
+ "ColumnName": "movie_id",
+ "DataType": "objectid",
+ "Order": 1,
+ "ExecutedValue": "573a1390f29313caabcd4eaf"
+},
+   "name": {
+ "ColumnName": "name",
+ "DataType": "string",
+ "Order": 5,
+ "ExecutedValue": "Taylor Scott"
+},
+   "text": {
+ "ColumnName": "text",
+ "DataType": "string",
+ "Order": 2,
+ "ExecutedValue": "Iure laboriosam quo et necessitatibus sed. Id iure delectus soluta. Quaerat officiis maiores commodi earum. Autem odio labore debitis optio libero."
+}
+  },
+  "description": "",
+  "query": "db.comments.find({\"name\":\"Taylor Scott\"})",
+  "params": {
+   
+  },
+  "version": "0.10",
+  "connectorId": "a5921469-a763-4d42-9559-13c24e2bb4e8",
+  "isDemo": false,
+  "settings": {
+   "durationUnit": "m",
+   "rowLimit": 1000,
+   "durationValue": 5,
+   "cacheEnabled": true,
+   "timezone": "Asia/Calcutta",
+   "dateFormat": "in"
+  }
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-af377611-e0e1-4d2b-bc1b-55f255deefc7",
+   "entityType": "dataSet",
+   "entityId": "1e883fe4-e4b1-4e86-8ee2-fd856c2c0f7d",
+   "entityVersion": "0.10",
+   "entityNodeId": "connector",
+   "dependencyType": "connector",
+   "dependencyId": "a5921469-a763-4d42-9559-13c24e2bb4e8",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-07-24T07:09:57.427978Z",
+   "updatedAt": "2025-07-24T07:10:30.858227Z"
+  }
+ ]
+}

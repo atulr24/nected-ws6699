@@ -1,0 +1,27 @@
+{
+ "entityType": "module_schema",
+ "data": {
+  "createdAt": "2025-05-29T10:19:38.392Z",
+  "updatedAt": "2025-05-29T10:19:50.619884Z",
+  "isDeleted": false,
+  "entityId": "1cb9e80f-83e9-43ac-8ef7-85dacb1478f6",
+  "name": "jhm",
+  "moduleId": "8a09d3df-fda3-4f65-aeef-8dcd565bca3d",
+  "dataType": "list",
+  "usageType": "optional",
+  "options": [
+   {
+    "value": [
+     "AtulRaizada",
+     0,
+     true
+    ]
+   },
+   {
+    "value": [
+     "asf"
+    ]
+   }
+  ]
+ }
+}

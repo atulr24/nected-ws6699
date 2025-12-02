@@ -1,0 +1,24 @@
+{
+ "entityType": "module_schema",
+ "data": {
+  "createdAt": "2025-05-29T09:38:52.759Z",
+  "updatedAt": "2025-05-29T09:46:44.570839Z",
+  "isDeleted": false,
+  "entityId": "b026b2d8-d90c-45e9-ac55-7bfab1b408f6",
+  "name": "Name",
+  "moduleId": "15814c4a-9421-4fec-abf2-1ff026afb66f",
+  "dataType": "string",
+  "usageType": "optional",
+  "options": [
+   {
+    "value": "Atul Update"
+   },
+   {
+    "value": "Atul"
+   },
+   {
+    "value": "Raizada"
+   }
+  ]
+ }
+}

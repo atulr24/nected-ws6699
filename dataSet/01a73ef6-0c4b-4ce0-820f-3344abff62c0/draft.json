@@ -1,0 +1,53 @@
+{
+ "entityType": "dataSet",
+ "category": "dataSet",
+ "data": {
+  "createdAt": "2025-12-01T11:15:23.388Z",
+  "updatedAt": "2025-12-01T11:15:38.48353Z",
+  "isDeleted": false,
+  "publishedAt": "0001-01-01T00:00:00Z",
+  "testedAt": "0001-01-01T00:00:00Z",
+  "entityId": "01a73ef6-0c4b-4ce0-820f-3344abff62c0",
+  "name": "mongo2db",
+  "commitId": "commit-a708318f-44c5-4164-be82-2177b2a5ed82",
+  "status": "draft",
+  "lastVersion": "",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-12-01 11:15:23",
+   "timeStamp": "2025-12-01T11:15:23.387053135Z"
+  },
+  "fields": null,
+  "description": "",
+  "query": "db.comments.find({\"name\":\"email@email.com\"})",
+  "params": {
+   
+  },
+  "version": "draft",
+  "connectorId": "a5921469-a763-4d42-9559-13c24e2bb4e8",
+  "isDemo": false,
+  "settings": {
+   "durationUnit": "m",
+   "rowLimit": 1000,
+   "durationValue": 5,
+   "cacheEnabled": true,
+   "timezone": "Asia/Calcutta",
+   "dateFormat": "in"
+  }
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-a708318f-44c5-4164-be82-2177b2a5ed82",
+   "entityType": "dataSet",
+   "entityId": "01a73ef6-0c4b-4ce0-820f-3344abff62c0",
+   "entityVersion": "draft",
+   "entityNodeId": "connector",
+   "dependencyType": "connector",
+   "dependencyId": "a5921469-a763-4d42-9559-13c24e2bb4e8",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-12-01T11:15:23.395473Z",
+   "updatedAt": "2025-12-01T11:15:38.49247Z"
+  }
+ ]
+}

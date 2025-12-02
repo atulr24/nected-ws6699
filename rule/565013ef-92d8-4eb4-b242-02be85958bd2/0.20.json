@@ -1,0 +1,455 @@
+{
+ "entityType": "rule",
+ "category": "simpleRule",
+ "live": true,
+ "data": {
+  "createdAt": "2025-02-14T06:11:21.236Z",
+  "updatedAt": "2025-02-17T07:01:04.542Z",
+  "isDeleted": false,
+  "testedAt": "2025-02-17T07:00:47.769Z",
+  "publishedAt": "2025-02-17T07:01:04.541Z",
+  "entityId": "565013ef-92d8-4eb4-b242-02be85958bd2",
+  "name": "srDatasrc",
+  "commitId": "commit-93316819-fbe0-4983-ae10-50e6035d107c",
+  "status": "published",
+  "lastVersion": "draft",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Forked from 0.10",
+   "description": "v23",
+   "timeStamp": "2025-02-17T07:01:04.54Z"
+  },
+  "customInput": {
+   
+  },
+  "ruleChain": null,
+  "decisionTable": {
+   "rows": null,
+   "properties": null,
+   "results": null,
+   "firstRow": "",
+   "firstProperty": "",
+   "firstResult": "",
+   "firstAggOutputData": ""
+  },
+  "action": {
+   "then": {
+    "outputData": {
+     
+    },
+    "actionNode": {
+     "actionData_1": {
+ "name": "action_1",
+ "connectorId": "3481419d-6e22-4661-8319-e568d1a6c9b5",
+ "entity": null,
+ "entityId": null,
+ "config": {
+  "actionMethod": "batchUpdateValues",
+  "columnData": {
+ "A": {
+ "columnName": "S.no",
+ "dataType": "numeric",
+ "headerColumnName": "S.no",
+ "order": 0
+},
+ "B": {
+ "columnName": "Issue ",
+ "dataType": "string",
+ "headerColumnName": "Issue",
+ "order": 1
+},
+ "C": {
+ "columnName": "Status",
+ "dataType": "string",
+ "headerColumnName": "Status",
+ "order": 2
+}
+},
+  "columnList": [
+ "A",
+ "B",
+ "C"
+],
+  "data": [
+ {
+  "A": 30,
+  "B": "This is updated",
+  "C": "Pass"
+ }
+],
+  "file": {
+ "label": "Issues DTOptimize",
+ "value": "1JFg5UtNQlTfjeI_VEG_rdihS58fYQwkgLCBBnVxIz_w"
+},
+  "hasHeaders": "yes",
+  "isShared": true,
+  "matchingRows": "{{.nectedExecutionInfo.matchingRows}}",
+  "query": "",
+  "settings": {
+ 
+},
+  "sheet": {
+ "label": "Sheet1",
+ "value": 0
+}
+ },
+ "input": null,
+ "next": "actionData_2"
+},
+     "actionData_2": {
+ "name": "action_2",
+ "connectorId": "3481419d-6e22-4661-8319-e568d1a6c9b5",
+ "entity": null,
+ "entityId": null,
+ "config": {
+  "actionMethod": "addRowsToSheet",
+  "columnData": {
+ "A": {
+ "columnName": "S.no",
+ "dataType": "numeric",
+ "headerColumnName": "S.no",
+ "order": 0
+},
+ "B": {
+ "columnName": "Issue ",
+ "dataType": "string",
+ "headerColumnName": "Issue",
+ "order": 1
+},
+ "C": {
+ "columnName": "Status",
+ "dataType": "string",
+ "headerColumnName": "Status",
+ "order": 2
+}
+},
+  "columnList": [
+ "A",
+ "B",
+ "C"
+],
+  "data": [
+ {
+  "A": "{{.globalVar.validAge}}",
+  "B": "{{.globalVar.validName}}",
+  "C": "{{.systemVar.ExecutionId}}"
+ }
+],
+  "file": {
+ "label": "Issues DTOptimize",
+ "value": "1JFg5UtNQlTfjeI_VEG_rdihS58fYQwkgLCBBnVxIz_w"
+},
+  "hasHeaders": "yes",
+  "isShared": true,
+  "query": "",
+  "settings": {
+ 
+},
+  "sheet": {
+ "label": "Sheet1",
+ "value": 0
+}
+ },
+ "input": null,
+ "next": "actionData_3"
+},
+     "actionData_3": {
+ "name": "action_3",
+ "connectorId": "e289bd38-f84c-420b-b6bb-cb153098a03e",
+ "entity": null,
+ "entityId": null,
+ "config": {
+  "action": "sendMessage",
+  "actionMethod": "sendMessage",
+  "channel": {
+ "is_private": false,
+ "label": "atul-channel",
+ "value": "atul-channel"
+},
+  "query": "",
+  "settings": {
+ 
+},
+  "text": "Hello from \"{{.globalVar.validName}}\" on \"{{.globalVar.validDate}}\" \"{{.systemVar.CurrentTime}}\" DATEPARSE(\"{{.globalVar.validDate}}\")",
+  "tokenType": "userToken"
+ },
+ "input": null,
+ "next": "actionData_4"
+},
+     "actionData_4": {
+ "name": "updateRowIssue",
+ "connectorId": "3481419d-6e22-4661-8319-e568d1a6c9b5",
+ "entity": null,
+ "entityId": null,
+ "config": {
+  "actionMethod": "batchUpdateValues",
+  "columnData": {
+ "A": {
+ "columnName": "S.no",
+ "dataType": "numeric",
+ "headerColumnName": "S.no",
+ "order": 0
+},
+ "B": {
+ "columnName": "Issue ",
+ "dataType": "string",
+ "headerColumnName": "Issue",
+ "order": 1
+},
+ "C": {
+ "columnName": "Status",
+ "dataType": "string",
+ "headerColumnName": "Status",
+ "order": 2
+}
+},
+  "columnList": [
+ "A",
+ "B",
+ "C"
+],
+  "data": [
+ {
+  "A": 30,
+  "B": "This is updated",
+  "C": "Pass"
+ }
+],
+  "file": {
+ "label": "Issues DTOptimize",
+ "value": "1JFg5UtNQlTfjeI_VEG_rdihS58fYQwkgLCBBnVxIz_w"
+},
+  "hasHeaders": "yes",
+  "isShared": true,
+  "matchingRows": "{{.nectedExecutionInfo.matchingRows}}",
+  "query": "",
+  "settings": {
+ 
+},
+  "sheet": {
+ "label": "Sheet1",
+ "value": 0
+}
+ },
+ "input": null,
+ "next": ""
+}
+    },
+    "firstOutputData": "",
+    "firstActionNode": "actionData_1"
+   },
+   "else": {
+    "outputData": {
+     
+    },
+    "actionNode": {
+     
+    },
+    "firstOutputData": "",
+    "firstActionNode": ""
+   }
+  },
+  "conditions": {
+   "nodes": {
+    "rule_01": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "",
+ "dataType": "",
+ "nodeType": "group",
+ "attribute": "",
+ "query": "",
+ "parent": "",
+ "children": [
+  "rule_02"
+ ],
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_02": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "ex",
+ "dataType": "date",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_01",
+ "children": null,
+ "leftNode": [
+  "rule_03"
+ ],
+ "rightNode": [],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_03": {
+ "value": null,
+ "sourceType": "globalVar",
+ "name": "",
+ "operator": "",
+ "dataType": "date",
+ "nodeType": "params",
+ "attribute": "validDate",
+ "query": "",
+ "parent": "rule_02",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+}
+   },
+   "startNode": "rule_01"
+  },
+  "firstCustomInput": "",
+  "firstRuleChain": "",
+  "ruleSetPolicy": "",
+  "description": "",
+  "policy": "",
+  "version": "0.20",
+  "comment": "",
+  "type": "simpleRule",
+  "dataSetId": "91569e6b-a6a7-40fe-920e-d179c003c767",
+  "ruleSet": null,
+  "settings": {
+   "startAt": "0001-01-01T00:00:00Z",
+   "endAt": "0001-01-01T00:00:00Z",
+   "event": null,
+   "api": {
+    "isEnabled": true,
+    "isPrivate": true
+   },
+   "isEnabled": true,
+   "auditIO": false,
+   "cachingInfo": {
+    "Enabled": false,
+    "Duration": {
+     "Value": 0,
+     "Unit": "d"
+    },
+    "CacheKeys": ""
+   },
+   "timezone": "",
+   "dateFormat": "",
+   "timeout": 0,
+   "timeoutAsync": 0,
+   "timeoutCron": 0
+  },
+  "isDemo": false,
+  "warnings": [
+   "Dataset is attached in rule input but not used inside any condition or used only with Any operator."
+  ],
+  "schemaVersion": "0.1.1"
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-93316819-fbe0-4983-ae10-50e6035d107c",
+   "entityType": "rule",
+   "entityId": "565013ef-92d8-4eb4-b242-02be85958bd2",
+   "entityVersion": "0.20",
+   "entityNodeId": "dataSet",
+   "dependencyType": "dataSet",
+   "dependencyId": "91569e6b-a6a7-40fe-920e-d179c003c767",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-02-17T06:59:08.946373Z",
+   "updatedAt": "2025-02-17T07:01:04.550244Z"
+  },
+  {
+   "entityCommitId": "commit-93316819-fbe0-4983-ae10-50e6035d107c",
+   "entityType": "rule",
+   "entityId": "565013ef-92d8-4eb4-b242-02be85958bd2",
+   "entityVersion": "0.20",
+   "entityNodeId": "then-actionData_4",
+   "dependencyType": "connector",
+   "dependencyId": "3481419d-6e22-4661-8319-e568d1a6c9b5",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-02-17T06:57:10.48241Z",
+   "updatedAt": "2025-02-17T07:01:04.550244Z"
+  },
+  {
+   "entityCommitId": "commit-93316819-fbe0-4983-ae10-50e6035d107c",
+   "entityType": "rule",
+   "entityId": "565013ef-92d8-4eb4-b242-02be85958bd2",
+   "entityVersion": "0.20",
+   "entityNodeId": "then-actionData_3",
+   "dependencyType": "connector",
+   "dependencyId": "e289bd38-f84c-420b-b6bb-cb153098a03e",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-02-17T06:54:19.28312Z",
+   "updatedAt": "2025-02-17T07:01:04.550244Z"
+  },
+  {
+   "entityCommitId": "commit-93316819-fbe0-4983-ae10-50e6035d107c",
+   "entityType": "rule",
+   "entityId": "565013ef-92d8-4eb4-b242-02be85958bd2",
+   "entityVersion": "0.20",
+   "entityNodeId": "validAge",
+   "dependencyType": "variable",
+   "dependencyId": "c7778a62-a0ec-4d5e-ace8-82df14b2b75c",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-02-17T06:54:13.454235Z",
+   "updatedAt": "2025-02-17T07:01:04.550244Z"
+  },
+  {
+   "entityCommitId": "commit-93316819-fbe0-4983-ae10-50e6035d107c",
+   "entityType": "rule",
+   "entityId": "565013ef-92d8-4eb4-b242-02be85958bd2",
+   "entityVersion": "0.20",
+   "entityNodeId": "then-actionData_2",
+   "dependencyType": "connector",
+   "dependencyId": "3481419d-6e22-4661-8319-e568d1a6c9b5",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-02-17T06:53:49.609593Z",
+   "updatedAt": "2025-02-17T07:01:04.550244Z"
+  },
+  {
+   "entityCommitId": "commit-93316819-fbe0-4983-ae10-50e6035d107c",
+   "entityType": "rule",
+   "entityId": "565013ef-92d8-4eb4-b242-02be85958bd2",
+   "entityVersion": "0.20",
+   "entityNodeId": "validName",
+   "dependencyType": "variable",
+   "dependencyId": "26fe8bd5-5a5d-4e72-8dec-31294cf649ad",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-02-17T06:53:42.556938Z",
+   "updatedAt": "2025-02-17T07:01:04.550244Z"
+  },
+  {
+   "entityCommitId": "commit-93316819-fbe0-4983-ae10-50e6035d107c",
+   "entityType": "rule",
+   "entityId": "565013ef-92d8-4eb4-b242-02be85958bd2",
+   "entityVersion": "0.20",
+   "entityNodeId": "validDate",
+   "dependencyType": "variable",
+   "dependencyId": "e3eb0347-18b6-42d1-8207-8877b63858eb",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-02-17T06:53:03.922897Z",
+   "updatedAt": "2025-02-17T07:01:04.550244Z"
+  },
+  {
+   "entityCommitId": "commit-93316819-fbe0-4983-ae10-50e6035d107c",
+   "entityType": "rule",
+   "entityId": "565013ef-92d8-4eb4-b242-02be85958bd2",
+   "entityVersion": "0.20",
+   "entityNodeId": "then-actionData_1",
+   "dependencyType": "connector",
+   "dependencyId": "3481419d-6e22-4661-8319-e568d1a6c9b5",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-02-17T06:53:03.921703Z",
+   "updatedAt": "2025-02-17T07:01:04.550244Z"
+  }
+ ]
+}

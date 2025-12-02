@@ -1,0 +1,375 @@
+{
+ "entityType": "rule",
+ "category": "simpleRule",
+ "data": {
+  "createdAt": "2025-01-28T11:50:52.548Z",
+  "updatedAt": "2025-01-29T06:34:26.343617Z",
+  "isDeleted": false,
+  "testedAt": "2025-01-28T13:02:35.529Z",
+  "publishedAt": "0001-01-01T00:00:00Z",
+  "entityId": "4b43c47a-15bf-4d36-8f8b-1d45c328373e",
+  "name": "srsr",
+  "commitId": "commit-f83f5b85-5ab3-4b67-aeed-727a5da6637c",
+  "status": "draft",
+  "lastVersion": "",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-01-28 11:50:52",
+   "timeStamp": "2025-01-28T11:50:52.548806038Z"
+  },
+  "customInput": {
+   "isTrue": {
+ "name": "isTrue",
+ "dataType": "boolean",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": true,
+ "config": null,
+ "next": "",
+ "previous": "",
+ "schemaId": ""
+}
+  },
+  "ruleChain": null,
+  "decisionTable": {
+   "rows": null,
+   "properties": null,
+   "results": null,
+   "firstRow": "",
+   "firstProperty": "",
+   "firstResult": "",
+   "firstAggOutputData": ""
+  },
+  "action": {
+   "then": {
+    "outputData": {
+     "Date": {
+ "name": "Date",
+ "dataType": "date",
+ "returnType": "date",
+ "value": "2025-01-28",
+ "next": "DateTime",
+ "executedValue": "2025-01-28",
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "DateTime": {
+ "name": "DateTime",
+ "dataType": "dateTime",
+ "returnType": "dateTime",
+ "value": "2025-01-28T18:30:00+05:30",
+ "next": "Numeric",
+ "executedValue": "2025-01-28T18:30:00+05:30",
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "List": {
+ "name": "List",
+ "dataType": "list",
+ "returnType": "list",
+ "value": "[1,2,3,4,56,7,8,9,10\n \t]",
+ "next": "Test",
+ "executedValue": [
+  1,
+  2,
+  3,
+  4,
+  56,
+  7,
+  8,
+  9,
+  10
+ ],
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "Numeric": {
+ "name": "Numeric",
+ "dataType": "numeric",
+ "returnType": "numeric",
+ "value": 20,
+ "next": "jscode",
+ "executedValue": 20,
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "Res1": {
+ "name": "Res1",
+ "dataType": "list",
+ "returnType": "list",
+ "value": "[\"jj\"\n \t]",
+ "next": "Res2",
+ "executedValue": [
+  "jj"
+ ],
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "Res2": {
+ "name": "Res2",
+ "dataType": "list",
+ "returnType": "list",
+ "value": "[\n      {\n        \"defaultOutputData\": true,\n        \"key_name_1\": [\n          [\n            \"Atul\",\n            1,\n            2,\n            {\n              \"name\": {\n                \"id\": \"1\"\n              }\n            },\n            [\n              \"uri\",\n              \"222222222222\",\n              [\n                2,\n                3,\n                4,\n                5,\n                [\n                  5,\n                  7,\n                  8,\n                  {\n                    \"name\": \"Json3\"\n                  },\n                  {\n                    \"level4\": {\n                      \"level5\": {\n                        \"level6\": \"level7\"\n                      }\n                    }\n                  }\n                ]\n              ]\n            ]\n          ]\n        ]\n      }\n    ]",
+ "next": "Res3",
+ "executedValue": [
+  {
+   "defaultOutputData": true,
+   "key_name_1": [
+ [
+  "Atul",
+  1,
+  2,
+  {
+   "name": {
+ "id": "1"
+}
+  },
+  [
+   "uri",
+   "222222222222",
+   [
+    2,
+    3,
+    4,
+    5,
+    [
+     5,
+     7,
+     8,
+     {
+      "name": "Json3"
+     },
+     {
+      "level4": {
+ "level5": {
+ "level6": "level7"
+}
+}
+     }
+    ]
+   ]
+  ]
+ ]
+]
+  }
+ ],
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "Res3": {
+ "name": "Res3",
+ "dataType": "list",
+ "returnType": "list",
+ "value": "[{\"abc\":\"def\"}\n \t]",
+ "next": "Res4",
+ "executedValue": [
+  {
+   "abc": "def"
+  }
+ ],
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "Res4": {
+ "name": "Res4",
+ "dataType": "json",
+ "returnType": "json",
+ "value": "{\n \t\"_comment 1\": \"This is a standard JSON. which supports input params, database attributes etc. as tokensied atrributes. Allowed list of token is available at the above link.\",\n \t\n \t  \"Level1\":{\n \t    \"Level2\":{\n \t      \"Level3\":{\n \t      \"Level4\":\"Four\"\n \t    }\n \t  }\n \t}\n}\n",
+ "next": "Date",
+ "executedValue": {
+  "Level1": {
+ "Level2": {
+ "Level3": {
+ "Level4": "Four"
+}
+}
+},
+  "_comment 1": "This is a standard JSON. which supports input params, database attributes etc. as tokensied atrributes. Allowed list of token is available at the above link."
+ },
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "Test": {
+ "name": "Test",
+ "dataType": "string",
+ "returnType": "string",
+ "value": "Value",
+ "next": "key_name_11",
+ "executedValue": "Value",
+ "attribute": "",
+ "source": "",
+ "schemaId": "58cb0472-c42d-4fb7-a89f-6b4c28e81eac"
+},
+     "jscode": {
+ "name": "jscode",
+ "dataType": "jsFormula",
+ "returnType": "number",
+ "value": "DATEDIFF(\"{{.outputData.Date}}\", \"{{.systemVar.CurrentTime}}\", \"Second\")",
+ "next": "List",
+ "executedValue": -46912,
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "key_name_11": {
+ "name": "key_name_11",
+ "dataType": "json",
+ "returnType": "json",
+ "value": null,
+ "next": "key_name_12",
+ "executedValue": null,
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "key_name_12": {
+ "name": "key_name_12",
+ "dataType": "jsFormula",
+ "returnType": "",
+ "value": null,
+ "next": "",
+ "executedValue": null,
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+}
+    },
+    "actionNode": {
+     
+    },
+    "firstOutputData": "Res1",
+    "firstActionNode": ""
+   },
+   "else": {
+    "outputData": {
+     
+    },
+    "actionNode": {
+     
+    },
+    "firstOutputData": "",
+    "firstActionNode": ""
+   }
+  },
+  "conditions": {
+   "nodes": {
+    "rule_01": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "",
+ "dataType": "",
+ "nodeType": "group",
+ "attribute": "",
+ "query": "",
+ "parent": "",
+ "children": [
+  "rule_02"
+ ],
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_02": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "t",
+ "dataType": "boolean",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_01",
+ "children": null,
+ "leftNode": [
+  "rule_03"
+ ],
+ "rightNode": [],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_03": {
+ "value": null,
+ "sourceType": "customInput",
+ "name": "",
+ "operator": "",
+ "dataType": "boolean",
+ "nodeType": "params",
+ "attribute": "isTrue",
+ "query": "",
+ "parent": "rule_02",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+}
+   },
+   "startNode": "rule_01"
+  },
+  "firstCustomInput": "isTrue",
+  "firstRuleChain": "",
+  "ruleSetPolicy": "",
+  "description": "",
+  "policy": "",
+  "version": "draft",
+  "comment": "",
+  "type": "simpleRule",
+  "dataSetId": "",
+  "ruleSet": null,
+  "settings": {
+   "startAt": "0001-01-01T00:00:00Z",
+   "endAt": "0001-01-01T00:00:00Z",
+   "event": null,
+   "api": {
+    "isEnabled": true,
+    "isPrivate": true
+   },
+   "isEnabled": true,
+   "auditIO": false,
+   "cachingInfo": {
+    "Enabled": false,
+    "Duration": {
+     "Value": 0,
+     "Unit": ""
+    },
+    "CacheKeys": ""
+   },
+   "timezone": "",
+   "dateFormat": "",
+   "timeout": 0,
+   "timeoutAsync": 0,
+   "timeoutCron": 0
+  },
+  "isDemo": false,
+  "warnings": [],
+  "schemaVersion": "0.1.1"
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-f83f5b85-5ab3-4b67-aeed-727a5da6637c",
+   "entityType": "rule",
+   "entityId": "4b43c47a-15bf-4d36-8f8b-1d45c328373e",
+   "entityVersion": "draft",
+   "entityNodeId": "output-then-Test",
+   "dependencyType": "module_schema",
+   "dependencyId": "58cb0472-c42d-4fb7-a89f-6b4c28e81eac",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-01-29T06:33:39.449553Z",
+   "updatedAt": "2025-01-29T06:34:26.352526Z"
+  }
+ ]
+}

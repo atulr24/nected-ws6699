@@ -1,0 +1,18 @@
+{
+ "entityType": "module_schema",
+ "data": {
+  "createdAt": "2025-09-03T08:54:10.285Z",
+  "updatedAt": "2025-09-03T08:54:10.285Z",
+  "isDeleted": false,
+  "entityId": "09a91eeb-bdf2-4d6b-98be-8597f785a6a1",
+  "name": "hj",
+  "moduleId": "e52ebbac-a7e4-4343-a651-70c8e2c9fca8",
+  "dataType": "string",
+  "usageType": "optional",
+  "options": [
+   {
+    "value": "random"
+   }
+  ]
+ }
+}

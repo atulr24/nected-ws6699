@@ -1,0 +1,18 @@
+{
+ "entityType": "module_schema",
+ "data": {
+  "createdAt": "2025-05-29T10:00:36.558Z",
+  "updatedAt": "2025-05-29T10:00:57.297904Z",
+  "isDeleted": false,
+  "entityId": "90ed565e-2352-42d2-b68a-8f5d8ff58a2a",
+  "name": "bbn",
+  "moduleId": "15814c4a-9421-4fec-abf2-1ff026afb66f",
+  "dataType": "string",
+  "usageType": "optional",
+  "options": [
+   {
+    "value": "ds"
+   }
+  ]
+ }
+}

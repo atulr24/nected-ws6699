@@ -1,0 +1,14 @@
+{
+ "entityType": "module_schema",
+ "data": {
+  "createdAt": "2025-09-03T07:41:51.477Z",
+  "updatedAt": "2025-09-03T07:41:51.477Z",
+  "isDeleted": false,
+  "entityId": "e89fd4b8-d8ee-4ad4-b83e-8956b8a440c3",
+  "name": "sd",
+  "moduleId": "83128b71-ce88-44a1-a4e7-b193605b69e7",
+  "dataType": "numeric",
+  "usageType": "optional",
+  "options": null
+ }
+}

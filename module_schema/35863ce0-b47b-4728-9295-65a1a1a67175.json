@@ -1,0 +1,21 @@
+{
+ "entityType": "module_schema",
+ "data": {
+  "createdAt": "2025-05-29T10:41:05.13Z",
+  "updatedAt": "2025-05-29T10:41:05.13Z",
+  "isDeleted": false,
+  "entityId": "35863ce0-b47b-4728-9295-65a1a1a67175",
+  "name": "er",
+  "moduleId": "8a09d3df-fda3-4f65-aeef-8dcd565bca3d",
+  "dataType": "string",
+  "usageType": "optional",
+  "options": [
+   {
+    "value": "rfrg"
+   },
+   {
+    "value": "wer"
+   }
+  ]
+ }
+}

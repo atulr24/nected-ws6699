@@ -1,0 +1,33 @@
+{
+ "entityType": "variable",
+ "data": {
+  "createdAt": "2025-04-29T12:53:54.467Z",
+  "updatedAt": "2025-05-19T06:56:31.119742Z",
+  "isDeleted": false,
+  "commitId": "",
+  "status": "",
+  "lastVersion": "",
+  "isLive": null,
+  "commitInfo": {
+   "timeStamp": "0001-01-01T00:00:00Z"
+  },
+  "entityId": "98a716e6-996e-471b-83e3-350b8179c31f",
+  "name": "FinalJson",
+  "category": "globalVar",
+  "scope": "workspace",
+  "dataType": "json",
+  "value": {
+   "data": {
+    "environment": "staging",
+    "params": {
+ "Age": 28,
+ "Name": "Atul"
+}
+   },
+   "isSecret": false,
+   "canReset": true
+  },
+  "isFunction": false,
+  "functionName": ""
+ }
+}

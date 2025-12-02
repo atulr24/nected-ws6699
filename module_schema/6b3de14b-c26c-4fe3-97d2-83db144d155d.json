@@ -1,0 +1,24 @@
+{
+ "entityType": "module_schema",
+ "data": {
+  "createdAt": "2025-07-07T08:26:36.957Z",
+  "updatedAt": "2025-07-07T08:26:36.957Z",
+  "isDeleted": false,
+  "entityId": "6b3de14b-c26c-4fe3-97d2-83db144d155d",
+  "name": "sdsd",
+  "moduleId": "4e68cfa7-a211-4276-a3d7-9bec65f20f87",
+  "dataType": "string",
+  "usageType": "optional",
+  "options": [
+   {
+    "value": "Atul"
+   },
+   {
+    "value": "Raizada"
+   },
+   {
+    "value": "Kumar"
+   }
+  ]
+ }
+}

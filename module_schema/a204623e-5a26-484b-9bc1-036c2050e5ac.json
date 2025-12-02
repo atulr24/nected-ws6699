@@ -1,0 +1,36 @@
+{
+ "entityType": "module_schema",
+ "data": {
+  "createdAt": "2025-07-07T08:26:36.963Z",
+  "updatedAt": "2025-07-07T08:26:36.963Z",
+  "isDeleted": false,
+  "entityId": "a204623e-5a26-484b-9bc1-036c2050e5ac",
+  "name": "NUmeric",
+  "moduleId": "4e68cfa7-a211-4276-a3d7-9bec65f20f87",
+  "dataType": "numeric",
+  "usageType": "optional",
+  "options": [
+   {
+    "value": 7
+   },
+   {
+    "value": 10
+   },
+   {
+    "value": 11
+   },
+   {
+    "value": 20
+   },
+   {
+    "value": 23
+   },
+   {
+    "value": 23
+   },
+   {
+    "value": 25
+   }
+  ]
+ }
+}

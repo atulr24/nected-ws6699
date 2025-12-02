@@ -1,0 +1,99 @@
+{
+ "entityType": "dataSet",
+ "category": "dataSet",
+ "data": {
+  "createdAt": "2025-02-13T11:36:23.745Z",
+  "updatedAt": "2025-02-13T11:36:37.116772Z",
+  "isDeleted": false,
+  "publishedAt": "2025-02-13T11:36:37.102Z",
+  "testedAt": "2025-02-13T11:36:26.464Z",
+  "entityId": "0c9c0368-32ca-4b02-b31c-4d9625f6736e",
+  "name": "newMongo",
+  "commitId": "commit-98d160c7-2a37-4a3b-ba3c-ce0c3de61b33",
+  "status": "published",
+  "lastVersion": "draft",
+  "isLive": true,
+  "commitInfo": {
+   "title": "v1",
+   "description": "v1",
+   "timeStamp": "2025-02-13T11:36:37.101Z"
+  },
+  "fields": {
+   "Bool": {
+ "ColumnName": "Bool",
+ "DataType": "boolean",
+ "Order": 3,
+ "ExecutedValue": false
+},
+   "Integer": {
+ "ColumnName": "Integer",
+ "DataType": "string",
+ "Order": 2,
+ "ExecutedValue": "100"
+},
+   "_id": {
+ "ColumnName": "_id",
+ "DataType": "objectid",
+ "Order": 4,
+ "ExecutedValue": "5a9427648b0beebeb6957b51"
+},
+   "date": {
+ "ColumnName": "date",
+ "DataType": "dateTime",
+ "Order": 1,
+ "ExecutedValue": "1990-09-16T04:42:56Z"
+},
+   "email": {
+ "ColumnName": "email",
+ "DataType": "string",
+ "Order": 6,
+ "ExecutedValue": "christopher_robinson@fakegmail.com"
+},
+   "movie_id": {
+ "ColumnName": "movie_id",
+ "DataType": "objectid",
+ "Order": 7,
+ "ExecutedValue": "573a1391f29313caabcd7da6"
+},
+   "name": {
+ "ColumnName": "name",
+ "DataType": "string",
+ "Order": 5,
+ "ExecutedValue": "email@email.com"
+},
+   "text": {
+ "ColumnName": "text",
+ "DataType": "json",
+ "Order": 8,
+ "ExecutedValue": {
+  "$cond": {
+ "else": "NegativeReview",
+ "if": {
+ "$eq": [
+ "$Bool",
+ true
+]
+},
+ "then": "PositiveReview"
+}
+ }
+}
+  },
+  "description": "",
+  "query": "db.comments.find({})",
+  "params": {
+   
+  },
+  "version": "0.10",
+  "connectorId": "7ca037e9-eab8-409f-8eed-a4e35324d146",
+  "isDemo": false,
+  "settings": {
+   "durationUnit": "m",
+   "rowLimit": 1000,
+   "durationValue": 5,
+   "cacheEnabled": true,
+   "timezone": "",
+   "dateFormat": ""
+  }
+ }
+}

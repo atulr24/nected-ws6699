@@ -1,0 +1,231 @@
+{
+ "entityType": "rule",
+ "category": "simpleRule",
+ "data": {
+  "createdAt": "2025-02-20T10:06:23.417Z",
+  "updatedAt": "2025-02-20T10:41:17.054438Z",
+  "isDeleted": false,
+  "testedAt": "2025-02-20T10:06:58.228Z",
+  "publishedAt": "0001-01-01T00:00:00Z",
+  "entityId": "1f05ce54-8001-4be8-99c6-e795a41c2bcb",
+  "name": "test",
+  "commitId": "commit-ae7e6187-d9e4-4926-9b38-516625d2f55e",
+  "status": "draft",
+  "lastVersion": "",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-02-20 10:06:23",
+   "timeStamp": "2025-02-20T10:06:23.417938673Z"
+  },
+  "customInput": null,
+  "ruleChain": null,
+  "decisionTable": {
+   "rows": null,
+   "properties": null,
+   "results": null,
+   "firstRow": "",
+   "firstProperty": "",
+   "firstResult": "",
+   "firstAggOutputData": ""
+  },
+  "action": {
+   "then": {
+    "outputData": {
+     "key_name_1": {
+ "name": "key_name_1",
+ "dataType": "date",
+ "returnType": "date",
+ "value": "2025-02-20",
+ "next": "",
+ "executedValue": "2025-02-20",
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+}
+    },
+    "actionNode": {
+     
+    },
+    "firstOutputData": "key_name_1",
+    "firstActionNode": ""
+   },
+   "else": {
+    "outputData": {
+     "key_name_2": {
+ "name": "key_name_2",
+ "dataType": "jsFormula",
+ "returnType": "number",
+ "value": "DATEDIFF(\"{{.globalVar.validDate}}\", \"{{.systemVar.Today}}\", \"Day\")\n",
+ "next": "key_name_3",
+ "executedValue": -13,
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "key_name_3": {
+ "name": "key_name_3",
+ "dataType": "excelFormula",
+ "returnType": "datetime-local",
+ "value": "DATEPARSE(\"{{.globalVar.validDate}}\")",
+ "next": "",
+ "executedValue": "2025-02-07T00:00:00Z",
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+}
+    },
+    "actionNode": {
+     
+    },
+    "firstOutputData": "key_name_2",
+    "firstActionNode": ""
+   }
+  },
+  "conditions": {
+   "nodes": {
+    "rule_01": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "and",
+ "dataType": "",
+ "nodeType": "group",
+ "attribute": "",
+ "query": "",
+ "parent": "",
+ "children": [
+  "rule_m7d7o6t1snzuyiiwf3"
+ ],
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_03": {
+ "value": null,
+ "sourceType": "globalVar",
+ "name": "",
+ "operator": "",
+ "dataType": "dateTime",
+ "nodeType": "params",
+ "attribute": "TestTime",
+ "query": "",
+ "parent": "rule_02",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_m7d6gsf7fbbksqqhfi4": {
+ "value": {
+  "FUNC_NAME": "relativeDate",
+  "duration": 7,
+  "subOp": "next",
+  "unit": "d",
+  "value": "2025-02-19T16:10:00+05:30"
+ },
+ "sourceType": "",
+ "name": "",
+ "operator": "",
+ "dataType": "dateTime",
+ "nodeType": "noCodeFunc",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_02",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_m7d7o6t1snzuyiiwf3": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "eq",
+ "dataType": "dateTime",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_01",
+ "children": null,
+ "leftNode": [
+  "rule_03"
+ ],
+ "rightNode": [
+  "rule_m7d6gsf7fbbksqqhfi4"
+ ],
+ "siblingIndex": 2,
+ "returnType": ""
+}
+   },
+   "startNode": "rule_01"
+  },
+  "firstCustomInput": "",
+  "firstRuleChain": "",
+  "ruleSetPolicy": "",
+  "description": "",
+  "policy": "",
+  "version": "draft",
+  "comment": "",
+  "type": "simpleRule",
+  "dataSetId": "",
+  "ruleSet": null,
+  "settings": {
+   "startAt": "2025-02-11T18:30:00Z",
+   "endAt": "2025-02-18T18:30:00Z",
+   "event": null,
+   "api": {
+    "isEnabled": true,
+    "isPrivate": true
+   },
+   "isEnabled": true,
+   "auditIO": false,
+   "cachingInfo": {
+    "Enabled": false,
+    "Duration": {
+     "Value": 0,
+     "Unit": "d"
+    },
+    "CacheKeys": ""
+   },
+   "timezone": "",
+   "dateFormat": "",
+   "timeout": 0,
+   "timeoutAsync": 0,
+   "timeoutCron": 0
+  },
+  "isDemo": false,
+  "warnings": [],
+  "schemaVersion": "0.1.1"
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-ae7e6187-d9e4-4926-9b38-516625d2f55e",
+   "entityType": "rule",
+   "entityId": "1f05ce54-8001-4be8-99c6-e795a41c2bcb",
+   "entityVersion": "draft",
+   "entityNodeId": "validDate",
+   "dependencyType": "variable",
+   "dependencyId": "e3eb0347-18b6-42d1-8207-8877b63858eb",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-02-20T10:22:01.79232Z",
+   "updatedAt": "2025-02-20T10:41:17.060579Z"
+  },
+  {
+   "entityCommitId": "commit-ae7e6187-d9e4-4926-9b38-516625d2f55e",
+   "entityType": "rule",
+   "entityId": "1f05ce54-8001-4be8-99c6-e795a41c2bcb",
+   "entityVersion": "draft",
+   "entityNodeId": "TestTime",
+   "dependencyType": "variable",
+   "dependencyId": "a2f80a7c-4714-4cf3-9474-9baf06fcc220",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-02-20T10:06:32.42203Z",
+   "updatedAt": "2025-02-20T10:41:17.059889Z"
+  }
+ ]
+}

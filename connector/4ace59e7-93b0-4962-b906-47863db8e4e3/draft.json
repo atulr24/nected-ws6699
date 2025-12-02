@@ -1,0 +1,16 @@
+{
+ "entityType": "connector",
+ "category": "restAPI",
+ "data": {
+  "createdAt": "2025-02-13T09:04:30.506Z",
+  "updatedAt": "2025-02-13T09:04:35.421125Z",
+  "isDeleted": false,
+  "entityId": "4ace59e7-93b0-4962-b906-47863db8e4e3",
+  "name": "random",
+  "isDemo": false,
+  "category": "api",
+  "isSource": false,
+  "isAction": true,
+  "isTrigger": true
+ }
+}

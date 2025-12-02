@@ -1,0 +1,16 @@
+{
+ "entityType": "connector",
+ "category": "openai",
+ "data": {
+  "createdAt": "2025-12-01T11:34:43.866Z",
+  "updatedAt": "2025-12-01T11:35:12.403188Z",
+  "isDeleted": false,
+  "entityId": "8c716ad1-2c79-40ac-a623-8dcacba82472",
+  "name": "openAi",
+  "isDemo": false,
+  "category": "ai-provider",
+  "isSource": false,
+  "isAction": true,
+  "isTrigger": true
+ }
+}

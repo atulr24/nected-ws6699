@@ -1,0 +1,147 @@
+{
+ "entityType": "dataSet",
+ "category": "dataSet",
+ "data": {
+  "createdAt": "2025-03-13T08:21:02.592Z",
+  "updatedAt": "2025-03-18T11:33:29.531292Z",
+  "isDeleted": false,
+  "publishedAt": "0001-01-01T00:00:00Z",
+  "testedAt": "2025-03-18T11:33:29.529Z",
+  "entityId": "8d15ac2c-707d-4028-8c96-616564176c33",
+  "name": "Untitledasdadw",
+  "commitId": "commit-3419f966-4b8a-46ee-ac91-b64a527a6f89",
+  "status": "tested",
+  "lastVersion": "",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-03-13 08:21:02",
+   "timeStamp": "2025-03-13T08:21:02.592554845Z"
+  },
+  "fields": {
+   "Age": {
+ "ColumnName": "B",
+ "DataType": "string",
+ "Order": 2,
+ "ExecutedValue": "67Age"
+},
+   "BDAY": {
+ "ColumnName": "J",
+ "DataType": "date",
+ "Order": 10,
+ "ExecutedValue": "07-03-2025"
+},
+   "Data": {
+ "ColumnName": "E",
+ "DataType": "string",
+ "Order": 5,
+ "ExecutedValue": "123"
+},
+   "Date": {
+ "ColumnName": "I",
+ "DataType": "date",
+ "Order": 9,
+ "ExecutedValue": "07/02/2025"
+},
+   "DateTime1": {
+ "ColumnName": "M",
+ "DataType": "dateTime",
+ "Order": 13,
+ "ExecutedValue": "10/03/2025 14:30:45"
+},
+   "DateTime2": {
+ "ColumnName": "N",
+ "DataType": "dateTime",
+ "Order": 14,
+ "ExecutedValue": "2025-02-23 11:11:11"
+},
+   "Extra": {
+ "ColumnName": "D",
+ "DataType": "string",
+ "Order": 4,
+ "ExecutedValue": "1989797"
+},
+   "JoiningDate": {
+ "ColumnName": "K",
+ "DataType": "date",
+ "Order": 11,
+ "ExecutedValue": "2025-02-21"
+},
+   "Name": {
+ "ColumnName": "A",
+ "DataType": "string",
+ "Order": 1,
+ "ExecutedValue": "Atul"
+},
+   "NewDate": {
+ "ColumnName": "L",
+ "DataType": "string",
+ "Order": 12,
+ "ExecutedValue": "12-31-2025"
+},
+   "Salary": {
+ "ColumnName": "C",
+ "DataType": "numeric",
+ "Order": 3,
+ "ExecutedValue": 9898989898
+},
+   "for": {
+ "ColumnName": "F",
+ "DataType": "numeric",
+ "Order": 6,
+ "ExecutedValue": 100
+},
+   "testing": {
+ "ColumnName": "H",
+ "DataType": "string",
+ "Order": 8,
+ "ExecutedValue": "sfdddf"
+},
+   "unmapped": {
+ "ColumnName": "G",
+ "DataType": "string",
+ "Order": 7,
+ "ExecutedValue": "czjnczjzj"
+}
+  },
+  "description": "",
+  "query": "",
+  "params": {
+   "file": {
+ "label": "Employees",
+ "value": "1lI5G1xHg18JwP04ibnkQPT0pCYgPE6r68B3URMfrc98"
+},
+   "hasHeader": true,
+   "isShared": true,
+   "sheet": {
+ "label": "Sheet1",
+ "value": 0
+}
+  },
+  "version": "draft",
+  "connectorId": "a2d78add-58df-4468-9536-2b44c5a7578b",
+  "isDemo": false,
+  "settings": {
+   "durationUnit": "m",
+   "rowLimit": 1000,
+   "durationValue": 5,
+   "cacheEnabled": true,
+   "timezone": "Pacific/Midway",
+   "dateFormat": "in"
+  }
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-3419f966-4b8a-46ee-ac91-b64a527a6f89",
+   "entityType": "dataSet",
+   "entityId": "8d15ac2c-707d-4028-8c96-616564176c33",
+   "entityVersion": "draft",
+   "entityNodeId": "connector",
+   "dependencyType": "connector",
+   "dependencyId": "a2d78add-58df-4468-9536-2b44c5a7578b",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-03-13T08:21:02.601638Z",
+   "updatedAt": "2025-03-18T11:33:26.673604Z"
+  }
+ ]
+}

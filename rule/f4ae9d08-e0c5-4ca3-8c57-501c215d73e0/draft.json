@@ -1,0 +1,217 @@
+{
+ "entityType": "rule",
+ "category": "decisionTable",
+ "data": {
+  "createdAt": "2025-06-13T05:52:51.728Z",
+  "updatedAt": "2025-07-21T15:41:21.239824Z",
+  "isDeleted": false,
+  "testedAt": "2025-07-21T15:41:21.239Z",
+  "publishedAt": "0001-01-01T00:00:00Z",
+  "entityId": "f4ae9d08-e0c5-4ca3-8c57-501c215d73e0",
+  "name": "IME",
+  "commitId": "commit-c6bdac6c-0fe8-4fad-a067-13ca813c23cc",
+  "status": "tested",
+  "lastVersion": "",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-06-13 05:52:51",
+   "timeStamp": "2025-06-13T05:52:51.728705924Z"
+  },
+  "customInput": {
+   
+  },
+  "ruleChain": null,
+  "decisionTable": {
+   "rows": {
+    "group_1_0": {
+ "nextId": "",
+ "prevId": "",
+ "firstOutputData": "output_1_4",
+ "isEnabled": true
+}
+   },
+   "properties": {
+    "props_0_1": {
+ "nextId": "props_0_2",
+ "prevId": "",
+ "type": "simpleCondition"
+},
+    "props_0_2": {
+ "nextId": "",
+ "prevId": "props_0_1",
+ "type": "simpleCondition"
+}
+   },
+   "results": {
+    "res_0_4": {
+ "nextId": "",
+ "prevId": "",
+ "dataType": "numeric",
+ "keyName": "keyName",
+ "schemaId": ""
+}
+   },
+   "firstRow": "group_1_0",
+   "firstProperty": "props_0_1",
+   "firstResult": "res_0_4",
+   "firstAggOutputData": ""
+  },
+  "action": {
+   "then": {
+    "outputData": {
+     "output_1_4": {
+ "name": "keyName",
+ "dataType": "numeric",
+ "returnType": "",
+ "value": 2,
+ "next": "",
+ "executedValue": 2,
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+}
+    },
+    "actionNode": {
+     
+    },
+    "firstOutputData": "",
+    "firstActionNode": ""
+   },
+   "else": {
+    "outputData": null,
+    "actionNode": null,
+    "firstOutputData": "",
+    "firstActionNode": ""
+   }
+  },
+  "conditions": {
+   "nodes": {
+    "cond_1_1": {
+ "value": null,
+ "sourceType": "",
+ "name": "js",
+ "operator": "",
+ "dataType": "jsCondition",
+ "nodeType": "jsCondition",
+ "attribute": "",
+ "query": "1===1",
+ "parent": "group_1_0",
+ "children": null,
+ "leftNode": [
+  "props_0_1"
+ ],
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "cond_1_2": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "any",
+ "dataType": "string",
+ "nodeType": "params",
+ "attribute": "",
+ "query": "",
+ "parent": "group_1_0",
+ "children": null,
+ "leftNode": [
+  "props_0_2"
+ ],
+ "rightNode": [],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "group_1_0": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "and",
+ "dataType": "",
+ "nodeType": "group",
+ "attribute": "",
+ "query": "",
+ "parent": "",
+ "children": [
+  "cond_1_1",
+  "cond_1_2"
+ ],
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "props_0_1": {
+ "value": null,
+ "sourceType": "custom",
+ "name": "",
+ "operator": "",
+ "dataType": "jsCondition",
+ "nodeType": "params",
+ "attribute": "sql",
+ "query": "",
+ "parent": "",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "props_0_2": {
+ "value": null,
+ "sourceType": "systemVar",
+ "name": "",
+ "operator": "",
+ "dataType": "string",
+ "nodeType": "params",
+ "attribute": "ExecutionId",
+ "query": "",
+ "parent": "",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+}
+   },
+   "startNode": ""
+  },
+  "firstCustomInput": "",
+  "firstRuleChain": "",
+  "ruleSetPolicy": "",
+  "description": "",
+  "policy": "evaluteAll",
+  "version": "draft",
+  "comment": "",
+  "type": "decisionTable",
+  "dataSetId": "",
+  "ruleSet": null,
+  "settings": {
+   "startAt": "0001-01-01T00:00:00Z",
+   "endAt": "0001-01-01T00:00:00Z",
+   "event": null,
+   "api": {
+    "isEnabled": true,
+    "isPrivate": true
+   },
+   "isEnabled": true,
+   "auditIO": false,
+   "cachingInfo": {
+    "Enabled": false,
+    "Duration": {
+     "Value": 0,
+     "Unit": "d"
+    },
+    "CacheKeys": ""
+   },
+   "timezone": "",
+   "dateFormat": "in",
+   "timeout": 0,
+   "timeoutAsync": 0,
+   "timeoutCron": 0
+  },
+  "isDemo": false,
+  "warnings": [],
+  "schemaVersion": "0.1.1"
+ }
+}

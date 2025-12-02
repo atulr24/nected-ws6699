@@ -1,0 +1,18 @@
+{
+ "entityType": "module_schema",
+ "data": {
+  "createdAt": "2025-05-29T10:17:56.111Z",
+  "updatedAt": "2025-05-29T10:17:56.111Z",
+  "isDeleted": false,
+  "entityId": "a5f6e6b0-e2d9-493e-b4be-e7f0c9fdb1ad",
+  "name": "sdsd",
+  "moduleId": "8a09d3df-fda3-4f65-aeef-8dcd565bca3d",
+  "dataType": "date",
+  "usageType": "optional",
+  "options": [
+   {
+    "value": "2025-05-29"
+   }
+  ]
+ }
+}

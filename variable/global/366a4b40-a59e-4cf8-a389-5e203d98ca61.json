@@ -1,0 +1,69 @@
+{
+ "entityType": "variable",
+ "data": {
+  "createdAt": "2025-07-25T11:39:22.944Z",
+  "updatedAt": "2025-09-30T12:32:24.321249Z",
+  "isDeleted": false,
+  "commitId": "",
+  "status": "",
+  "lastVersion": "",
+  "isLive": null,
+  "commitInfo": {
+   "timeStamp": "0001-01-01T00:00:00Z"
+  },
+  "entityId": "366a4b40-a59e-4cf8-a389-5e203d98ca61",
+  "name": "finalJson",
+  "category": "globalVar",
+  "scope": "workspace",
+  "dataType": "json",
+  "value": {
+   "data": {
+    "cartId": "12345",
+    "currency": "USD",
+    "discount": 10,
+    "items": [
+ {
+  "Ages": [
+ 12,
+ 30,
+ 14,
+ 21,
+ 23,
+ 10
+],
+  "Dates": "2025-11-10",
+  "DatesTime": "2025-11-10T11:12:13+05:30",
+  "productId": "p1001",
+  "productName": "Wireless Mouse",
+  "quantity": 2,
+  "totalPrice": 51.98,
+  "unitPrice": 25.99
+ },
+ {
+  "Ages": [
+ 22,
+ 10,
+ 10
+],
+  "Dates": "2025-11-11",
+  "DatesTime": "2025-11-10T12:12:13+05:30",
+  "productId": "p1002",
+  "productName": "Keyboard",
+  "quantity": 1,
+  "totalPrice": 45,
+  "unitPrice": 45
+ }
+],
+    "shipping": 5,
+    "subtotal": 96.98,
+    "tax": 7.76,
+    "total": 99.74,
+    "userId": "u001"
+   },
+   "isSecret": false,
+   "canReset": false
+  },
+  "isFunction": false,
+  "functionName": ""
+ }
+}

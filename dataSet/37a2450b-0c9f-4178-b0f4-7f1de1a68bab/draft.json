@@ -1,0 +1,114 @@
+{
+ "entityType": "dataSet",
+ "category": "dataSet",
+ "data": {
+  "createdAt": "2025-02-13T10:38:43.771Z",
+  "updatedAt": "2025-02-13T10:39:44.106993Z",
+  "isDeleted": false,
+  "publishedAt": "2025-02-13T10:39:44.095Z",
+  "testedAt": "2025-02-13T10:38:57.19Z",
+  "entityId": "37a2450b-0c9f-4178-b0f4-7f1de1a68bab",
+  "name": "New 1",
+  "commitId": "commit-e9672f08-a6eb-4b58-b13d-4f8acc01471a",
+  "status": "published",
+  "lastVersion": "draft",
+  "isLive": true,
+  "commitInfo": {
+   "title": "Created at 2025-02-13 10:38:43",
+   "description": "v3",
+   "timeStamp": "2025-02-13T10:39:44.095Z"
+  },
+  "fields": {
+   "created_at": {
+ "ColumnName": "created_at",
+ "DataType": "",
+ "Order": 1,
+ "ExecutedValue": null
+},
+   "domain": {
+ "ColumnName": "domain",
+ "DataType": "string",
+ "Order": 2,
+ "ExecutedValue": "localhost:8002"
+},
+   "id": {
+ "ColumnName": "id",
+ "DataType": "numeric",
+ "Order": 9,
+ "ExecutedValue": 3
+},
+   "infra_info": {
+ "ColumnName": "infra_info",
+ "DataType": "",
+ "Order": 3,
+ "ExecutedValue": null
+},
+   "is_deleted": {
+ "ColumnName": "is_deleted",
+ "DataType": "boolean",
+ "Order": 4,
+ "ExecutedValue": false
+},
+   "metadata": {
+ "ColumnName": "metadata",
+ "DataType": "json",
+ "Order": 10,
+ "ExecutedValue": {
+  "dailyLimit": 400
+ }
+},
+   "pre_shared_key": {
+ "ColumnName": "pre_shared_key",
+ "DataType": "string",
+ "Order": 5,
+ "ExecutedValue": "3dfd0877-8daa-4ef7-8b23-bcdbf90667f4"
+},
+   "scheme": {
+ "ColumnName": "scheme",
+ "DataType": "string",
+ "Order": 6,
+ "ExecutedValue": "http"
+},
+   "secret_key": {
+ "ColumnName": "secret_key",
+ "DataType": "string",
+ "Order": 7,
+ "ExecutedValue": "82c4e580-9276-43a4-aaf5-fd83fab69e2d"
+},
+   "type": {
+ "ColumnName": "type",
+ "DataType": "string",
+ "Order": 8,
+ "ExecutedValue": "OPA"
+},
+   "updated_at": {
+ "ColumnName": "updated_at",
+ "DataType": "",
+ "Order": 11,
+ "ExecutedValue": null
+},
+   "whitelist_ips": {
+ "ColumnName": "whitelist_ips",
+ "DataType": "",
+ "Order": 12,
+ "ExecutedValue": null
+}
+  },
+  "description": "",
+  "query": "SELECT * from agent",
+  "params": {
+   
+  },
+  "version": "0.10",
+  "connectorId": "883f931b-64cb-4119-b03e-18bd81b34acc",
+  "isDemo": false,
+  "settings": {
+   "durationUnit": "m",
+   "rowLimit": 1000,
+   "durationValue": 5,
+   "cacheEnabled": true,
+   "timezone": "",
+   "dateFormat": ""
+  }
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "entityType": "dataSet",
+ "category": "dataSet",
+ "live": true,
+ "data": {
+  "createdAt": "2025-02-17T07:38:29.473Z",
+  "updatedAt": "2025-02-17T07:38:50.472Z",
+  "isDeleted": false,
+  "publishedAt": "2025-02-17T07:38:50.469Z",
+  "testedAt": "2025-02-17T07:38:41.407Z",
+  "entityId": "e07ac90c-e1fa-4df4-90e4-14dbbb5b57c0",
+  "name": "SRDs",
+  "commitId": "commit-21fb9f53-fa79-4cf6-a27f-cfe81e06e0e1",
+  "status": "published",
+  "lastVersion": "draft",
+  "isLive": true,
+  "commitInfo": {
+   "title": "Created at 2025-02-17 07:38:29",
+   "description": "v4",
+   "timeStamp": "2025-02-17T07:38:50.469Z"
+  },
+  "fields": {
+   "Age": {
+ "ColumnName": "B",
+ "DataType": "string",
+ "Order": 2,
+ "ExecutedValue": "thisISUpdatedAge"
+},
+   "Data": {
+ "ColumnName": "E",
+ "DataType": "string",
+ "Order": 5,
+ "ExecutedValue": "updatedSOmeHOw"
+},
+   "Date": {
+ "ColumnName": "I",
+ "DataType": "date",
+ "Order": 9,
+ "ExecutedValue": "24/02/1996"
+},
+   "Extra": {
+ "ColumnName": "D",
+ "DataType": "string",
+ "Order": 4,
+ "ExecutedValue": "dummy "
+},
+   "Name": {
+ "ColumnName": "A",
+ "DataType": "string",
+ "Order": 1,
+ "ExecutedValue": "Atul"
+},
+   "Salary": {
+ "ColumnName": "C",
+ "DataType": "numeric",
+ "Order": 3,
+ "ExecutedValue": 1234
+},
+   "for": {
+ "ColumnName": "F",
+ "DataType": "numeric",
+ "Order": 6,
+ "ExecutedValue": 1234553465
+},
+   "testing": {
+ "ColumnName": "H",
+ "DataType": "string",
+ "Order": 8,
+ "ExecutedValue": "sfdddf"
+},
+   "unmapped": {
+ "ColumnName": "G",
+ "DataType": "string",
+ "Order": 7,
+ "ExecutedValue": "czjnczjzj"
+}
+  },
+  "description": "",
+  "query": "",
+  "params": {
+   "file": {
+ "label": "Employees",
+ "value": "1lI5G1xHg18JwP04ibnkQPT0pCYgPE6r68B3URMfrc98"
+},
+   "hasHeader": true,
+   "isShared": false,
+   "sheet": {
+ "label": "Sheet1",
+ "value": 0
+}
+  },
+  "version": "0.10",
+  "connectorId": "3481419d-6e22-4661-8319-e568d1a6c9b5",
+  "isDemo": false,
+  "settings": {
+   "durationUnit": "m",
+   "rowLimit": 1000,
+   "durationValue": 5,
+   "cacheEnabled": true,
+   "timezone": "",
+   "dateFormat": ""
+  }
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-21fb9f53-fa79-4cf6-a27f-cfe81e06e0e1",
+   "entityType": "dataSet",
+   "entityId": "e07ac90c-e1fa-4df4-90e4-14dbbb5b57c0",
+   "entityVersion": "0.10",
+   "entityNodeId": "connector",
+   "dependencyType": "connector",
+   "dependencyId": "3481419d-6e22-4661-8319-e568d1a6c9b5",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-02-17T07:38:29.478524Z",
+   "updatedAt": "2025-02-17T07:38:50.481401Z"
+  }
+ ]
+}

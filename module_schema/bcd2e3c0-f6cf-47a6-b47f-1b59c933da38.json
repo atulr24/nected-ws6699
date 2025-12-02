@@ -1,0 +1,18 @@
+{
+ "entityType": "module_schema",
+ "data": {
+  "createdAt": "2025-05-29T10:18:44.62Z",
+  "updatedAt": "2025-05-29T10:40:21.770138Z",
+  "isDeleted": false,
+  "entityId": "bcd2e3c0-f6cf-47a6-b47f-1b59c933da38",
+  "name": "bnj",
+  "moduleId": "8a09d3df-fda3-4f65-aeef-8dcd565bca3d",
+  "dataType": "dateTime",
+  "usageType": "optional",
+  "options": [
+   {
+    "value": "2025-05-29T15:29:00+05:30"
+   }
+  ]
+ }
+}

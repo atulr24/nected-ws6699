@@ -1,0 +1,443 @@
+{
+ "entityType": "rule",
+ "category": "ruleSet",
+ "data": {
+  "createdAt": "2025-03-04T09:58:17.449Z",
+  "updatedAt": "2025-05-16T10:42:04.812052Z",
+  "isDeleted": false,
+  "testedAt": "2025-05-16T10:40:51.949Z",
+  "publishedAt": "0001-01-01T00:00:00Z",
+  "entityId": "cc54630f-a9cd-4ce9-b1fc-f4ea1d840c01",
+  "name": "mm",
+  "commitId": "commit-3ce3f85d-723c-4250-a799-4e3bb71d704a",
+  "status": "draft",
+  "lastVersion": "",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-03-04 09:58:17",
+   "timeStamp": "2025-03-04T09:58:17.449549105Z"
+  },
+  "customInput": {
+   "Age": {
+ "name": "Age",
+ "dataType": "numeric",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": 28,
+ "config": {
+  
+ },
+ "next": "",
+ "previous": "",
+ "schemaId": ""
+},
+   "BDate": {
+ "name": "BDate",
+ "dataType": "date",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": "2025-04-01",
+ "config": {
+  
+ },
+ "next": "",
+ "previous": "",
+ "schemaId": ""
+},
+   "List": {
+ "name": "List",
+ "dataType": "list",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": [
+  1,
+  2,
+  4,
+  6
+ ],
+ "config": {
+  
+ },
+ "next": "",
+ "previous": "",
+ "schemaId": ""
+},
+   "Lst": {
+ "name": "Lst",
+ "dataType": "list",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": [
+  12,
+  324,
+  234
+ ],
+ "config": {
+  
+ },
+ "next": "",
+ "previous": "",
+ "schemaId": ""
+},
+   "Name": {
+ "name": "Name",
+ "dataType": "string",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": "Atul",
+ "config": {
+  
+ },
+ "next": "",
+ "previous": "",
+ "schemaId": ""
+},
+   "TEst234": {
+ "name": "TEst234",
+ "dataType": "restAPI",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "11ebabb3-003e-4320-9b10-f5a7ad1ae294",
+ "sourceType": "restAPI",
+ "executedValue": {
+  "Body": {
+ "data": [
+ {
+  "color": "#98B2D1",
+  "id": 1,
+  "name": "cerulean",
+  "pantone_value": "15-4020",
+  "year": 2000
+ },
+ {
+  "color": "#C74375",
+  "id": 2,
+  "name": "fuchsia rose",
+  "pantone_value": "17-2031",
+  "year": 2001
+ },
+ {
+  "color": "#BF1932",
+  "id": 3,
+  "name": "true red",
+  "pantone_value": "19-1664",
+  "year": 2002
+ },
+ {
+  "color": "#7BC4C4",
+  "id": 4,
+  "name": "aqua sky",
+  "pantone_value": "14-4811",
+  "year": 2003
+ },
+ {
+  "color": "#E2583E",
+  "id": 5,
+  "name": "tigerlily",
+  "pantone_value": "17-1456",
+  "year": 2004
+ },
+ {
+  "color": "#53B0AE",
+  "id": 6,
+  "name": "blue turquoise",
+  "pantone_value": "15-5217",
+  "year": 2005
+ }
+],
+ "page": 1,
+ "per_page": 6,
+ "support": {
+ "text": "Tired of writing endless social media content? Let Content Caddy generate it for you.",
+ "url": "https://contentcaddy.io?utm_source=reqres&utm_medium=json&utm_campaign=referral"
+},
+ "total": 12,
+ "total_pages": 2
+},
+  "Headers": {
+ "Access-Control-Allow-Origin": "*",
+ "Age": "505",
+ "Cache-Control": "max-age=14400",
+ "Cf-Cache-Status": "HIT",
+ "Cf-Ray": "93e7c7acfa3954fb-DEL",
+ "Content-Type": "application/json; charset=utf-8",
+ "Date": "Mon, 12 May 2025 06:15:09 GMT",
+ "Etag": "W/\"2fb-zJ/iiAzm4zf7SruyfEtNo0xEDoY\"",
+ "Nel": "{\"report_to\":\"heroku-nel\",\"max_age\":3600,\"success_fraction\":0.005,\"failure_fraction\":0.05,\"response_headers\":[\"Via\"]}",
+ "Ratelimit-Limit": "100",
+ "Ratelimit-Policy": "100;w=60",
+ "Ratelimit-Remaining": "97",
+ "Ratelimit-Reset": "7",
+ "Report-To": "{\"group\":\"heroku-nel\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?ts=1747030004&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&s=pGjBxl%2BA1RQ3Fd9%2BIHl7tuIadt8PRU7kTsXhUAuOz8M%3D\"}]}",
+ "Reporting-Endpoints": "heroku-nel=https://nel.heroku.com/reports?ts=1747030004&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&s=pGjBxl%2BA1RQ3Fd9%2BIHl7tuIadt8PRU7kTsXhUAuOz8M%3D",
+ "Server": "cloudflare",
+ "Server-Timing": "cfL4;desc=\"?proto=TCP&rtt=1865&min_rtt=1541&rtt_var=674&sent=6&recv=9&lost=0&retrans=0&sent_bytes=3194&recv_bytes=548&delivery_rate=2570906&cwnd=255&unsent_bytes=0&cid=595042cc8a67a544&ts=23&x=0\"",
+ "Vary": "Accept-Encoding",
+ "Via": "1.1 vegur",
+ "X-Powered-By": "Express"
+},
+  "StatusCode": 200,
+  "error": ""
+ },
+ "config": {
+  "body": null,
+  "bodyParams": null,
+  "contentType": "",
+  "headers": [
+ {
+  "key": "x-api-key",
+  "value": "reqres-free-v1"
+ }
+],
+  "method": "GET",
+  "path": "/api/users?page=2",
+  "query": "",
+  "queryParams": [],
+  "settings": {
+ "cache": {
+ "cacheKeys": "",
+ "duration": {
+ "unit": "d",
+ "value": 0
+},
+ "enabled": false
+}
+}
+ },
+ "next": "",
+ "previous": "",
+ "schemaId": ""
+},
+   "asd": {
+ "name": "asd",
+ "dataType": "json",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": {
+  "_comment 1": "This is a standard JSON. Please enter your JSON object here which can be used an an input to the rule."
+ },
+ "config": {
+  
+ },
+ "next": "",
+ "previous": "",
+ "schemaId": ""
+},
+   "isTrue": {
+ "name": "isTrue",
+ "dataType": "boolean",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": true,
+ "config": {
+  
+ },
+ "next": "",
+ "previous": "",
+ "schemaId": ""
+},
+   "sdf": {
+ "name": "sdf",
+ "dataType": "dateTime",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": "2025-05-13T18:09:51+05:30",
+ "config": {
+  
+ },
+ "next": "",
+ "previous": "",
+ "schemaId": ""
+}
+  },
+  "ruleChain": {
+   "0adbcfe5-289c-45b4-967e-9c4bccdbba04": {
+ "prevRuleId": "a9ddfddb-8634-47e5-bd81-d16d88248934",
+ "nextRuleId": "3af79735-ae49-4671-be3e-8512bb431be6",
+ "isEnabled": true
+},
+   "3af79735-ae49-4671-be3e-8512bb431be6": {
+ "prevRuleId": "0adbcfe5-289c-45b4-967e-9c4bccdbba04",
+ "nextRuleId": "f97dabd1-f0aa-4b1c-943f-df05dbd6c543",
+ "isEnabled": true
+},
+   "6a1ba87e-15fa-44ce-8d43-4e53fe69624b": {
+ "prevRuleId": "f97dabd1-f0aa-4b1c-943f-df05dbd6c543",
+ "nextRuleId": "",
+ "isEnabled": true
+},
+   "a9ddfddb-8634-47e5-bd81-d16d88248934": {
+ "prevRuleId": "",
+ "nextRuleId": "0adbcfe5-289c-45b4-967e-9c4bccdbba04",
+ "isEnabled": true
+},
+   "f97dabd1-f0aa-4b1c-943f-df05dbd6c543": {
+ "prevRuleId": "3af79735-ae49-4671-be3e-8512bb431be6",
+ "nextRuleId": "6a1ba87e-15fa-44ce-8d43-4e53fe69624b",
+ "isEnabled": true
+}
+  },
+  "decisionTable": {
+   "rows": null,
+   "properties": null,
+   "results": null,
+   "firstRow": "",
+   "firstProperty": "",
+   "firstResult": "",
+   "firstAggOutputData": ""
+  },
+  "action": {
+   "then": {
+    "outputData": null,
+    "actionNode": null,
+    "firstOutputData": "",
+    "firstActionNode": ""
+   },
+   "else": {
+    "outputData": null,
+    "actionNode": null,
+    "firstOutputData": "",
+    "firstActionNode": ""
+   }
+  },
+  "conditions": {
+   "nodes": null,
+   "startNode": ""
+  },
+  "firstCustomInput": "",
+  "firstRuleChain": "a9ddfddb-8634-47e5-bd81-d16d88248934",
+  "ruleSetPolicy": "evaluteAll",
+  "description": "",
+  "policy": "",
+  "version": "draft",
+  "comment": "",
+  "type": "ruleSet",
+  "dataSetId": null,
+  "ruleSet": [
+   "a9ddfddb-8634-47e5-bd81-d16d88248934",
+   "0adbcfe5-289c-45b4-967e-9c4bccdbba04",
+   "3af79735-ae49-4671-be3e-8512bb431be6",
+   "f97dabd1-f0aa-4b1c-943f-df05dbd6c543",
+   "6a1ba87e-15fa-44ce-8d43-4e53fe69624b"
+  ],
+  "settings": {
+   "startAt": "0001-01-01T00:00:00Z",
+   "endAt": "0001-01-01T00:00:00Z",
+   "event": null,
+   "api": {
+    "isEnabled": true,
+    "isPrivate": false
+   },
+   "isEnabled": true,
+   "auditIO": false,
+   "cachingInfo": {
+    "Enabled": true,
+    "Duration": {
+     "Value": 3,
+     "Unit": "m"
+    },
+    "CacheKeys": "{{.customInput.Name}},{{.customInput.Age}},{{.customInput.BDate}},{{.customInput.List[0]}},{{.customInput.TEst234}}"
+   },
+   "timezone": "",
+   "dateFormat": "in",
+   "timeout": 0,
+   "timeoutAsync": 0,
+   "timeoutCron": 0
+  },
+  "isDemo": false,
+  "warnings": null,
+  "schemaVersion": "0.1.1"
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-3ce3f85d-723c-4250-a799-4e3bb71d704a",
+   "entityType": "rule",
+   "entityId": "cc54630f-a9cd-4ce9-b1fc-f4ea1d840c01",
+   "entityVersion": "draft",
+   "entityNodeId": "6a1ba87e-15fa-44ce-8d43-4e53fe69624b",
+   "dependencyType": "rule",
+   "dependencyId": "6a1ba87e-15fa-44ce-8d43-4e53fe69624b",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-05-16T10:40:49.720306Z",
+   "updatedAt": "2025-05-16T10:42:04.824308Z"
+  },
+  {
+   "entityCommitId": "commit-3ce3f85d-723c-4250-a799-4e3bb71d704a",
+   "entityType": "rule",
+   "entityId": "cc54630f-a9cd-4ce9-b1fc-f4ea1d840c01",
+   "entityVersion": "draft",
+   "entityNodeId": "f97dabd1-f0aa-4b1c-943f-df05dbd6c543",
+   "dependencyType": "rule",
+   "dependencyId": "f97dabd1-f0aa-4b1c-943f-df05dbd6c543",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-05-16T10:40:41.482768Z",
+   "updatedAt": "2025-05-16T10:42:04.823452Z"
+  },
+  {
+   "entityCommitId": "commit-3ce3f85d-723c-4250-a799-4e3bb71d704a",
+   "entityType": "rule",
+   "entityId": "cc54630f-a9cd-4ce9-b1fc-f4ea1d840c01",
+   "entityVersion": "draft",
+   "entityNodeId": "3af79735-ae49-4671-be3e-8512bb431be6",
+   "dependencyType": "rule",
+   "dependencyId": "3af79735-ae49-4671-be3e-8512bb431be6",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-05-16T10:40:30.297153Z",
+   "updatedAt": "2025-05-16T10:42:04.82261Z"
+  },
+  {
+   "entityCommitId": "commit-3ce3f85d-723c-4250-a799-4e3bb71d704a",
+   "entityType": "rule",
+   "entityId": "cc54630f-a9cd-4ce9-b1fc-f4ea1d840c01",
+   "entityVersion": "draft",
+   "entityNodeId": "0adbcfe5-289c-45b4-967e-9c4bccdbba04",
+   "dependencyType": "rule",
+   "dependencyId": "0adbcfe5-289c-45b4-967e-9c4bccdbba04",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-05-16T10:40:18.939938Z",
+   "updatedAt": "2025-05-16T10:42:04.821396Z"
+  },
+  {
+   "entityCommitId": "commit-3ce3f85d-723c-4250-a799-4e3bb71d704a",
+   "entityType": "rule",
+   "entityId": "cc54630f-a9cd-4ce9-b1fc-f4ea1d840c01",
+   "entityVersion": "draft",
+   "entityNodeId": "a9ddfddb-8634-47e5-bd81-d16d88248934",
+   "dependencyType": "rule",
+   "dependencyId": "a9ddfddb-8634-47e5-bd81-d16d88248934",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-05-16T10:14:17.58987Z",
+   "updatedAt": "2025-05-16T10:42:04.82046Z"
+  }
+ ]
+}

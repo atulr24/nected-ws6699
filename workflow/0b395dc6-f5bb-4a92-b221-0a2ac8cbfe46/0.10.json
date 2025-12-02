@@ -1,0 +1,1303 @@
+{
+ "entityType": "workflow",
+ "live": true,
+ "data": {
+  "testedAt": "2025-02-17T06:33:54.462Z",
+  "publishedAt": "2025-02-17T06:34:02.831Z",
+  "createdAt": "2025-02-12T06:27:08.819Z",
+  "updatedAt": "2025-02-17T06:34:02.832Z",
+  "isDeleted": false,
+  "entityId": "0b395dc6-f5bb-4a92-b221-0a2ac8cbfe46",
+  "name": "WFTest",
+  "commitId": "commit-a5b2bde9-ca20-4d36-96c0-6b419a972b40",
+  "status": "published",
+  "lastVersion": "draft",
+  "isLive": true,
+  "commitInfo": {
+   "title": "Created at 2025-02-12 06:27:08",
+   "description": "v1",
+   "timeStamp": "2025-02-17T06:34:02.827Z"
+  },
+  "startNode": "node_m736bu2pc2a7h8ems7v",
+  "version": "0.10",
+  "description": "JFF",
+  "trigger": {
+   "apiNode": "1",
+   "cronNode": ""
+  },
+  "nodes": [
+   {
+    "position": {
+     "x": 555.5555419921875,
+     "y": 0
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "1",
+    "type": "trigger",
+    "data": {
+     "input": {
+      "Name": {
+ "value": null,
+ "executedValue": "Atul",
+ "name": "Name",
+ "dataType": "string",
+ "source": "",
+ "attribute": "",
+ "keySource": "",
+ "keyAttribute": "",
+ "mapping": false,
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "sendNull": false,
+ "notSend": false,
+ "order": 0,
+ "schemaId": ""
+}
+     },
+     "output": null,
+     "executedValue": {
+      "Name": "Atul"
+     },
+     "settings": {
+      "authType": "private",
+      "cacheEnabled": false,
+      "cacheKeys": "",
+      "durationUnit": "d",
+      "durationValue": 0,
+      "isEnabled": true
+     },
+     "nodeType": "apiTrigger",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "Trigger",
+     "rootId": "",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "trigger",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 555.5555419921875,
+     "y": 130
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m71j3kstwguikwaetfg",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 555.5555419921875,
+     "y": 410
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m7369aji4jmaygsc8bs",
+    "type": "rule",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": {
+      "action": null,
+      "error": "",
+      "output": [
+ {
+  "defaultOutputData": true
+ }
+],
+      "ruleId": "2a99949b-28e9-4020-9910-0ae8a10a0e3a",
+      "warnings": []
+     },
+     "settings": {
+      "actionInSync": false,
+      "errorContinue": false,
+      "runAction": false,
+      "timeout": 30
+     },
+     "nodeType": "srNode",
+     "entity": "rule",
+     "entityId": "2a99949b-28e9-4020-9910-0ae8a10a0e3a",
+     "status": "success",
+     "name": "MM",
+     "rootId": "",
+     "sourceId": [
+      "source_m7369ajia0p0h08pat",
+      "source_m7369aji71nqd44megt"
+     ],
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "simpleRule",
+     "testedAt": "2025-02-17T06:33:54.462Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 670.5555419921875,
+     "y": 540
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m7369ajixoy524lj4po",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "node_m7369aji4jmaygsc8bs",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 440.5555419921875,
+     "y": 745
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m7369ajiyebs578wims",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "node_m7369aji4jmaygsc8bs",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 555.5555419921875,
+     "y": 820
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m7369ajimfzh5px21w",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "node_m7369aji4jmaygsc8bs",
+     "sourceId": null,
+     "isMergeNode": true,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 555.5555419921875,
+     "y": 205
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m736bu2pc2a7h8ems7v",
+    "type": "rule",
+    "data": {
+     "input": {
+      "Name": {
+ "value": "",
+ "executedValue": null,
+ "name": "Name",
+ "dataType": "string",
+ "source": "Trigger",
+ "attribute": "Name",
+ "keySource": "",
+ "keyAttribute": "",
+ "mapping": false,
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "sendNull": false,
+ "notSend": false,
+ "order": 0,
+ "schemaId": ""
+}
+     },
+     "output": null,
+     "executedValue": {
+      "action": null,
+      "additionalOutput": {
+ 
+},
+      "error": "",
+      "output": [
+ {
+  "defaultOutputData": true,
+  "rowError": null,
+  "rowId": 1
+ }
+],
+      "ruleId": "cdff269d-c96f-4af2-885b-4567bfe1cd16",
+      "warnings": []
+     },
+     "settings": {
+      "actionInSync": false,
+      "errorContinue": false,
+      "runAction": false,
+      "timeout": 30
+     },
+     "nodeType": "dtNode",
+     "entity": "rule",
+     "entityId": "cdff269d-c96f-4af2-885b-4567bfe1cd16",
+     "status": "success",
+     "name": "dtSan",
+     "rootId": "",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "decisionTable",
+     "testedAt": "2025-02-17T06:33:54.462Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 555.5555419921875,
+     "y": 335
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m736bu2pseqbc0gi7db",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 670.5555419921875,
+     "y": 615
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m78ofsfiuv9hxzlsvel",
+    "type": "gSheetNode",
+    "data": {
+     "input": {
+      "actionMethod": {
+ "value": "lookup",
+ "executedValue": null,
+ "name": "",
+ "dataType": "",
+ "source": "",
+ "attribute": "",
+ "keySource": "",
+ "keyAttribute": "",
+ "mapping": false,
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "sendNull": false,
+ "notSend": false,
+ "order": 0,
+ "schemaId": ""
+},
+      "columnData": {
+ "value": {
+  "A": {
+ "columnName": "Name",
+ "dataType": "string",
+ "headerColumnName": "Name",
+ "order": 0
+},
+  "B": {
+ "columnName": "Age",
+ "dataType": "string",
+ "headerColumnName": "Age",
+ "order": 1
+},
+  "C": {
+ "columnName": "Salary",
+ "dataType": "string",
+ "headerColumnName": "Salary",
+ "order": 2
+},
+  "D": {
+ "columnName": "Extra",
+ "dataType": "string",
+ "headerColumnName": "Extra",
+ "order": 3
+},
+  "E": {
+ "columnName": "Data",
+ "dataType": "string",
+ "headerColumnName": "Data",
+ "order": 4
+},
+  "F": {
+ "columnName": "for",
+ "dataType": "numeric",
+ "headerColumnName": "for",
+ "order": 5
+},
+  "G": {
+ "columnName": "unmapped",
+ "dataType": "string",
+ "headerColumnName": "unmapped",
+ "order": 6
+},
+  "H": {
+ "columnName": "testing",
+ "dataType": "string",
+ "headerColumnName": "testing",
+ "order": 7
+},
+  "I": {
+ "columnName": "Date",
+ "dataType": "date",
+ "headerColumnName": "Date",
+ "order": 8
+}
+ },
+ "executedValue": null,
+ "name": "",
+ "dataType": "",
+ "source": "",
+ "attribute": "",
+ "keySource": "",
+ "keyAttribute": "",
+ "mapping": false,
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "sendNull": false,
+ "notSend": false,
+ "order": 0,
+ "schemaId": ""
+},
+      "columnMatch": {
+ "value": null,
+ "executedValue": null,
+ "name": "",
+ "dataType": "",
+ "source": "",
+ "attribute": "",
+ "keySource": "",
+ "keyAttribute": "",
+ "mapping": false,
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "sendNull": false,
+ "notSend": false,
+ "order": 0,
+ "schemaId": ""
+},
+      "file": {
+ "value": {
+  "label": "Employees",
+  "value": "1lI5G1xHg18JwP04ibnkQPT0pCYgPE6r68B3URMfrc98"
+ },
+ "executedValue": null,
+ "name": "",
+ "dataType": "",
+ "source": "",
+ "attribute": "",
+ "keySource": "",
+ "keyAttribute": "",
+ "mapping": false,
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "sendNull": false,
+ "notSend": false,
+ "order": 0,
+ "schemaId": ""
+},
+      "filterConditions": {
+ "value": {
+  "conditions": [
+ {
+  "columnName": "Date",
+  "dataType": "date",
+  "operator": "gt",
+  "value": "1997-01-01"
+ },
+ {
+  "columnName": "Name",
+  "dataType": "string",
+  "operator": "eq",
+  "value": "{{.globalVar.validName}}"
+ },
+ {
+  "columnName": "for",
+  "dataType": "numeric",
+  "operator": "eq",
+  "value": "{{.globalVar.validAge}}"
+ }
+],
+  "operator": "or"
+ },
+ "executedValue": {
+  "conditions": [
+ {
+  "columnName": "Date",
+  "dataType": "date",
+  "operator": "gt",
+  "value": "1997-01-01"
+ },
+ {
+  "columnName": "Name",
+  "dataType": "string",
+  "operator": "eq",
+  "value": "{{.globalVar.validName}}"
+ },
+ {
+  "columnName": "for",
+  "dataType": "numeric",
+  "operator": "eq",
+  "value": "{{.globalVar.validAge}}"
+ }
+],
+  "operator": "or"
+ },
+ "name": "",
+ "dataType": "json",
+ "source": "",
+ "attribute": "",
+ "keySource": "",
+ "keyAttribute": "",
+ "mapping": false,
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "sendNull": false,
+ "notSend": false,
+ "order": 0,
+ "schemaId": ""
+},
+      "filterList": {
+ "value": null,
+ "executedValue": null,
+ "name": "",
+ "dataType": "list",
+ "source": "",
+ "attribute": "",
+ "keySource": "",
+ "keyAttribute": "",
+ "mapping": false,
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "sendNull": false,
+ "notSend": false,
+ "order": 0,
+ "schemaId": ""
+},
+      "hasHeader": {
+ "value": "yes",
+ "executedValue": null,
+ "name": "",
+ "dataType": "",
+ "source": "",
+ "attribute": "",
+ "keySource": "",
+ "keyAttribute": "",
+ "mapping": false,
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "sendNull": false,
+ "notSend": false,
+ "order": 0,
+ "schemaId": ""
+},
+      "mappingMethod": {
+ "value": "automatic",
+ "executedValue": null,
+ "name": "",
+ "dataType": "",
+ "source": "",
+ "attribute": "",
+ "keySource": "",
+ "keyAttribute": "",
+ "mapping": false,
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "sendNull": false,
+ "notSend": false,
+ "order": 0,
+ "schemaId": ""
+},
+      "policy": {
+ "value": null,
+ "executedValue": null,
+ "name": "",
+ "dataType": "",
+ "source": "",
+ "attribute": "",
+ "keySource": "",
+ "keyAttribute": "",
+ "mapping": false,
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "sendNull": false,
+ "notSend": false,
+ "order": 0,
+ "schemaId": ""
+},
+      "sheet": {
+ "value": {
+  "label": "Sheet1",
+  "value": 0
+ },
+ "executedValue": null,
+ "name": "",
+ "dataType": "",
+ "source": "",
+ "attribute": "",
+ "keySource": "",
+ "keyAttribute": "",
+ "mapping": false,
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "sendNull": false,
+ "notSend": false,
+ "order": 0,
+ "schemaId": ""
+}
+     },
+     "output": null,
+     "executedValue": {
+      "error": "",
+      "output": {
+ "fields": {
+ "Age": {
+ "columnName": "B",
+ "datatype": "string",
+ "executedValue": "thisISUpdatedAge",
+ "order": 2
+},
+ "Data": {
+ "columnName": "E",
+ "datatype": "string",
+ "executedValue": "updatedSOmeHOw",
+ "order": 5
+},
+ "Date": {
+ "columnName": "I",
+ "datatype": "date",
+ "executedValue": "24/02/1996",
+ "order": 9
+},
+ "Extra": {
+ "columnName": "D",
+ "datatype": "string",
+ "executedValue": "dummy ",
+ "order": 4
+},
+ "Name": {
+ "columnName": "A",
+ "datatype": "string",
+ "executedValue": "Atul",
+ "order": 1
+},
+ "Salary": {
+ "columnName": "C",
+ "datatype": "string",
+ "executedValue": "1234",
+ "order": 3
+},
+ "for": {
+ "columnName": "F",
+ "datatype": "numeric",
+ "executedValue": 1234553465,
+ "order": 6
+},
+ "testing": {
+ "columnName": "H",
+ "datatype": "string",
+ "executedValue": "sfdddf",
+ "order": 8
+},
+ "unmapped": {
+ "columnName": "G",
+ "datatype": "string",
+ "executedValue": "czjnczjzj",
+ "order": 7
+}
+},
+ "rows": [
+ {
+  "Age": "thisISUpdatedAge",
+  "Data": "updatedSOmeHOw",
+  "Date": "24/02/1996",
+  "Extra": "dummy ",
+  "Name": "Atul",
+  "Salary": "1234",
+  "for": 1234553465,
+  "testing": "sfdddf",
+  "unmapped": "czjnczjzj"
+ },
+ {
+  "Age": "thisISUpdatedAge",
+  "Data": "updatedSOmeHOw",
+  "Date": "03/03/1996",
+  "Extra": "dummy ",
+  "Name": "Atul",
+  "Salary": "400000",
+  "for": 1234553465,
+  "testing": "sfdddf",
+  "unmapped": "czjnczjzj"
+ },
+ {
+  "Age": "thisISUpdatedAge",
+  "Data": "updatedSOmeHOw",
+  "Date": "04/03/1996",
+  "Extra": "dummy ",
+  "Name": "Atul",
+  "Salary": "400000",
+  "for": 1234553465,
+  "testing": "sfdddf",
+  "unmapped": "czjnczjzj"
+ },
+ {
+  "Age": "thisISUpdatedAge",
+  "Data": "updatedSOmeHOw",
+  "Date": "05/03/1996",
+  "Extra": "dummy ",
+  "Name": "Atul",
+  "Salary": "400000",
+  "for": 1234553465,
+  "testing": "sfdddf",
+  "unmapped": "czjnczjzj"
+ },
+ {
+  "Age": "thisISUpdatedAge",
+  "Data": "updatedSOmeHOw",
+  "Date": "06/03/1996",
+  "Extra": "dummy ",
+  "Name": "Atul",
+  "Salary": "400000",
+  "for": 1234553465,
+  "testing": "sfdddf",
+  "unmapped": "czjnczjzj"
+ },
+ {
+  "Age": "thisISUpdatedAge",
+  "Data": "updatedSOmeHOw",
+  "Date": "07/03/1996",
+  "Extra": "dummy ",
+  "Name": "Atul",
+  "Salary": "400000",
+  "for": 1234553465,
+  "testing": "sfdddf",
+  "unmapped": "czjnczjzj"
+ },
+ {
+  "Age": "thisISUpdatedAge",
+  "Data": "updatedSOmeHOw",
+  "Date": "08/03/1996",
+  "Extra": "dummy ",
+  "Name": "Atul",
+  "Salary": "400000",
+  "for": 1234553465,
+  "testing": "sfdddf",
+  "unmapped": "czjnczjzj"
+ },
+ {
+  "Age": "thisISUpdatedAge",
+  "Data": "updatedSOmeHOw",
+  "Date": "09/03/1996",
+  "Extra": "dummy ",
+  "Name": "Atul",
+  "Salary": "400000",
+  "for": 1234553465,
+  "testing": "sfdddf",
+  "unmapped": "czjnczjzj"
+ },
+ {
+  "Age": "thisISUpdatedAge",
+  "Data": "updatedSOmeHOw",
+  "Date": "10/03/1996",
+  "Extra": "dummy ",
+  "Name": "Atul",
+  "Salary": "400000",
+  "for": 1234553465,
+  "testing": "sfdddf",
+  "unmapped": "czjnczjzj"
+ },
+ {
+  "Age": "thisISUpdatedAge",
+  "Data": "updatedSOmeHOw",
+  "Date": "11/03/1996",
+  "Extra": "dummy ",
+  "Name": "Atul",
+  "Salary": "400000",
+  "for": 1234553465,
+  "testing": "sfdddf",
+  "unmapped": "czjnczjzj"
+ }
+]
+}
+     },
+     "settings": {
+      "cacheEnabled": false,
+      "durationUnit": "m",
+      "durationValue": 5,
+      "errorContinue": false,
+      "rowLimit": 1000,
+      "timeout": 30
+     },
+     "nodeType": "gSheetNode",
+     "entity": "connector",
+     "entityId": "3481419d-6e22-4661-8319-e568d1a6c9b5",
+     "status": "success",
+     "name": "gsheet",
+     "rootId": "node_m7369aji4jmaygsc8bs",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": {
+      "nodes": {
+ "condition_m78og3sltx9a9ah2i8n": {
+ "dataType": "date",
+ "leftNode": [
+ "lhs_m78og3sl6pukb2xpe1f"
+],
+ "nodeType": "condition",
+ "operator": "gt",
+ "parent": "group_m78og3sl17514gzpkev",
+ "rightNode": [
+ "rhs_m78ogbus7w90wcqjzgj"
+]
+},
+ "condition_m78ogs2aba3dutihtud": {
+ "dataType": "string",
+ "leftNode": [
+ "lhs_m78ogs2axya9r7pscer"
+],
+ "nodeType": "condition",
+ "operator": "eq",
+ "parent": "group_m78og3sl17514gzpkev",
+ "rightNode": [
+ "rhs_m78ogxn52mnwnuxf71k"
+]
+},
+ "condition_m78oh32efys9wn4hkc4": {
+ "dataType": "numeric",
+ "leftNode": [
+ "lhs_m78oh32e4lymld9zutl"
+],
+ "nodeType": "condition",
+ "operator": "eq",
+ "parent": "group_m78og3sl17514gzpkev",
+ "rightNode": [
+ "rhs_m78ohfq9t58pvawlckd"
+]
+},
+ "group_m78og3sl17514gzpkev": {
+ "children": [
+ "condition_m78og3sltx9a9ah2i8n",
+ "condition_m78ogs2aba3dutihtud",
+ "condition_m78oh32efys9wn4hkc4"
+],
+ "nodeType": "group",
+ "operator": "or",
+ "parent": ""
+},
+ "lhs_m78og3sl6pukb2xpe1f": {
+ "attribute": "Date",
+ "dataType": "date",
+ "nodeType": "params",
+ "parent": "condition_m78og3sltx9a9ah2i8n",
+ "sourceType": "columnName",
+ "value": null
+},
+ "lhs_m78ogs2axya9r7pscer": {
+ "attribute": "Name",
+ "dataType": "string",
+ "nodeType": "params",
+ "parent": "condition_m78ogs2aba3dutihtud",
+ "sourceType": "columnName",
+ "value": null
+},
+ "lhs_m78oh32e4lymld9zutl": {
+ "attribute": "for",
+ "dataType": "numeric",
+ "nodeType": "params",
+ "parent": "condition_m78oh32efys9wn4hkc4",
+ "sourceType": "columnName",
+ "value": null
+},
+ "rhs_m78ogbus7w90wcqjzgj": {
+ "attribute": null,
+ "dataType": "date",
+ "executedValue": null,
+ "nodeType": "constant",
+ "parent": "condition_m78og3sltx9a9ah2i8n",
+ "source": null,
+ "sourceType": null,
+ "value": "1997-01-01"
+},
+ "rhs_m78ogxn52mnwnuxf71k": {
+ "attribute": "validName",
+ "dataType": "string",
+ "executedValue": "Atul",
+ "key": "globalVar",
+ "nodeType": "params",
+ "parent": "condition_m78ogs2aba3dutihtud",
+ "sourceType": "globalVar",
+ "value": null
+},
+ "rhs_m78ohfq9t58pvawlckd": {
+ "attribute": "validAge",
+ "dataType": "numeric",
+ "executedValue": 30,
+ "key": "globalVar",
+ "nodeType": "params",
+ "parent": "condition_m78oh32efys9wn4hkc4",
+ "sourceType": "globalVar",
+ "value": null
+}
+}
+     },
+     "blockName": "gsheet",
+     "testedAt": "2025-02-17T06:33:54.462Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 670.5555419921875,
+     "y": 745
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m78ofsfic8da9dy3ft",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "node_m7369aji4jmaygsc8bs",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   }
+  ],
+  "edges": [
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m71j3kst5z2y1uoerft",
+    "markerEnd": "",
+    "label": "",
+    "source": "1",
+    "target": "node_m71j3kstwguikwaetfg",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m7369ajjnk7fuwr4nkd",
+    "markerEnd": "",
+    "label": "True",
+    "source": "node_m7369aji4jmaygsc8bs",
+    "target": "node_m7369ajixoy524lj4po",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "source_m7369ajia0p0h08pat",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m7369ajjgsonxx4yz8d",
+    "markerEnd": "",
+    "label": "False",
+    "source": "node_m7369aji4jmaygsc8bs",
+    "target": "node_m7369ajiyebs578wims",
+    "data": {
+     "edgeType": "else",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "source_m7369aji71nqd44megt",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m7369ajjudf6dfb3scg",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m7369ajiyebs578wims",
+    "target": "node_m7369ajimfzh5px21w",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m736bu2pf7konhzdrl",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m736bu2pseqbc0gi7db",
+    "target": "node_m7369aji4jmaygsc8bs",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "source_m7369ajia0p0h08pat",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m736bu2px1sa9ij427a",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m736bu2pc2a7h8ems7v",
+    "target": "node_m736bu2pseqbc0gi7db",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m736bu2pqdlkonbs8kr",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m71j3kstwguikwaetfg",
+    "target": "node_m736bu2pc2a7h8ems7v",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m78ofsfiyej5wm7kx7",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m78ofsfic8da9dy3ft",
+    "target": "node_m7369ajimfzh5px21w",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m78ofsfi18honyjl023h",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m78ofsfiuv9hxzlsvel",
+    "target": "node_m78ofsfic8da9dy3ft",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m78ofsfigle4f6m0sec",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m7369ajixoy524lj4po",
+    "target": "node_m78ofsfiuv9hxzlsvel",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   }
+  ],
+  "isEnabled": true,
+  "settings": {
+   "auditIO": null,
+   "timezone": "",
+   "dateFormat": "",
+   "timeout": 0,
+   "timeoutAsync": 0
+  },
+  "comment": "",
+  "isDemo": false
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-a5b2bde9-ca20-4d36-96c0-6b419a972b40",
+   "entityType": "workflow",
+   "entityId": "0b395dc6-f5bb-4a92-b221-0a2ac8cbfe46",
+   "entityVersion": "0.10",
+   "entityNodeId": "validAge",
+   "dependencyType": "variable",
+   "dependencyId": "c7778a62-a0ec-4d5e-ace8-82df14b2b75c",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-02-17T06:33:29.980641Z",
+   "updatedAt": "2025-02-17T06:34:02.843456Z"
+  },
+  {
+   "entityCommitId": "commit-a5b2bde9-ca20-4d36-96c0-6b419a972b40",
+   "entityType": "workflow",
+   "entityId": "0b395dc6-f5bb-4a92-b221-0a2ac8cbfe46",
+   "entityVersion": "0.10",
+   "entityNodeId": "validName",
+   "dependencyType": "variable",
+   "dependencyId": "26fe8bd5-5a5d-4e72-8dec-31294cf649ad",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-02-17T06:33:18.131622Z",
+   "updatedAt": "2025-02-17T06:34:02.843456Z"
+  },
+  {
+   "entityCommitId": "commit-a5b2bde9-ca20-4d36-96c0-6b419a972b40",
+   "entityType": "workflow",
+   "entityId": "0b395dc6-f5bb-4a92-b221-0a2ac8cbfe46",
+   "entityVersion": "0.10",
+   "entityNodeId": "node_m78ofsfiuv9hxzlsvel",
+   "dependencyType": "connector",
+   "dependencyId": "3481419d-6e22-4661-8319-e568d1a6c9b5",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-02-17T06:32:25.661703Z",
+   "updatedAt": "2025-02-17T06:34:02.843456Z"
+  },
+  {
+   "entityCommitId": "commit-a5b2bde9-ca20-4d36-96c0-6b419a972b40",
+   "entityType": "workflow",
+   "entityId": "0b395dc6-f5bb-4a92-b221-0a2ac8cbfe46",
+   "entityVersion": "0.10",
+   "entityNodeId": "node_m736bu2pc2a7h8ems7v",
+   "dependencyType": "rule",
+   "dependencyId": "cdff269d-c96f-4af2-885b-4567bfe1cd16",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-02-13T10:05:15.124833Z",
+   "updatedAt": "2025-02-17T06:34:02.843456Z"
+  },
+  {
+   "entityCommitId": "commit-a5b2bde9-ca20-4d36-96c0-6b419a972b40",
+   "entityType": "workflow",
+   "entityId": "0b395dc6-f5bb-4a92-b221-0a2ac8cbfe46",
+   "entityVersion": "0.10",
+   "entityNodeId": "node_m7369aji4jmaygsc8bs",
+   "dependencyType": "rule",
+   "dependencyId": "2a99949b-28e9-4020-9910-0ae8a10a0e3a",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-02-13T10:03:16.51806Z",
+   "updatedAt": "2025-02-17T06:34:02.843456Z"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "entityType": "connector",
+ "category": "postgres",
+ "data": {
+  "createdAt": "2025-07-24T06:52:26.253Z",
+  "updatedAt": "2025-07-24T07:09:13.852861Z",
+  "isDeleted": false,
+  "entityId": "9bf86f7f-3bd2-45b2-92cf-baa8e1a17ae3",
+  "name": "postgresSanity",
+  "isDemo": false,
+  "category": "database",
+  "isSource": true,
+  "isAction": true,
+  "isTrigger": true
+ }
+}

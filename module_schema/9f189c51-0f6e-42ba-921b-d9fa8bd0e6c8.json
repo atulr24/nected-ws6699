@@ -1,0 +1,24 @@
+{
+ "entityType": "module_schema",
+ "data": {
+  "createdAt": "2025-07-28T07:37:55.093Z",
+  "updatedAt": "2025-07-28T07:37:55.093Z",
+  "isDeleted": false,
+  "entityId": "9f189c51-0f6e-42ba-921b-d9fa8bd0e6c8",
+  "name": "DeliverySpeed",
+  "moduleId": "65a486db-2a82-4f33-b6a5-b5cc0831af6e",
+  "dataType": "string",
+  "usageType": "optional",
+  "options": [
+   {
+    "value": "Fast"
+   },
+   {
+    "value": "Medium"
+   },
+   {
+    "value": "Slow"
+   }
+  ]
+ }
+}

@@ -1,0 +1,287 @@
+{
+ "entityType": "rule",
+ "category": "simpleRule",
+ "live": true,
+ "data": {
+  "createdAt": "2025-04-07T13:11:23.121Z",
+  "updatedAt": "2025-04-07T13:27:02.792Z",
+  "isDeleted": false,
+  "testedAt": "2025-04-07T13:26:54.342Z",
+  "publishedAt": "2025-04-07T13:27:02.79Z",
+  "entityId": "730b913c-6836-4ac7-b450-d3336c62d978",
+  "name": "SanitySimpleRule123",
+  "commitId": "commit-c59bf7c4-f038-497a-95e5-8dad42db24f1",
+  "status": "published",
+  "lastVersion": "draft",
+  "isLive": true,
+  "commitInfo": {
+   "title": "Created at 2025-04-07 13:11:23",
+   "description": "h",
+   "timeStamp": "2025-04-07T13:27:02.788Z"
+  },
+  "customInput": {
+   "Age": {
+ "name": "Age",
+ "dataType": "numeric",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "Age",
+ "sourceType": "dataSet",
+ "executedValue": 67,
+ "config": {
+  
+ },
+ "next": "",
+ "previous": "Name",
+ "schemaId": ""
+},
+   "Name": {
+ "name": "Name",
+ "dataType": "string",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "Name",
+ "sourceType": "dataSet",
+ "executedValue": "Atul",
+ "config": {
+  
+ },
+ "next": "Age",
+ "previous": "",
+ "schemaId": ""
+}
+  },
+  "ruleChain": null,
+  "decisionTable": {
+   "rows": null,
+   "properties": null,
+   "results": null,
+   "firstRow": "",
+   "firstProperty": "",
+   "firstResult": "",
+   "firstAggOutputData": ""
+  },
+  "action": {
+   "then": {
+    "outputData": {
+     "Response": {
+ "name": "Response",
+ "dataType": "string",
+ "returnType": "string",
+ "value": "Name is correct ",
+ "next": "key_name_2",
+ "executedValue": "Name is correct ",
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "key_name_2": {
+ "name": "key_name_2",
+ "dataType": "jsFormula",
+ "returnType": "string",
+ "value": "AES_ENCRYPT(\"{{.customInput.Name}}\", \"mySecretKey123\", \"CBC\")\r\n",
+ "next": "",
+ "executedValue": "PLNe7IIS/CkcBY1xGZ40X6Ytxn3wpJ2zRhx1E7Z6htNa4/hIl+7I5W5DF3Zlw+Pw",
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+}
+    },
+    "actionNode": {
+     "actionData_1": {
+ "name": "action_1",
+ "connectorId": "e289bd38-f84c-420b-b6bb-cb153098a03e",
+ "entity": null,
+ "entityId": null,
+ "config": {
+  "action": "sendMessage",
+  "actionMethod": "sendMessage",
+  "channel": {
+ "is_private": false,
+ "label": "atul-channel",
+ "value": "atul-channel"
+},
+  "query": "",
+  "settings": {
+ 
+},
+  "text": "TEst {{.customInput.Age}} is age",
+  "tokenType": "botToken"
+ },
+ "input": null,
+ "next": ""
+}
+    },
+    "firstOutputData": "Response",
+    "firstActionNode": "actionData_1"
+   },
+   "else": {
+    "outputData": {
+     
+    },
+    "actionNode": {
+     
+    },
+    "firstOutputData": "",
+    "firstActionNode": ""
+   }
+  },
+  "conditions": {
+   "nodes": {
+    "rule_01": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "",
+ "dataType": "",
+ "nodeType": "group",
+ "attribute": "",
+ "query": "",
+ "parent": "",
+ "children": [
+  "rule_02"
+ ],
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_02": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "eq",
+ "dataType": "string",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_01",
+ "children": null,
+ "leftNode": [
+  "rule_03"
+ ],
+ "rightNode": [
+  "rule_m973dknpb9wwtofa8fq"
+ ],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_03": {
+ "value": null,
+ "sourceType": "customInput",
+ "name": "",
+ "operator": "",
+ "dataType": "string",
+ "nodeType": "params",
+ "attribute": "Name",
+ "query": "",
+ "parent": "rule_02",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_m973dknpb9wwtofa8fq": {
+ "value": null,
+ "sourceType": "globalVar",
+ "name": "",
+ "operator": "",
+ "dataType": "string",
+ "nodeType": "params",
+ "attribute": "NameGlobal",
+ "query": "",
+ "parent": "rule_02",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+}
+   },
+   "startNode": "rule_01"
+  },
+  "firstCustomInput": "Name",
+  "firstRuleChain": "",
+  "ruleSetPolicy": "",
+  "description": "",
+  "policy": "",
+  "version": "0.10",
+  "comment": "",
+  "type": "simpleRule",
+  "dataSetId": "8b1f292e-edf5-4e0c-8362-5f59c5047e28",
+  "ruleSet": null,
+  "settings": {
+   "startAt": "2025-04-07T18:53:00+05:30",
+   "endAt": "0001-01-01T00:00:00Z",
+   "event": null,
+   "api": {
+    "isEnabled": true,
+    "isPrivate": false
+   },
+   "isEnabled": true,
+   "auditIO": false,
+   "cachingInfo": {
+    "Enabled": false,
+    "Duration": {
+     "Value": 0,
+     "Unit": "d"
+    },
+    "CacheKeys": ""
+   },
+   "timezone": "Asia/Calcutta",
+   "dateFormat": "in",
+   "timeout": 0,
+   "timeoutAsync": 0,
+   "timeoutCron": 0
+  },
+  "isDemo": false,
+  "warnings": [
+   "Dataset is attached in rule input but not used inside any condition or used only with Any operator."
+  ],
+  "schemaVersion": "0.1.1"
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-c59bf7c4-f038-497a-95e5-8dad42db24f1",
+   "entityType": "rule",
+   "entityId": "730b913c-6836-4ac7-b450-d3336c62d978",
+   "entityVersion": "0.10",
+   "entityNodeId": "then-actionData_1",
+   "dependencyType": "connector",
+   "dependencyId": "e289bd38-f84c-420b-b6bb-cb153098a03e",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-04-07T13:14:52.851298Z",
+   "updatedAt": "2025-04-07T13:27:02.812836Z"
+  },
+  {
+   "entityCommitId": "commit-c59bf7c4-f038-497a-95e5-8dad42db24f1",
+   "entityType": "rule",
+   "entityId": "730b913c-6836-4ac7-b450-d3336c62d978",
+   "entityVersion": "0.10",
+   "entityNodeId": "NameGlobal",
+   "dependencyType": "variable",
+   "dependencyId": "1dd0b8f3-10b2-4331-a8dd-7ce45a07af27",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-04-07T13:13:09.475542Z",
+   "updatedAt": "2025-04-07T13:27:02.812836Z"
+  },
+  {
+   "entityCommitId": "commit-c59bf7c4-f038-497a-95e5-8dad42db24f1",
+   "entityType": "rule",
+   "entityId": "730b913c-6836-4ac7-b450-d3336c62d978",
+   "entityVersion": "0.10",
+   "entityNodeId": "dataSet",
+   "dependencyType": "dataSet",
+   "dependencyId": "8b1f292e-edf5-4e0c-8362-5f59c5047e28",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-04-07T13:12:55.32217Z",
+   "updatedAt": "2025-04-07T13:27:02.812836Z"
+  }
+ ]
+}

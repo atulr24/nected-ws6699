@@ -1,0 +1,223 @@
+{
+ "entityType": "dataSet",
+ "category": "dataSet",
+ "live": true,
+ "data": {
+  "createdAt": "2025-02-13T11:42:30.313Z",
+  "updatedAt": "2025-02-13T11:42:49.703Z",
+  "isDeleted": false,
+  "publishedAt": "2025-02-13T11:42:49.699Z",
+  "testedAt": "2025-02-13T11:42:40.53Z",
+  "entityId": "f67d3bad-ff54-404a-b373-08cacabf9573",
+  "name": "nnn",
+  "commitId": "commit-062dd180-2b0d-4029-9712-3670b0e38ed9",
+  "status": "published",
+  "lastVersion": "draft",
+  "isLive": true,
+  "commitInfo": {
+   "title": "Created at 2025-02-13 11:42:30",
+   "description": "v1",
+   "timeStamp": "2025-02-13T11:42:49.698Z"
+  },
+  "fields": {
+   "_id": {
+ "ColumnName": "_id",
+ "DataType": "objectid",
+ "Order": 15,
+ "ExecutedValue": "573a1390f29313caabcd6377"
+},
+   "awards": {
+ "ColumnName": "awards",
+ "DataType": "json",
+ "Order": 10,
+ "ExecutedValue": {
+  "nominations": 0,
+  "text": "1 win.",
+  "wins": 1
+ }
+},
+   "cast": {
+ "ColumnName": "cast",
+ "DataType": "list",
+ "Order": 6,
+ "ExecutedValue": [
+  "Douglas Fairbanks",
+  "Eileen Percy",
+  "Calvert Carter",
+  "Charles Stevens"
+ ]
+},
+   "countries": {
+ "ColumnName": "countries",
+ "DataType": "list",
+ "Order": 12,
+ "ExecutedValue": [
+  "USA"
+ ]
+},
+   "directors": {
+ "ColumnName": "directors",
+ "DataType": "list",
+ "Order": 14,
+ "ExecutedValue": [
+  "John Emerson"
+ ]
+},
+   "fullplot": {
+ "ColumnName": "fullplot",
+ "DataType": "string",
+ "Order": 3,
+ "ExecutedValue": "A rich young Easterner who has always wanted to live in \"the Wild West\" plans to move to a Western town. Unknown to him, the town's \"wild\" days are long gone, and it is an orderly, civilized place now. The townsmen, not wanting to lose a rich potential resident, contrive to make over the town to suit the young man's fantasy."
+},
+   "genres": {
+ "ColumnName": "genres",
+ "DataType": "list",
+ "Order": 2,
+ "ExecutedValue": [
+  "Comedy",
+  "Western",
+  "Romance"
+ ]
+},
+   "imdb": {
+ "ColumnName": "imdb",
+ "DataType": "json",
+ "Order": 4,
+ "ExecutedValue": {
+  "id": 8775,
+  "rating": 6.9,
+  "votes": 388
+ }
+},
+   "languages": {
+ "ColumnName": "languages",
+ "DataType": "list",
+ "Order": 1,
+ "ExecutedValue": [
+  "English"
+ ]
+},
+   "lastupdated": {
+ "ColumnName": "lastupdated",
+ "DataType": "dateTime",
+ "Order": 8,
+ "ExecutedValue": "2015-06-05 00:40:35.137000000"
+},
+   "num_mflix_comments": {
+ "ColumnName": "num_mflix_comments",
+ "DataType": "numeric",
+ "Order": 13,
+ "ExecutedValue": 0
+},
+   "plot": {
+ "ColumnName": "plot",
+ "DataType": "string",
+ "Order": 11,
+ "ExecutedValue": "A rich young Easterner who has always wanted to live in \"the Wild West\" plans to move to a Western town. Unknown to him, the town's \"wild\" days are long gone, and it is an orderly, ..."
+},
+   "poster": {
+ "ColumnName": "poster",
+ "DataType": "string",
+ "Order": 21,
+ "ExecutedValue": "https://m.media-amazon.com/images/M/MV5BMTU3NjE5NzYtYTYyNS00MDVmLWIwYjgtMmYwYWIxZDYyNzU2XkEyXkFqcGdeQXVyNzQzNzQxNzI@._V1_SY1000_SX677_AL_.jpg"
+},
+   "rated": {
+ "ColumnName": "rated",
+ "DataType": "string",
+ "Order": 19,
+ "ExecutedValue": "TV-G"
+},
+   "released": {
+ "ColumnName": "released",
+ "DataType": "dateTime",
+ "Order": 9,
+ "ExecutedValue": "1917-06-24T00:00:00Z"
+},
+   "runtime": {
+ "ColumnName": "runtime",
+ "DataType": "numeric",
+ "Order": 7,
+ "ExecutedValue": 72
+},
+   "title": {
+ "ColumnName": "title",
+ "DataType": "string",
+ "Order": 18,
+ "ExecutedValue": "Wild and Woolly"
+},
+   "tomatoes": {
+ "ColumnName": "tomatoes",
+ "DataType": "json",
+ "Order": 20,
+ "ExecutedValue": {
+  "critic": {
+ "meter": 100,
+ "numReviews": 6,
+ "rating": 7.6
+},
+  "fresh": 6,
+  "lastUpdated": "2015-08-08T19:16:10Z",
+  "rotten": 0,
+  "viewer": {
+ "meter": 75,
+ "numReviews": 2559,
+ "rating": 3.7
+}
+ }
+},
+   "type": {
+ "ColumnName": "type",
+ "DataType": "string",
+ "Order": 17,
+ "ExecutedValue": "movie"
+},
+   "writers": {
+ "ColumnName": "writers",
+ "DataType": "list",
+ "Order": 16,
+ "ExecutedValue": [
+  "Horace B. Carpenter (story)",
+  "John Emerson",
+  "Anita Loos"
+ ]
+},
+   "year": {
+ "ColumnName": "year",
+ "DataType": "numeric",
+ "Order": 5,
+ "ExecutedValue": 1917
+}
+  },
+  "description": "",
+  "query": "db.movies.find({})",
+  "params": {
+   
+  },
+  "version": "0.10",
+  "connectorId": "7ca037e9-eab8-409f-8eed-a4e35324d146",
+  "isDemo": false,
+  "settings": {
+   "durationUnit": "m",
+   "rowLimit": 1000,
+   "durationValue": 5,
+   "cacheEnabled": true,
+   "timezone": "",
+   "dateFormat": ""
+  }
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-062dd180-2b0d-4029-9712-3670b0e38ed9",
+   "entityType": "dataSet",
+   "entityId": "f67d3bad-ff54-404a-b373-08cacabf9573",
+   "entityVersion": "0.10",
+   "entityNodeId": "connector",
+   "dependencyType": "connector",
+   "dependencyId": "7ca037e9-eab8-409f-8eed-a4e35324d146",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-02-13T11:42:30.320029Z",
+   "updatedAt": "2025-02-13T11:42:49.714676Z"
+  }
+ ]
+}

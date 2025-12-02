@@ -1,0 +1,21 @@
+{
+ "entityType": "module_schema",
+ "data": {
+  "createdAt": "2025-09-03T07:06:16.445Z",
+  "updatedAt": "2025-09-03T07:06:31.493093Z",
+  "isDeleted": false,
+  "entityId": "966b4a81-fd64-499f-aff8-7642ecc68caa",
+  "name": "asd",
+  "moduleId": "e52ebbac-a7e4-4343-a651-70c8e2c9fca8",
+  "dataType": "numeric",
+  "usageType": "optional",
+  "options": [
+   {
+    "value": 1
+   },
+   {
+    "value": 2
+   }
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "entityType": "module_schema",
+ "data": {
+  "createdAt": "2025-02-19T12:24:48.258Z",
+  "updatedAt": "2025-02-19T12:24:48.258Z",
+  "isDeleted": false,
+  "entityId": "06e7399d-ecde-4272-ba43-17840b967436",
+  "name": "time",
+  "moduleId": "d75a4579-c75f-42f8-a9db-0316b10b7234",
+  "dataType": "dateTime",
+  "usageType": "optional",
+  "options": [
+   {
+    "value": "2025-02-19T12:24:18Z"
+   }
+  ]
+ }
+}

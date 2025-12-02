@@ -1,0 +1,134 @@
+{
+ "entityType": "dataSet",
+ "category": "dataSet",
+ "data": {
+  "createdAt": "2025-04-28T13:16:45.488Z",
+  "updatedAt": "2025-06-11T04:40:49.076443Z",
+  "isDeleted": false,
+  "publishedAt": "0001-01-01T00:00:00Z",
+  "testedAt": "2025-04-29T09:43:13.811Z",
+  "entityId": "9ad17b06-7312-4885-87e6-063c216b0f98",
+  "name": "PostgresDBSource",
+  "commitId": "commit-b102722a-763d-46d7-810e-99545d72e982",
+  "status": "draft",
+  "lastVersion": "",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-04-28 13:16:45",
+   "timeStamp": "2025-04-28T13:16:45.487135949Z"
+  },
+  "fields": {
+   "created_at": {
+ "ColumnName": "created_at",
+ "DataType": "dateTime",
+ "Order": 1,
+ "ExecutedValue": "2005-10-06T05:53:09.866366Z"
+},
+   "domain": {
+ "ColumnName": "domain",
+ "DataType": "string",
+ "Order": 2,
+ "ExecutedValue": "vidhaan.stage.nected.io"
+},
+   "id": {
+ "ColumnName": "id",
+ "DataType": "numeric",
+ "Order": 8,
+ "ExecutedValue": 1
+},
+   "infra_info": {
+ "ColumnName": "infra_info",
+ "DataType": "json",
+ "Order": 3,
+ "ExecutedValue": {
+  "cache": {
+ "database": 1,
+ "host": "dev-cache.0mlgfp.ng.0001.aps1.cache.amazonaws.com:6379",
+ "password": ""
+}
+ }
+},
+   "is_deleted": {
+ "ColumnName": "is_deleted",
+ "DataType": "boolean",
+ "Order": 4,
+ "ExecutedValue": false
+},
+   "metadata": {
+ "ColumnName": "metadata",
+ "DataType": "json",
+ "Order": 9,
+ "ExecutedValue": {
+  "dailyLimit": 400
+ }
+},
+   "pre_shared_key": {
+ "ColumnName": "pre_shared_key",
+ "DataType": "string",
+ "Order": 5,
+ "ExecutedValue": "fe571f84-49ff-4602-be8f-c12afb0ed56f"
+},
+   "scheme": {
+ "ColumnName": "scheme",
+ "DataType": "string",
+ "Order": 10,
+ "ExecutedValue": "http"
+},
+   "secret_key": {
+ "ColumnName": "secret_key",
+ "DataType": "string",
+ "Order": 11,
+ "ExecutedValue": "e5a3485f-5b8b-44b2-8516-4b493896cc93"
+},
+   "type": {
+ "ColumnName": "type",
+ "DataType": "string",
+ "Order": 12,
+ "ExecutedValue": "abcd"
+},
+   "updated_at": {
+ "ColumnName": "updated_at",
+ "DataType": "dateTime",
+ "Order": 6,
+ "ExecutedValue": "2023-06-05T05:53:09.866366Z"
+},
+   "whitelist_ips": {
+ "ColumnName": "whitelist_ips",
+ "DataType": "string",
+ "Order": 7,
+ "ExecutedValue": "127.0.0.1"
+}
+  },
+  "description": "",
+  "query": "select * from comments where type='OPAS';",
+  "params": {
+   
+  },
+  "version": "draft",
+  "connectorId": "883f931b-64cb-4119-b03e-18bd81b34acc",
+  "isDemo": false,
+  "settings": {
+   "durationUnit": "m",
+   "rowLimit": 1000,
+   "durationValue": 5,
+   "cacheEnabled": true,
+   "timezone": "Asia/Calcutta",
+   "dateFormat": "in"
+  }
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-b102722a-763d-46d7-810e-99545d72e982",
+   "entityType": "dataSet",
+   "entityId": "9ad17b06-7312-4885-87e6-063c216b0f98",
+   "entityVersion": "draft",
+   "entityNodeId": "connector",
+   "dependencyType": "connector",
+   "dependencyId": "883f931b-64cb-4119-b03e-18bd81b34acc",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-04-28T13:16:45.49371Z",
+   "updatedAt": "2025-06-11T04:40:49.099899Z"
+  }
+ ]
+}

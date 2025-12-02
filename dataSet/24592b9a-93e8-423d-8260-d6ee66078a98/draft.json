@@ -1,0 +1,67 @@
+{
+ "entityType": "dataSet",
+ "category": "dataSet",
+ "data": {
+  "createdAt": "2025-02-13T08:56:16.718Z",
+  "updatedAt": "2025-02-13T08:56:29.559837Z",
+  "isDeleted": false,
+  "publishedAt": "2025-02-13T08:56:29.54Z",
+  "testedAt": "2025-02-13T08:56:22.219Z",
+  "entityId": "24592b9a-93e8-423d-8260-d6ee66078a98",
+  "name": "UntitledBBB",
+  "commitId": "commit-91a65ec7-53f6-44bd-ab4a-26ac67a31353",
+  "status": "published",
+  "lastVersion": "draft",
+  "isLive": true,
+  "commitInfo": {
+   "title": "Created at 2025-02-13 08:56:16",
+   "description": "V1",
+   "timeStamp": "2025-02-13T08:56:29.539Z"
+  },
+  "fields": {
+   "Issue": {
+ "ColumnName": "B",
+ "DataType": "string",
+ "Order": 2,
+ "ExecutedValue": "Adding or removing Columns in Decision Table having huge number of rows[70+] causing Page to be Unresponsive"
+},
+   "S.no": {
+ "ColumnName": "A",
+ "DataType": "numeric",
+ "Order": 1,
+ "ExecutedValue": 1
+},
+   "Status": {
+ "ColumnName": "C",
+ "DataType": "string",
+ "Order": 3,
+ "ExecutedValue": "Pass"
+}
+  },
+  "description": "",
+  "query": "",
+  "params": {
+   "file": {
+ "label": "Issues DTOptimize",
+ "value": "1JFg5UtNQlTfjeI_VEG_rdihS58fYQwkgLCBBnVxIz_w"
+},
+   "hasHeader": true,
+   "isShared": true,
+   "sheet": {
+ "label": "Sheet1",
+ "value": 0
+}
+  },
+  "version": "0.10",
+  "connectorId": "3481419d-6e22-4661-8319-e568d1a6c9b5",
+  "isDemo": false,
+  "settings": {
+   "durationUnit": "m",
+   "rowLimit": 1000,
+   "durationValue": 5,
+   "cacheEnabled": true,
+   "timezone": "",
+   "dateFormat": ""
+  }
+ }
+}

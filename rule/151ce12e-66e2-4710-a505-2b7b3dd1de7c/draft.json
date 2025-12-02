@@ -1,0 +1,418 @@
+{
+ "entityType": "rule",
+ "category": "simpleRule",
+ "data": {
+  "createdAt": "2025-02-20T12:45:50.269Z",
+  "updatedAt": "2025-02-27T12:46:49.044006Z",
+  "isDeleted": false,
+  "testedAt": "2025-02-20T12:52:06.278Z",
+  "publishedAt": "0001-01-01T00:00:00Z",
+  "entityId": "151ce12e-66e2-4710-a505-2b7b3dd1de7c",
+  "name": "SRsanity",
+  "commitId": "commit-7d36dd78-326e-4e05-a90f-30962b04259b",
+  "status": "draft",
+  "lastVersion": "",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-02-20 12:45:50",
+   "timeStamp": "2025-02-20T12:45:50.269693382Z"
+  },
+  "customInput": {
+   "Name": {
+ "name": "Name",
+ "dataType": "string",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "Name",
+ "sourceType": "dataSet",
+ "executedValue": "Atul",
+ "config": null,
+ "next": "",
+ "previous": "",
+ "schemaId": ""
+}
+  },
+  "ruleChain": null,
+  "decisionTable": {
+   "rows": null,
+   "properties": null,
+   "results": null,
+   "firstRow": "",
+   "firstProperty": "",
+   "firstResult": "",
+   "firstAggOutputData": ""
+  },
+  "action": {
+   "then": {
+    "outputData": {
+     
+    },
+    "actionNode": {
+     "actionData_1": {
+ "name": "action_1",
+ "connectorId": "7a0d8a66-1847-4247-945f-273b1781189c",
+ "entity": null,
+ "entityId": null,
+ "config": {
+  "actionMethod": "addRowsToSheet",
+  "columnData": {
+ "A": {
+ "columnName": "Name",
+ "dataType": "string",
+ "headerColumnName": "Name",
+ "order": 0
+},
+ "B": {
+ "columnName": "Age",
+ "dataType": "string",
+ "headerColumnName": "Age",
+ "order": 1
+},
+ "C": {
+ "columnName": "Salary",
+ "dataType": "string",
+ "headerColumnName": "Salary",
+ "order": 2
+},
+ "D": {
+ "columnName": "Extra",
+ "dataType": "string",
+ "headerColumnName": "Extra",
+ "order": 3
+},
+ "E": {
+ "columnName": "Data",
+ "dataType": "string",
+ "headerColumnName": "Data",
+ "order": 4
+},
+ "F": {
+ "columnName": "for",
+ "dataType": "numeric",
+ "headerColumnName": "for",
+ "order": 5
+},
+ "G": {
+ "columnName": "unmapped",
+ "dataType": "string",
+ "headerColumnName": "unmapped",
+ "order": 6
+},
+ "H": {
+ "columnName": "testing",
+ "dataType": "string",
+ "headerColumnName": "testing",
+ "order": 7
+},
+ "I": {
+ "columnName": "Date",
+ "dataType": "date",
+ "headerColumnName": "Date",
+ "order": 8
+}
+},
+  "columnList": [
+ "A",
+ "B",
+ "C",
+ "D",
+ "E",
+ "F",
+ "G",
+ "H",
+ "I"
+],
+  "data": [
+ {
+  "A": "AdddedRestApi",
+  "B": "29",
+  "C": "9000",
+  "I": "{{.globalVar.validDate}}"
+ }
+],
+  "file": {
+ "label": "Employees",
+ "value": "1lI5G1xHg18JwP04ibnkQPT0pCYgPE6r68B3URMfrc98"
+},
+  "hasHeaders": "yes",
+  "isShared": true,
+  "query": "",
+  "settings": {
+ 
+},
+  "sheet": {
+ "label": "Sheet1",
+ "value": 0
+}
+ },
+ "input": null,
+ "next": "actionData_2"
+},
+     "actionData_2": {
+ "name": "action_2",
+ "connectorId": "7a0d8a66-1847-4247-945f-273b1781189c",
+ "entity": null,
+ "entityId": null,
+ "config": {
+  "actionMethod": "batchUpdateValues",
+  "columnData": {
+ "A": {
+ "columnName": "Name",
+ "dataType": "string",
+ "headerColumnName": "Name",
+ "order": 0
+},
+ "B": {
+ "columnName": "Empid",
+ "dataType": "numeric",
+ "headerColumnName": "Empid",
+ "order": 1
+},
+ "C": {
+ "columnName": "Salary",
+ "dataType": "numeric",
+ "headerColumnName": "Salary",
+ "order": 2
+},
+ "D": {
+ "columnName": "Designation",
+ "dataType": "string",
+ "headerColumnName": "Designation",
+ "order": 3
+}
+},
+  "columnList": [
+ "A",
+ "B",
+ "C",
+ "D"
+],
+  "data": [
+ {
+  "A": "Atul",
+  "B": 1,
+  "C": 1100
+ }
+],
+  "file": {
+ "label": "Issues DTOptimize",
+ "value": "1JFg5UtNQlTfjeI_VEG_rdihS58fYQwkgLCBBnVxIz_w"
+},
+  "hasHeaders": "yes",
+  "isShared": true,
+  "matchingRows": "{{.nectedExecutionInfo.matchingRows}}",
+  "query": "",
+  "settings": {
+ 
+},
+  "sheet": {
+ "label": "Sheet2",
+ "value": 705750561
+}
+ },
+ "input": null,
+ "next": ""
+}
+    },
+    "firstOutputData": "",
+    "firstActionNode": "actionData_1"
+   },
+   "else": {
+    "outputData": {
+     
+    },
+    "actionNode": {
+     
+    },
+    "firstOutputData": "",
+    "firstActionNode": ""
+   }
+  },
+  "conditions": {
+   "nodes": {
+    "rule_01": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "",
+ "dataType": "",
+ "nodeType": "group",
+ "attribute": "",
+ "query": "",
+ "parent": "",
+ "children": [
+  "rule_02"
+ ],
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_02": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "eq",
+ "dataType": "date",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_01",
+ "children": null,
+ "leftNode": [
+  "rule_03"
+ ],
+ "rightNode": [
+  "rule_m7nbw9iu1z3pbckuc2b"
+ ],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_03": {
+ "value": null,
+ "sourceType": "globalVar",
+ "name": "",
+ "operator": "",
+ "dataType": "date",
+ "nodeType": "params",
+ "attribute": "TestDate",
+ "query": "",
+ "parent": "rule_02",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_m7nbw9iu1z3pbckuc2b": {
+ "value": {
+  "FUNC_NAME": "relativeDate",
+  "duration": 4,
+  "subOp": "next",
+  "unit": "d",
+  "value": ""
+ },
+ "sourceType": "",
+ "name": "",
+ "operator": "",
+ "dataType": "unknown",
+ "nodeType": "noCodeFunc",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_02",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+}
+   },
+   "startNode": "rule_01"
+  },
+  "firstCustomInput": "Name",
+  "firstRuleChain": "",
+  "ruleSetPolicy": "",
+  "description": "",
+  "policy": "",
+  "version": "draft",
+  "comment": "",
+  "type": "simpleRule",
+  "dataSetId": "5a732a76-ab85-4ee0-9fce-7e220df6d157",
+  "ruleSet": null,
+  "settings": {
+   "startAt": "0001-01-01T00:00:00Z",
+   "endAt": "0001-01-01T00:00:00Z",
+   "event": null,
+   "api": {
+    "isEnabled": true,
+    "isPrivate": true
+   },
+   "isEnabled": true,
+   "auditIO": false,
+   "cachingInfo": {
+    "Enabled": false,
+    "Duration": {
+     "Value": 0,
+     "Unit": ""
+    },
+    "CacheKeys": ""
+   },
+   "timezone": "",
+   "dateFormat": "",
+   "timeout": 0,
+   "timeoutAsync": 0,
+   "timeoutCron": 0
+  },
+  "isDemo": false,
+  "warnings": [],
+  "schemaVersion": "0.1.1"
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-7d36dd78-326e-4e05-a90f-30962b04259b",
+   "entityType": "rule",
+   "entityId": "151ce12e-66e2-4710-a505-2b7b3dd1de7c",
+   "entityVersion": "draft",
+   "entityNodeId": "TestDate",
+   "dependencyType": "variable",
+   "dependencyId": "c831a45a-f5d4-4b7b-8963-8f3df9ba6154",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-02-27T12:36:00.835831Z",
+   "updatedAt": "2025-02-27T12:46:49.059332Z"
+  },
+  {
+   "entityCommitId": "commit-7d36dd78-326e-4e05-a90f-30962b04259b",
+   "entityType": "rule",
+   "entityId": "151ce12e-66e2-4710-a505-2b7b3dd1de7c",
+   "entityVersion": "draft",
+   "entityNodeId": "then-actionData_2",
+   "dependencyType": "connector",
+   "dependencyId": "7a0d8a66-1847-4247-945f-273b1781189c",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-02-20T12:47:41.127618Z",
+   "updatedAt": "2025-02-27T12:46:49.0585Z"
+  },
+  {
+   "entityCommitId": "commit-7d36dd78-326e-4e05-a90f-30962b04259b",
+   "entityType": "rule",
+   "entityId": "151ce12e-66e2-4710-a505-2b7b3dd1de7c",
+   "entityVersion": "draft",
+   "entityNodeId": "validDate",
+   "dependencyType": "variable",
+   "dependencyId": "e3eb0347-18b6-42d1-8207-8877b63858eb",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-02-20T12:47:33.720209Z",
+   "updatedAt": "2025-02-27T12:46:49.060076Z"
+  },
+  {
+   "entityCommitId": "commit-7d36dd78-326e-4e05-a90f-30962b04259b",
+   "entityType": "rule",
+   "entityId": "151ce12e-66e2-4710-a505-2b7b3dd1de7c",
+   "entityVersion": "draft",
+   "entityNodeId": "then-actionData_1",
+   "dependencyType": "connector",
+   "dependencyId": "7a0d8a66-1847-4247-945f-273b1781189c",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-02-20T12:46:58.389316Z",
+   "updatedAt": "2025-02-27T12:46:49.05765Z"
+  },
+  {
+   "entityCommitId": "commit-7d36dd78-326e-4e05-a90f-30962b04259b",
+   "entityType": "rule",
+   "entityId": "151ce12e-66e2-4710-a505-2b7b3dd1de7c",
+   "entityVersion": "draft",
+   "entityNodeId": "dataSet",
+   "dependencyType": "dataSet",
+   "dependencyId": "5a732a76-ab85-4ee0-9fce-7e220df6d157",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-02-20T12:46:35.564143Z",
+   "updatedAt": "2025-02-27T12:46:49.056266Z"
+  }
+ ]
+}

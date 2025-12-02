@@ -1,0 +1,282 @@
+{
+ "entityType": "rule",
+ "category": "decisionTable",
+ "data": {
+  "createdAt": "2025-05-30T09:19:33.482Z",
+  "updatedAt": "2025-05-30T09:29:27.002274Z",
+  "isDeleted": false,
+  "testedAt": "2025-05-30T09:29:27.001Z",
+  "publishedAt": "0001-01-01T00:00:00Z",
+  "entityId": "4435f6e7-f5d4-4e63-b0fc-07c6963bd08f",
+  "name": "test rule",
+  "commitId": "commit-5a9e1175-5c8e-4611-899d-be6371944534",
+  "status": "tested",
+  "lastVersion": "",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-05-30 09:19:33",
+   "timeStamp": "2025-05-30T09:19:33.482203874Z"
+  },
+  "customInput": {
+   "num": {
+ "name": "num",
+ "dataType": "numeric",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": 123456789123456,
+ "config": {
+  
+ },
+ "next": "",
+ "previous": "",
+ "schemaId": ""
+}
+  },
+  "ruleChain": null,
+  "decisionTable": {
+   "rows": {
+    "rule_01": {
+ "nextId": "rule_mbalnjh5bev23fi9w29",
+ "prevId": "",
+ "firstOutputData": "output_mbaldswc7427zeuvh7j",
+ "isEnabled": true
+},
+    "rule_mbalnjh5bev23fi9w29": {
+ "nextId": "",
+ "prevId": "rule_01",
+ "firstOutputData": "output_mbalnjh68ht8doy72zn",
+ "isEnabled": true
+}
+   },
+   "properties": {
+    "rule_03": {
+ "nextId": "",
+ "prevId": "",
+ "type": "simpleCondition"
+}
+   },
+   "results": {
+    "result_mbaldswcqg88h7jhs9": {
+ "nextId": "",
+ "prevId": "",
+ "dataType": "json",
+ "keyName": "keyName",
+ "schemaId": ""
+}
+   },
+   "firstRow": "rule_01",
+   "firstProperty": "rule_03",
+   "firstResult": "result_mbaldswcqg88h7jhs9",
+   "firstAggOutputData": "aggData_1"
+  },
+  "action": {
+   "then": {
+    "outputData": {
+     "aggData_1": {
+ "name": "Testq3464352",
+ "dataType": "json",
+ "returnType": "",
+ "value": "{\n  \"Test\": \"{{.customInput.num}}\",\n  \"Res1\":{{.customInput.num}}\n}",
+ "next": "",
+ "executedValue": {
+  "Res1": 123456789123456,
+  "Test": "123456789123456"
+ },
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "output_mbaldswc7427zeuvh7j": {
+ "name": "keyName",
+ "dataType": "json",
+ "returnType": "",
+ "value": "{\n  \"num\": \"{{.customInput.num}}\",\n  \"res\":{{.customInput.num}}\n}",
+ "next": "",
+ "executedValue": {
+  "num": "123456789123456",
+  "res": 123456789123456
+ },
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "output_mbalnjh68ht8doy72zn": {
+ "name": "keyName",
+ "dataType": "json",
+ "returnType": "",
+ "value": "{\"Op\":\"{{.systemVar.RequestTime}}\"}",
+ "next": "",
+ "executedValue": {
+  "Op": "2025-05-30T09:28:49.740814987Z"
+ },
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+}
+    },
+    "actionNode": {
+     
+    },
+    "firstOutputData": "",
+    "firstActionNode": ""
+   },
+   "else": {
+    "outputData": null,
+    "actionNode": null,
+    "firstOutputData": "",
+    "firstActionNode": ""
+   }
+  },
+  "conditions": {
+   "nodes": {
+    "rule_01": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "and",
+ "dataType": "",
+ "nodeType": "group",
+ "attribute": "",
+ "query": "",
+ "parent": "",
+ "children": [
+  "rule_02"
+ ],
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_02": {
+ "value": "",
+ "sourceType": "",
+ "name": "",
+ "operator": "any",
+ "dataType": "numeric",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_01",
+ "children": null,
+ "leftNode": [
+  "rule_03"
+ ],
+ "rightNode": [],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_03": {
+ "value": null,
+ "sourceType": "customInput",
+ "name": "",
+ "operator": "",
+ "dataType": "numeric",
+ "nodeType": "params",
+ "attribute": "num",
+ "query": "",
+ "parent": "",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mbalnjh5bev23fi9w29": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "and",
+ "dataType": "",
+ "nodeType": "group",
+ "attribute": "",
+ "query": "",
+ "parent": "",
+ "children": [
+  "rule_mbalnk4vmjjngz65nvd"
+ ],
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mbalnk4vmjjngz65nvd": {
+ "value": null,
+ "sourceType": "",
+ "name": "Any",
+ "operator": "eq",
+ "dataType": "numeric",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_mbalnjh5bev23fi9w29",
+ "children": null,
+ "leftNode": [
+  "rule_03"
+ ],
+ "rightNode": [
+  "rule_mbalnt1wz6jxcnz4o9"
+ ],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_mbalnt1wz6jxcnz4o9": {
+ "value": 123456789123456,
+ "sourceType": "",
+ "name": "",
+ "operator": "",
+ "dataType": "numeric",
+ "nodeType": "jsFormula",
+ "attribute": "",
+ "query": "{{.customInput.num}}",
+ "parent": "rule_mbalnk4vmjjngz65nvd",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": "number"
+}
+   },
+   "startNode": ""
+  },
+  "firstCustomInput": "num",
+  "firstRuleChain": "",
+  "ruleSetPolicy": "",
+  "description": "",
+  "policy": "evaluteAll",
+  "version": "draft",
+  "comment": "",
+  "type": "decisionTable",
+  "dataSetId": "",
+  "ruleSet": null,
+  "settings": {
+   "startAt": "0001-01-01T00:00:00Z",
+   "endAt": "0001-01-01T00:00:00Z",
+   "event": null,
+   "api": {
+    "isEnabled": true,
+    "isPrivate": true
+   },
+   "isEnabled": true,
+   "auditIO": false,
+   "cachingInfo": {
+    "Enabled": false,
+    "Duration": {
+     "Value": 0,
+     "Unit": ""
+    },
+    "CacheKeys": ""
+   },
+   "timezone": "",
+   "dateFormat": "",
+   "timeout": 0,
+   "timeoutAsync": 0,
+   "timeoutCron": 0
+  },
+  "isDemo": false,
+  "warnings": [],
+  "schemaVersion": "0.1.1"
+ }
+}

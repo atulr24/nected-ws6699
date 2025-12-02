@@ -1,0 +1,2515 @@
+{
+ "entityType": "workflow",
+ "data": {
+  "testedAt": "2025-12-01T11:38:09.079Z",
+  "publishedAt": "0001-01-01T00:00:00Z",
+  "createdAt": "2025-04-15T06:14:41.372Z",
+  "updatedAt": "2025-12-01T11:38:09.079842Z",
+  "isDeleted": false,
+  "entityId": "b31a6d51-5ec9-4cd5-adce-9cbb016d691f",
+  "name": "BranchToggling1",
+  "commitId": "commit-b442d693-392a-49a2-abc2-a1cccf8eac59",
+  "status": "draft",
+  "lastVersion": "",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-04-15 06:14:41",
+   "timeStamp": "2025-04-15T06:14:41.372869971Z"
+  },
+  "startNode": "node_m9i3yt4frgajeph4i9",
+  "version": "draft",
+  "description": "",
+  "trigger": {
+   "apiNode": "1",
+   "cronNode": ""
+  },
+  "nodes": [
+   {
+    "position": {
+     "x": 440.546875,
+     "y": 0
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "1",
+    "type": "trigger",
+    "data": {
+     "input": {
+      "Name": {
+ "value": null,
+ "executedValue": "Atul",
+ "name": "Name",
+ "dataType": "string",
+ "source": "",
+ "attribute": "",
+ "keySource": "",
+ "keyAttribute": "",
+ "mapping": false,
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "sendNull": false,
+ "notSend": false,
+ "order": 0,
+ "schemaId": ""
+}
+     },
+     "output": null,
+     "executedValue": {
+      "Name": "Atul"
+     },
+     "settings": {
+      "authType": "private",
+      "cacheEnabled": false,
+      "cacheKeys": "",
+      "durationUnit": "d",
+      "durationValue": 0,
+      "isEnabled": true
+     },
+     "nodeType": "apiTrigger",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "Trigger",
+     "rootId": "",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "trigger",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 440.546875,
+     "y": 130
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i3ygb9te69pokepfl",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 440.546875,
+     "y": 205
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i3yt4frgajeph4i9",
+    "type": "switchNode",
+    "data": {
+     "input": {
+      "defaultPath": {
+ "value": false,
+ "executedValue": null,
+ "name": "",
+ "dataType": "",
+ "source": "",
+ "attribute": "",
+ "keySource": "",
+ "keyAttribute": "",
+ "mapping": false,
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "sendNull": false,
+ "notSend": false,
+ "order": 0,
+ "schemaId": ""
+}
+     },
+     "output": null,
+     "executedValue": {
+      "error": "",
+      "output": {
+ "path": "Path0"
+}
+     },
+     "settings": {
+      "timeout": 30
+     },
+     "nodeType": "switchNode",
+     "entity": "switch",
+     "entityId": "node_m9i3yt4frgajeph4i9",
+     "status": "success",
+     "name": "SwitchBlock",
+     "rootId": "",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": [
+      {
+       "name": "Path0",
+       "pathId": "group_m9i3yt4fl9ow2mw77mf"
+      },
+      {
+       "name": "Path1",
+       "pathId": "group_m9i3yvwv1lbh4z1469b"
+      },
+      {
+       "name": "Path2",
+       "pathId": "group_m9i3zo13u52ttb5u6bn"
+      }
+     ],
+     "conditions": {
+      "nodes": {
+ "condition_m9i3yt4fp6y6wm5jan": {
+ "dataType": "string",
+ "leftNode": [
+ "lhs_m9i3yt4f1n4xa1uipbo"
+],
+ "nodeType": "condition",
+ "operator": "eq",
+ "parent": "group_m9i3yt4fl9ow2mw77mf",
+ "rightNode": [
+ "rhs_m9i3z32ednuun3ri23c"
+]
+},
+ "condition_m9i3yvwvuc99ek0d4ok": {
+ "dataType": "string",
+ "leftNode": [
+ "lhs_m9i3yvwv13syjys9nqpn"
+],
+ "nodeType": "condition",
+ "operator": "eq",
+ "parent": "group_m9i3yvwv1lbh4z1469b",
+ "rightNode": [
+ "rhs_m9i3zkcy5o4lutie5gd"
+]
+},
+ "condition_m9i3zb6qjuhhkxx2mpq": {
+ "dataType": "string",
+ "leftNode": [
+ "lhs_m9i3zb6qqtsajarp85e"
+],
+ "nodeType": "condition",
+ "operator": "any",
+ "parent": "group_m9i3yt4fl9ow2mw77mf",
+ "rightNode": []
+},
+ "condition_m9i3zo13bv2br5ptp26": {
+ "dataType": "string",
+ "leftNode": [
+ "lhs_m9i3zo13iufa9x9hga"
+],
+ "nodeType": "condition",
+ "operator": "isNull",
+ "parent": "group_m9i3zo13u52ttb5u6bn",
+ "rightNode": []
+},
+ "group_m9i3yt4fl9ow2mw77mf": {
+ "children": [
+ "condition_m9i3yt4fp6y6wm5jan",
+ "condition_m9i3zb6qjuhhkxx2mpq"
+],
+ "name": "Path0",
+ "nodeType": "group",
+ "operator": "and"
+},
+ "group_m9i3yvwv1lbh4z1469b": {
+ "children": [
+ "condition_m9i3yvwvuc99ek0d4ok"
+],
+ "name": "Path1",
+ "nodeType": "group",
+ "operator": ""
+},
+ "group_m9i3zo13u52ttb5u6bn": {
+ "children": [
+ "condition_m9i3zo13bv2br5ptp26"
+],
+ "name": "Path2",
+ "nodeType": "group",
+ "operator": ""
+},
+ "lhs_m9i3yt4f1n4xa1uipbo": {
+ "attribute": "Name",
+ "dataType": "string",
+ "nodeType": "params",
+ "parent": "condition_m9i3yt4fp6y6wm5jan",
+ "sourceType": "Trigger",
+ "value": null
+},
+ "lhs_m9i3yvwv13syjys9nqpn": {
+ "attribute": "Name",
+ "dataType": "string",
+ "nodeType": "params",
+ "parent": "condition_m9i3yvwvuc99ek0d4ok",
+ "sourceType": "Trigger",
+ "value": null
+},
+ "lhs_m9i3zb6qqtsajarp85e": {
+ "attribute": "Name",
+ "dataType": "string",
+ "nodeType": "params",
+ "parent": "condition_m9i3zb6qjuhhkxx2mpq",
+ "sourceType": "Trigger",
+ "value": null
+},
+ "lhs_m9i3zo13iufa9x9hga": {
+ "attribute": "Name",
+ "dataType": "string",
+ "nodeType": "params",
+ "parent": "condition_m9i3zo13bv2br5ptp26",
+ "sourceType": "Trigger",
+ "value": null
+},
+ "rhs_m9i3z32ednuun3ri23c": {
+ "attribute": null,
+ "dataType": "string",
+ "executedValue": "Atul",
+ "nodeType": "constant",
+ "otherFields": {
+ 
+},
+ "parent": "condition_m9i3yt4fp6y6wm5jan",
+ "source": null,
+ "sourceType": null,
+ "value": "Atul"
+},
+ "rhs_m9i3zkcy5o4lutie5gd": {
+ "attribute": null,
+ "dataType": "string",
+ "executedValue": "vb",
+ "nodeType": "constant",
+ "otherFields": {
+ 
+},
+ "parent": "condition_m9i3yvwvuc99ek0d4ok",
+ "source": null,
+ "sourceType": null,
+ "value": "vb"
+}
+}
+     },
+     "blockName": "switchBlock",
+     "testedAt": "2025-12-01T11:38:09.079Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": -321.953125,
+     "y": 950
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i3yt4f1t8vypj8tm3",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "node_m9i3yt4frgajeph4i9",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": -29.453125,
+     "y": 1490
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i3yt4fgkyt5d527wi",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "node_m9i3yt4frgajeph4i9",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 440.546875,
+     "y": 1565
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i3yt4ftgefy7fbaa",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "node_m9i3yt4frgajeph4i9",
+     "sourceId": null,
+     "isMergeNode": true,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 555.546875,
+     "y": 335
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i3zy7m6qrsxknobt",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "node_m9i3yt4frgajeph4i9",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 1423.046875,
+     "y": 1285
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i3zy7moggen769cr",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "node_m9i3yt4frgajeph4i9",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": -321.953125,
+     "y": 1360
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i40e41lsquc65mdub",
+    "type": "rule",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": {
+      "action": null,
+      "error": "error found in row_#1, invalid_operator__rule_m9i8z8bqfi2qmio612",
+      "output": [],
+      "ruleId": "b03bfc57-3f1f-45c0-8691-4ec7922b9d8e",
+      "warnings": null
+     },
+     "settings": {
+      "actionInSync": false,
+      "errorContinue": false,
+      "runAction": false,
+      "timeout": 30
+     },
+     "nodeType": "dtNode",
+     "entity": "rule",
+     "entityId": "b03bfc57-3f1f-45c0-8691-4ec7922b9d8e",
+     "status": "error",
+     "name": "jkkjk",
+     "rootId": "node_m9i3yt4frgajeph4i9",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "decisionTable",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": -321.953125,
+     "y": 1490
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i40e41y5b2xn4md6j",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "node_m9i3yt4frgajeph4i9",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 555.546875,
+     "y": 410
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i417z0twhjl8as4w",
+    "type": "rule",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": {
+      "actionInSync": false,
+      "errorContinue": false,
+      "runAction": false,
+      "timeout": 30
+     },
+     "nodeType": "dtNode",
+     "entity": "rule",
+     "entityId": "686efa56-8325-451e-b0e9-6b7f4af17882",
+     "status": "",
+     "name": "Test_Rule",
+     "rootId": "node_m9i3yt4frgajeph4i9",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "decisionTable",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 555.546875,
+     "y": 540
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i417z0r85ye2g8lhb",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "node_m9i3yt4frgajeph4i9",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 1423.046875,
+     "y": 1360
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i41oruensiwrxzih6",
+    "type": "workflowNode",
+    "data": {
+     "input": {
+      "Name": {
+ "value": "",
+ "executedValue": null,
+ "name": "Name",
+ "dataType": "string",
+ "source": "",
+ "attribute": "",
+ "keySource": "",
+ "keyAttribute": "",
+ "mapping": false,
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "sendNull": false,
+ "notSend": false,
+ "order": 0,
+ "schemaId": ""
+}
+     },
+     "output": null,
+     "executedValue": null,
+     "settings": {
+      "errorContinue": false,
+      "timeout": 60
+     },
+     "nodeType": "workflowNode",
+     "entity": "workflow",
+     "entityId": "abfd47ee-2e84-4120-9126-52b5eea9f453",
+     "status": "",
+     "name": "Test",
+     "rootId": "node_m9i3yt4frgajeph4i9",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "workflow",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 1423.046875,
+     "y": 1490
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i41oruq961pp9sjbb",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "node_m9i3yt4frgajeph4i9",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 555.546875,
+     "y": 615
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i420h2o1ijqknjmb",
+    "type": "rule",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": {
+      "actionInSync": false,
+      "errorContinue": false,
+      "runAction": false,
+      "timeout": 30
+     },
+     "nodeType": "srNode",
+     "entity": "rule",
+     "entityId": "835c8bce-7325-424f-a961-db9db9f4ab8d",
+     "status": "",
+     "name": "Sr234",
+     "rootId": "node_m9i3yt4frgajeph4i9",
+     "sourceId": [
+      "source_m9i420h25yr5ilrwukm",
+      "source_m9i420h2e2597ji83ib"
+     ],
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "simpleRule",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 148.046875,
+     "y": 1387.5
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i420h2ptxatbwn2rs",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "node_m9i420h2o1ijqknjmb",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 900.546875,
+     "y": 745
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i420h2nqye1yf3rbo",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "node_m9i420h2o1ijqknjmb",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 555.546875,
+     "y": 1490
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i420h2j0d6vkjox6",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "node_m9i420h2o1ijqknjmb",
+     "sourceId": null,
+     "isMergeNode": true,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": -321.953125,
+     "y": 1025
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i44beb673s1dvk8nw",
+    "type": "rule",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": {
+      "error": "entity version is missing for rule:node_m9i44beb673s1dvk8nw",
+      "output": null
+     },
+     "settings": {
+      "actionInSync": false,
+      "errorContinue": false,
+      "runAction": false,
+      "timeout": 30
+     },
+     "nodeType": "srNode",
+     "entity": "rule",
+     "entityId": "38536f2c-248f-4a81-a541-ae92c0729369",
+     "status": "error",
+     "name": "bnbn",
+     "rootId": "node_m9i3yt4frgajeph4i9",
+     "sourceId": [
+      "source_m9i44bebgjb9m873yls",
+      "source_m9i44beb37ql5i0rewk"
+     ],
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "simpleRule",
+     "testedAt": "2025-12-01T11:38:09.079Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": -436.953125,
+     "y": 1182.5
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i44bebh5p2l9eseyo",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "node_m9i44beb673s1dvk8nw",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": -206.953125,
+     "y": 1182.5
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i44bebvrozbaf7gt",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "node_m9i44beb673s1dvk8nw",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": -321.953125,
+     "y": 1285
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i44bebqgcp41fv3yn",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "node_m9i44beb673s1dvk8nw",
+     "sourceId": null,
+     "isMergeNode": true,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 900.546875,
+     "y": 820
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i44ma1z5dqeppado",
+    "type": "switchNode",
+    "data": {
+     "input": {
+      "defaultPath": {
+ "value": true,
+ "executedValue": null,
+ "name": "",
+ "dataType": "",
+ "source": "",
+ "attribute": "",
+ "keySource": "",
+ "keyAttribute": "",
+ "mapping": false,
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "sendNull": false,
+ "notSend": false,
+ "order": 0,
+ "schemaId": ""
+}
+     },
+     "output": null,
+     "executedValue": null,
+     "settings": {
+      "timeout": 30
+     },
+     "nodeType": "switchNode",
+     "entity": "switch",
+     "entityId": "node_m9i44ma1z5dqeppado",
+     "status": "",
+     "name": "SwitchBlock1",
+     "rootId": "node_m9i420h2o1ijqknjmb",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": [
+      {
+       "name": "PathA",
+       "pathId": "group_m9i44ma1n4oxc4jrxw"
+      },
+      {
+       "name": "PathB",
+       "pathId": "group_m9i44tttjtgd443serj"
+      },
+      {
+       "name": "PathC",
+       "pathId": "group_m9i44wcnka26a21ugml"
+      }
+     ],
+     "conditions": {
+      "nodes": {
+ "condition_m9i44ma1ulj5l5wq4": {
+ "dataType": "string",
+ "leftNode": [
+ "lhs_m9i44ma1m2iixutc2ze"
+],
+ "nodeType": "condition",
+ "operator": "any",
+ "parent": "group_m9i44ma1n4oxc4jrxw",
+ "rightNode": []
+},
+ "condition_m9i44tttndc8i5fkbf": {
+ "dataType": "string",
+ "leftNode": [
+ "lhs_m9i44tttyjs61oi0jil"
+],
+ "nodeType": "condition",
+ "operator": "any",
+ "parent": "group_m9i44tttjtgd443serj",
+ "rightNode": []
+},
+ "condition_m9i44wcn4p72bc0lwus": {
+ "dataType": "string",
+ "leftNode": [
+ "lhs_m9i44wcnjngkrebeyf"
+],
+ "nodeType": "condition",
+ "operator": "any",
+ "parent": "group_m9i44wcnka26a21ugml",
+ "rightNode": []
+},
+ "group_m9i44ma1n4oxc4jrxw": {
+ "children": [
+ "condition_m9i44ma1ulj5l5wq4"
+],
+ "name": "PathA",
+ "nodeType": "group",
+ "operator": ""
+},
+ "group_m9i44tttjtgd443serj": {
+ "children": [
+ "condition_m9i44tttndc8i5fkbf"
+],
+ "name": "PathB",
+ "nodeType": "group",
+ "operator": ""
+},
+ "group_m9i44wcnka26a21ugml": {
+ "children": [
+ "condition_m9i44wcn4p72bc0lwus"
+],
+ "name": "PathC",
+ "nodeType": "group",
+ "operator": ""
+},
+ "lhs_m9i44ma1m2iixutc2ze": {
+ "attribute": "Name",
+ "dataType": "string",
+ "nodeType": "params",
+ "parent": "condition_m9i44ma1ulj5l5wq4",
+ "sourceType": "Trigger",
+ "value": null
+},
+ "lhs_m9i44tttyjs61oi0jil": {
+ "attribute": "Name",
+ "dataType": "string",
+ "nodeType": "params",
+ "parent": "condition_m9i44tttndc8i5fkbf",
+ "sourceType": "Trigger",
+ "value": null
+},
+ "lhs_m9i44wcnjngkrebeyf": {
+ "attribute": "Name",
+ "dataType": "string",
+ "nodeType": "params",
+ "parent": "condition_m9i44wcn4p72bc0lwus",
+ "sourceType": "Trigger",
+ "value": null
+}
+}
+     },
+     "blockName": "switchBlock",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 440.546875,
+     "y": 950
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i44ma1a8i4d55kpg",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "node_m9i44ma1z5dqeppado",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 733.046875,
+     "y": 1052.5
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i44ma16u5zburttc5",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "node_m9i44ma1z5dqeppado",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 848.046875,
+     "y": 1387.5
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i44ma198jyy7359nw",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "node_m9i44ma1z5dqeppado",
+     "sourceId": null,
+     "isMergeNode": true,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 963.046875,
+     "y": 1285
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i4533doymbgadqu4",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "node_m9i44ma1z5dqeppado",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 1193.046875,
+     "y": 1285
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i4533dslx9en773t",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "node_m9i44ma1z5dqeppado",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 440.546875,
+     "y": 1025
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i458f4mmm7sc4ddn",
+    "type": "rule",
+    "data": {
+     "input": {
+      "Name": {
+ "value": "",
+ "executedValue": null,
+ "name": "Name",
+ "dataType": "string",
+ "source": "",
+ "attribute": "",
+ "keySource": "",
+ "keyAttribute": "",
+ "mapping": false,
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "sendNull": false,
+ "notSend": false,
+ "order": 0,
+ "schemaId": ""
+}
+     },
+     "output": null,
+     "executedValue": null,
+     "settings": {
+      "actionInSync": false,
+      "errorContinue": false,
+      "runAction": false,
+      "timeout": 30
+     },
+     "nodeType": "srNode",
+     "entity": "rule",
+     "entityId": "305ce3a4-c8a4-462d-b926-5e1360583074",
+     "status": "",
+     "name": "Test234jj",
+     "rootId": "node_m9i44ma1z5dqeppado",
+     "sourceId": [
+      "source_m9i458f4ke7et0wc7w",
+      "source_m9i458f41iqxlfg60m4"
+     ],
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "simpleRule",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 273.046875,
+     "y": 1182.5
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i458f4yui3a0453le",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "node_m9i458f4mmm7sc4ddn",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 503.046875,
+     "y": 1182.5
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i458f45efub1y70yp",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "node_m9i458f4mmm7sc4ddn",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 440.546875,
+     "y": 1285
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i458f4as8277zw5f",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "node_m9i458f4mmm7sc4ddn",
+     "sourceId": null,
+     "isMergeNode": true,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 733.046875,
+     "y": 1155
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i46ct9hf5w5u1pvv",
+    "type": "rule",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": {
+      "actionInSync": false,
+      "errorContinue": false,
+      "runAction": false,
+      "timeout": 30
+     },
+     "nodeType": "dtNode",
+     "entity": "rule",
+     "entityId": "9fc4c469-3288-444e-8e19-322be7c051cc",
+     "status": "",
+     "name": "jjhh",
+     "rootId": "node_m9i44ma1z5dqeppado",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "decisionTable",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 733.046875,
+     "y": 1285
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "node_m9i46ct9zeg1h90qfrn",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "node_m9i44ma1z5dqeppado",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   }
+  ],
+  "edges": [
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i3ygb9o6h8w18yyg",
+    "markerEnd": "",
+    "label": "",
+    "source": "1",
+    "target": "node_m9i3ygb9te69pokepfl",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i3yt4gy7hskhvlanr",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i3ygb9te69pokepfl",
+    "target": "node_m9i3yt4frgajeph4i9",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i3yt4gztmthz7iade",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i3yt4frgajeph4i9",
+    "target": "node_m9i3yt4f1t8vypj8tm3",
+    "data": {
+     "edgeType": "case",
+     "pathId": "group_m9i3yt4fl9ow2mw77mf"
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i3yt4gryfxay5cxw",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i3yt4frgajeph4i9",
+    "target": "node_m9i3yt4fgkyt5d527wi",
+    "data": {
+     "edgeType": "defaultCase",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i3yt4g3ewogkhpwim",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i3yt4fgkyt5d527wi",
+    "target": "node_m9i3yt4ftgefy7fbaa",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i3zy7m5k1hgpr4res",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i3yt4frgajeph4i9",
+    "target": "node_m9i3zy7m6qrsxknobt",
+    "data": {
+     "edgeType": "case",
+     "pathId": "group_m9i3yvwv1lbh4z1469b"
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i3zy7muwd9blffrp",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i3yt4frgajeph4i9",
+    "target": "node_m9i3zy7moggen769cr",
+    "data": {
+     "edgeType": "case",
+     "pathId": "group_m9i3zo13u52ttb5u6bn"
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i40e41tvzwablrh9l",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i40e41y5b2xn4md6j",
+    "target": "node_m9i3yt4ftgefy7fbaa",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i40e41u8t0u4jgsem",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i40e41lsquc65mdub",
+    "target": "node_m9i40e41y5b2xn4md6j",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i417z0ejib6a45jj",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i417z0twhjl8as4w",
+    "target": "node_m9i417z0r85ye2g8lhb",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i417z03rpbz2ssmy",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i3zy7m6qrsxknobt",
+    "target": "node_m9i417z0twhjl8as4w",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i41oru5n2qc0z9fk5",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i41oruq961pp9sjbb",
+    "target": "node_m9i3yt4ftgefy7fbaa",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i41oruskts1llz67d",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i41oruensiwrxzih6",
+    "target": "node_m9i41oruq961pp9sjbb",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i41orukylqhcnv02a",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i3zy7moggen769cr",
+    "target": "node_m9i41oruensiwrxzih6",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i420h27gv0p77malw",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i420h2j0d6vkjox6",
+    "target": "node_m9i3yt4ftgefy7fbaa",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "source_m9i420h25yr5ilrwukm",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i420h2zp0g9txneqr",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i417z0r85ye2g8lhb",
+    "target": "node_m9i420h2o1ijqknjmb",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i420h2ih69d21a4hb",
+    "markerEnd": "",
+    "label": "True",
+    "source": "node_m9i420h2o1ijqknjmb",
+    "target": "node_m9i420h2ptxatbwn2rs",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "source_m9i420h25yr5ilrwukm",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i420h24x4tzsl6knd",
+    "markerEnd": "",
+    "label": "False",
+    "source": "node_m9i420h2o1ijqknjmb",
+    "target": "node_m9i420h2nqye1yf3rbo",
+    "data": {
+     "edgeType": "else",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "source_m9i420h2e2597ji83ib",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i420h2yt58fbdcwfn",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i420h2ptxatbwn2rs",
+    "target": "node_m9i420h2j0d6vkjox6",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "source_m9i420h25yr5ilrwukm",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i44beclii9ikrmri",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i44bebqgcp41fv3yn",
+    "target": "node_m9i40e41lsquc65mdub",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "source_m9i44bebgjb9m873yls",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i44becx7n0djqkovr",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i3yt4f1t8vypj8tm3",
+    "target": "node_m9i44beb673s1dvk8nw",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i44becq5iyezn1cs",
+    "markerEnd": "",
+    "label": "True",
+    "source": "node_m9i44beb673s1dvk8nw",
+    "target": "node_m9i44bebh5p2l9eseyo",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "source_m9i44bebgjb9m873yls",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i44bec3rikjrp7lpg",
+    "markerEnd": "",
+    "label": "False",
+    "source": "node_m9i44beb673s1dvk8nw",
+    "target": "node_m9i44bebvrozbaf7gt",
+    "data": {
+     "edgeType": "else",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "source_m9i44beb37ql5i0rewk",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i44becq9wuhji3k0o",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i44bebh5p2l9eseyo",
+    "target": "node_m9i44bebqgcp41fv3yn",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "source_m9i44bebgjb9m873yls",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i44bechr00f2by6f",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i44bebvrozbaf7gt",
+    "target": "node_m9i44bebqgcp41fv3yn",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i44ma15s4e3oxry42",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i44ma198jyy7359nw",
+    "target": "node_m9i420h2j0d6vkjox6",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i44ma1nf82zanz07",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i420h2nqye1yf3rbo",
+    "target": "node_m9i44ma1z5dqeppado",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i44ma2nyr9y3bhko8",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i44ma1z5dqeppado",
+    "target": "node_m9i44ma1a8i4d55kpg",
+    "data": {
+     "edgeType": "case",
+     "pathId": "group_m9i44ma1n4oxc4jrxw"
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i44ma2khcuqlbvr87",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i44ma1z5dqeppado",
+    "target": "node_m9i44ma16u5zburttc5",
+    "data": {
+     "edgeType": "defaultCase",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i4533dhs13yg4jv8",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i44ma1z5dqeppado",
+    "target": "node_m9i4533doymbgadqu4",
+    "data": {
+     "edgeType": "case",
+     "pathId": "group_m9i44tttjtgd443serj"
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i4533d0qthlkop075",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i4533doymbgadqu4",
+    "target": "node_m9i44ma198jyy7359nw",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i4533d14v1hfpwr2s",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i44ma1z5dqeppado",
+    "target": "node_m9i4533dslx9en773t",
+    "data": {
+     "edgeType": "case",
+     "pathId": "group_m9i44wcnka26a21ugml"
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i4533d0z9bajrg2l6o",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i4533dslx9en773t",
+    "target": "node_m9i44ma198jyy7359nw",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i458f4u8rs5chi3nd",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i458f4as8277zw5f",
+    "target": "node_m9i44ma198jyy7359nw",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "source_m9i458f4ke7et0wc7w",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i458f491lnnwsf64h",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i44ma1a8i4d55kpg",
+    "target": "node_m9i458f4mmm7sc4ddn",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i458f4wlm9eders7c",
+    "markerEnd": "",
+    "label": "True",
+    "source": "node_m9i458f4mmm7sc4ddn",
+    "target": "node_m9i458f4yui3a0453le",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "source_m9i458f4ke7et0wc7w",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i458f4b78ieixb9nc",
+    "markerEnd": "",
+    "label": "False",
+    "source": "node_m9i458f4mmm7sc4ddn",
+    "target": "node_m9i458f45efub1y70yp",
+    "data": {
+     "edgeType": "else",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "source_m9i458f41iqxlfg60m4",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i458f4pv8tnh1iqtf",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i458f4yui3a0453le",
+    "target": "node_m9i458f4as8277zw5f",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "source_m9i458f4ke7et0wc7w",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i458f4ntyys8l7uz",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i458f45efub1y70yp",
+    "target": "node_m9i458f4as8277zw5f",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i46ct9tu7z9jr5f9l",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i46ct9zeg1h90qfrn",
+    "target": "node_m9i44ma198jyy7359nw",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i46ct97zsba6m9ma",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i46ct9hf5w5u1pvv",
+    "target": "node_m9i46ct9zeg1h90qfrn",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "edge_m9i46ct9u08pvxx99ai",
+    "markerEnd": "",
+    "label": "",
+    "source": "node_m9i44ma16u5zburttc5",
+    "target": "node_m9i46ct9hf5w5u1pvv",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   }
+  ],
+  "isEnabled": true,
+  "settings": {
+   "auditIO": null,
+   "timezone": "Asia/Calcutta",
+   "dateFormat": "in",
+   "timeout": 0,
+   "timeoutAsync": 0
+  },
+  "comment": "",
+  "isDemo": false
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-b442d693-392a-49a2-abc2-a1cccf8eac59",
+   "entityType": "workflow",
+   "entityId": "b31a6d51-5ec9-4cd5-adce-9cbb016d691f",
+   "entityVersion": "draft",
+   "entityNodeId": "node_m9i46ct9hf5w5u1pvv",
+   "dependencyType": "rule",
+   "dependencyId": "9fc4c469-3288-444e-8e19-322be7c051cc",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-04-15T06:20:57.601302Z",
+   "updatedAt": "2025-09-30T13:28:18.703715Z"
+  },
+  {
+   "entityCommitId": "commit-b442d693-392a-49a2-abc2-a1cccf8eac59",
+   "entityType": "workflow",
+   "entityId": "b31a6d51-5ec9-4cd5-adce-9cbb016d691f",
+   "entityVersion": "draft",
+   "entityNodeId": "node_m9i458f4mmm7sc4ddn",
+   "dependencyType": "rule",
+   "dependencyId": "305ce3a4-c8a4-462d-b926-5e1360583074",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-04-15T06:20:04.998836Z",
+   "updatedAt": "2025-09-30T13:28:18.705461Z"
+  },
+  {
+   "entityCommitId": "commit-b442d693-392a-49a2-abc2-a1cccf8eac59",
+   "entityType": "workflow",
+   "entityId": "b31a6d51-5ec9-4cd5-adce-9cbb016d691f",
+   "entityVersion": "draft",
+   "entityNodeId": "node_m9i44beb673s1dvk8nw",
+   "dependencyType": "rule",
+   "dependencyId": "38536f2c-248f-4a81-a541-ae92c0729369",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-04-15T06:19:22.181394Z",
+   "updatedAt": "2025-09-30T13:28:18.706488Z"
+  },
+  {
+   "entityCommitId": "commit-b442d693-392a-49a2-abc2-a1cccf8eac59",
+   "entityType": "workflow",
+   "entityId": "b31a6d51-5ec9-4cd5-adce-9cbb016d691f",
+   "entityVersion": "draft",
+   "entityNodeId": "node_m9i420h2o1ijqknjmb",
+   "dependencyType": "rule",
+   "dependencyId": "835c8bce-7325-424f-a961-db9db9f4ab8d",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-04-15T06:17:34.717158Z",
+   "updatedAt": "2025-09-30T13:28:18.707357Z"
+  },
+  {
+   "entityCommitId": "commit-b442d693-392a-49a2-abc2-a1cccf8eac59",
+   "entityType": "workflow",
+   "entityId": "b31a6d51-5ec9-4cd5-adce-9cbb016d691f",
+   "entityVersion": "draft",
+   "entityNodeId": "node_m9i41oruensiwrxzih6",
+   "dependencyType": "workflow",
+   "dependencyId": "abfd47ee-2e84-4120-9126-52b5eea9f453",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-04-15T06:17:19.523758Z",
+   "updatedAt": "2025-09-30T13:28:18.709945Z"
+  },
+  {
+   "entityCommitId": "commit-b442d693-392a-49a2-abc2-a1cccf8eac59",
+   "entityType": "workflow",
+   "entityId": "b31a6d51-5ec9-4cd5-adce-9cbb016d691f",
+   "entityVersion": "draft",
+   "entityNodeId": "node_m9i417z0twhjl8as4w",
+   "dependencyType": "rule",
+   "dependencyId": "686efa56-8325-451e-b0e9-6b7f4af17882",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-04-15T06:16:57.903396Z",
+   "updatedAt": "2025-09-30T13:28:18.708448Z"
+  },
+  {
+   "entityCommitId": "commit-b442d693-392a-49a2-abc2-a1cccf8eac59",
+   "entityType": "workflow",
+   "entityId": "b31a6d51-5ec9-4cd5-adce-9cbb016d691f",
+   "entityVersion": "draft",
+   "entityNodeId": "node_m9i40e41lsquc65mdub",
+   "dependencyType": "rule",
+   "dependencyId": "b03bfc57-3f1f-45c0-8691-4ec7922b9d8e",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-04-15T06:16:19.110946Z",
+   "updatedAt": "2025-09-30T13:28:18.709181Z"
+  }
+ ]
+}

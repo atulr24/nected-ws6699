@@ -1,0 +1,18 @@
+{
+ "entityType": "module_schema",
+ "data": {
+  "createdAt": "2025-01-29T06:31:54.466Z",
+  "updatedAt": "2025-01-29T06:31:54.466Z",
+  "isDeleted": false,
+  "entityId": "58cb0472-c42d-4fb7-a89f-6b4c28e81eac",
+  "name": "Test",
+  "moduleId": "d75a4579-c75f-42f8-a9db-0316b10b7234",
+  "dataType": "string",
+  "usageType": "optional",
+  "options": [
+   {
+    "value": "Atul"
+   }
+  ]
+ }
+}

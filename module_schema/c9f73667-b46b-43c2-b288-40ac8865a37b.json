@@ -1,0 +1,21 @@
+{
+ "entityType": "module_schema",
+ "data": {
+  "createdAt": "2025-07-28T07:37:55.092Z",
+  "updatedAt": "2025-07-28T07:37:55.092Z",
+  "isDeleted": false,
+  "entityId": "c9f73667-b46b-43c2-b288-40ac8865a37b",
+  "name": "DeliveryAlert",
+  "moduleId": "65a486db-2a82-4f33-b6a5-b5cc0831af6e",
+  "dataType": "string",
+  "usageType": "optional",
+  "options": [
+   {
+    "value": "DeliveryInvalid"
+   },
+   {
+    "value": "DeliveryOutOfMarket"
+   }
+  ]
+ }
+}

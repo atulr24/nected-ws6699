@@ -1,0 +1,109 @@
+{
+ "entityType": "dataSet",
+ "category": "dataSet",
+ "data": {
+  "createdAt": "2025-08-19T09:07:13.021Z",
+  "updatedAt": "2025-09-03T11:46:17.12675Z",
+  "isDeleted": false,
+  "publishedAt": "0001-01-01T00:00:00Z",
+  "testedAt": "0001-01-01T00:00:00Z",
+  "entityId": "701c9232-7ac5-474b-a9d3-04e315c8406f",
+  "name": "NewDS",
+  "commitId": "commit-3eafa6bd-2c98-44bc-a246-0ffeb0edc528",
+  "status": "draft",
+  "lastVersion": "",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-09-03 09:06:55",
+   "timeStamp": "2025-09-03T09:06:55.251979921Z"
+  },
+  "fields": {
+   "Age": {
+ "ColumnName": "B",
+ "DataType": "numeric",
+ "Order": 2,
+ "ExecutedValue": null
+},
+   "Data": {
+ "ColumnName": "E",
+ "DataType": "string",
+ "Order": 5,
+ "ExecutedValue": null
+},
+   "Date": {
+ "ColumnName": "I",
+ "DataType": "date",
+ "Order": 9,
+ "ExecutedValue": null
+},
+   "Extra": {
+ "ColumnName": "D",
+ "DataType": "string",
+ "Order": 4,
+ "ExecutedValue": null
+},
+   "Name": {
+ "ColumnName": "A",
+ "DataType": "string",
+ "Order": 1,
+ "ExecutedValue": null
+},
+   "Salary": {
+ "ColumnName": "C",
+ "DataType": "numeric",
+ "Order": 3,
+ "ExecutedValue": null
+},
+   "for": {
+ "ColumnName": "F",
+ "DataType": "string",
+ "Order": 6,
+ "ExecutedValue": null
+},
+   "testing": {
+ "ColumnName": "H",
+ "DataType": "string",
+ "Order": 8,
+ "ExecutedValue": null
+},
+   "unmapped": {
+ "ColumnName": "G",
+ "DataType": "string",
+ "Order": 7,
+ "ExecutedValue": null
+}
+  },
+  "description": "",
+  "query": "",
+  "params": {
+   "hasHeader": true,
+   "isShared": null
+  },
+  "version": "draft",
+  "connectorId": "d516a23a-36ea-4581-aada-06ae3dfde85f",
+  "isDemo": false,
+  "settings": {
+   "durationUnit": "m",
+   "rowLimit": 50,
+   "durationValue": 5,
+   "cacheEnabled": true,
+   "timezone": "Asia/Calcutta",
+   "dateFormat": "in"
+  }
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-3eafa6bd-2c98-44bc-a246-0ffeb0edc528",
+   "entityType": "dataSet",
+   "entityId": "701c9232-7ac5-474b-a9d3-04e315c8406f",
+   "entityVersion": "draft",
+   "entityNodeId": "connector",
+   "dependencyType": "connector",
+   "dependencyId": "d516a23a-36ea-4581-aada-06ae3dfde85f",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-08-19T09:07:13.02707Z",
+   "updatedAt": "2025-09-03T11:46:17.13472Z"
+  }
+ ]
+}

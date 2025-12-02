@@ -1,0 +1,24 @@
+{
+ "entityType": "module_schema",
+ "data": {
+  "createdAt": "2025-05-29T10:17:12.03Z",
+  "updatedAt": "2025-05-29T10:17:22.471869Z",
+  "isDeleted": false,
+  "entityId": "6fb943fd-cd9a-41bc-ae12-04c93c33a67d",
+  "name": "NNNAmem",
+  "moduleId": "8a09d3df-fda3-4f65-aeef-8dcd565bca3d",
+  "dataType": "numeric",
+  "usageType": "optional",
+  "options": [
+   {
+    "value": 132
+   },
+   {
+    "value": 0
+   },
+   {
+    "value": 4
+   }
+  ]
+ }
+}

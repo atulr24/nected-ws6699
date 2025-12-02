@@ -1,0 +1,366 @@
+{
+ "entityType": "workflow",
+ "data": {
+  "testedAt": "2025-09-30T12:11:07.013Z",
+  "publishedAt": "0001-01-01T00:00:00Z",
+  "createdAt": "2025-09-23T10:00:20.694Z",
+  "updatedAt": "2025-09-30T12:11:07.014466Z",
+  "isDeleted": false,
+  "entityId": "63021867-fb90-4e57-98cf-e7ed2893912d",
+  "name": "Tes101",
+  "commitId": "commit-1229fe5c-9d9b-4c78-8d39-030382ad2376",
+  "status": "tested",
+  "lastVersion": "",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-09-23 10:00:20",
+   "timeStamp": "2025-09-23T10:00:20.694456372Z"
+  },
+  "startNode": "n_iJcB55",
+  "version": "draft",
+  "description": "",
+  "trigger": {
+   "apiNode": "1",
+   "cronNode": ""
+  },
+  "nodes": [
+   {
+    "position": {
+     "x": 493.046875,
+     "y": 0
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "1",
+    "type": "trigger",
+    "data": {
+     "input": {
+      "n": {
+ "value": null,
+ "executedValue": "2025-09-23",
+ "name": "n",
+ "dataType": "date",
+ "source": "",
+ "attribute": "",
+ "keySource": "",
+ "keyAttribute": "",
+ "mapping": false,
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "sendNull": false,
+ "notSend": false,
+ "order": 0,
+ "schemaId": ""
+}
+     },
+     "output": null,
+     "executedValue": {
+      "n": "2025-09-23"
+     },
+     "settings": {
+      "authType": "private",
+      "cacheEnabled": false,
+      "cacheKeys": "",
+      "durationUnit": "d",
+      "durationValue": 0,
+      "isEnabled": true
+     },
+     "nodeType": "apiTrigger",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "Trigger",
+     "rootId": "",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "trigger",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 493.046875,
+     "y": 130
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "n_MfRE8O",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 493.046875,
+     "y": 205
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "n_iJcB55",
+    "type": "rule",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": {
+      "action": {
+ "action_1": {
+ "error": "",
+ "executionId": "action:812:df2d20df-184c-4fba-ba93-6acc30b9316c:fe318fc6-d6b2-4c1d-8f1c-3fae3e91e4bd/action_1",
+ "name": "action_1",
+ "nodeId": "action#then#actionData_action_1",
+ "output": {
+ "Result": {
+ "channel": "C088N51FZ7X",
+ "message": {
+ "app_id": "A06662VS8U9",
+ "blocks": [
+ {
+  "block_id": "fD/i5",
+  "text": {
+ "text": "Tets",
+ "type": "mrkdwn",
+ "verbatim": false
+},
+  "type": "section"
+ }
+],
+ "bot_id": "B089DQKG78Q",
+ "bot_profile": {
+ "app_id": "A06662VS8U9",
+ "deleted": false,
+ "icons": {
+ "image_36": "https://avatars.slack-edge.com/2023-11-14/6199924591204_e0dfccc98b0b95a0e915_36.jpg",
+ "image_48": "https://avatars.slack-edge.com/2023-11-14/6199924591204_e0dfccc98b0b95a0e915_48.jpg",
+ "image_72": "https://avatars.slack-edge.com/2023-11-14/6199924591204_e0dfccc98b0b95a0e915_72.jpg"
+},
+ "id": "B089DQKG78Q",
+ "name": "Nected Dev",
+ "team_id": "T088TFG7QKW",
+ "updated": 1736933449
+},
+ "team": "T088TFG7QKW",
+ "text": "Tets",
+ "ts": "1759234266.388029",
+ "type": "message",
+ "user": "U088R052Q66"
+},
+ "ok": true,
+ "response_metadata": {
+ "acceptedScopes": [
+ "chat:write"
+],
+ "scopes": [
+ "identify",
+ "channels:read",
+ "groups:read",
+ "im:read",
+ "mpim:read",
+ "users:read",
+ "chat:write"
+]
+},
+ "ts": "1759234266.388029"
+},
+ "error": null,
+ "name": "action_1"
+}
+}
+},
+      "additionalOutput": {
+ 
+},
+      "error": "",
+      "output": [
+ {
+  "defaultOutputData": true,
+  "rowError": null,
+  "rowId": 1
+ }
+],
+      "ruleId": "df2d20df-184c-4fba-ba93-6acc30b9316c",
+      "warnings": []
+     },
+     "settings": {
+      "actionInSync": true,
+      "errorContinue": false,
+      "runAction": true,
+      "timeout": 10,
+      "timeoutAsync": 20
+     },
+     "nodeType": "dtNode",
+     "entity": "rule",
+     "entityId": "df2d20df-184c-4fba-ba93-6acc30b9316c",
+     "status": "success",
+     "name": "sendSlack12InWfInLoop",
+     "rootId": "",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "decisionTable",
+     "testedAt": "2025-09-30T12:11:07.013Z"
+    },
+    "draggable": false
+   },
+   {
+    "position": {
+     "x": 493.046875,
+     "y": 335
+    },
+    "style": null,
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "n_fFvRVK",
+    "type": "addNode",
+    "data": {
+     "input": null,
+     "output": null,
+     "executedValue": null,
+     "settings": null,
+     "nodeType": "addNodeMd",
+     "entity": "",
+     "entityId": "",
+     "status": "",
+     "name": "",
+     "rootId": "",
+     "sourceId": null,
+     "isMergeNode": false,
+     "runInLoop": {
+      "status": false,
+      "source": "",
+      "attribute": "",
+      "value": null
+     },
+     "switcher": null,
+     "conditions": null,
+     "blockName": "",
+     "testedAt": "0001-01-01T00:00:00Z"
+    },
+    "draggable": false
+   }
+  ],
+  "edges": [
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "e_gdPrvJ",
+    "markerEnd": "",
+    "label": "",
+    "source": "1",
+    "target": "n_MfRE8O",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "e_fkG5QU",
+    "markerEnd": "",
+    "label": "",
+    "source": "n_iJcB55",
+    "target": "n_fFvRVK",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "e_kYW47U",
+    "markerEnd": "",
+    "label": "",
+    "source": "n_MfRE8O",
+    "target": "n_iJcB55",
+    "data": {
+     "edgeType": "then",
+     "pathId": ""
+    },
+    "type": "smoothEdge",
+    "sourceHandle": "",
+    "animated": false
+   }
+  ],
+  "isEnabled": true,
+  "settings": {
+   "auditIO": null,
+   "timezone": "",
+   "dateFormat": "in",
+   "timeout": 0,
+   "timeoutAsync": 0
+  },
+  "comment": "",
+  "isDemo": false
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-1229fe5c-9d9b-4c78-8d39-030382ad2376",
+   "entityType": "workflow",
+   "entityId": "63021867-fb90-4e57-98cf-e7ed2893912d",
+   "entityVersion": "draft",
+   "entityNodeId": "n_iJcB55",
+   "dependencyType": "rule",
+   "dependencyId": "df2d20df-184c-4fba-ba93-6acc30b9316c",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-09-30T12:10:50.840227Z",
+   "updatedAt": "2025-09-30T12:11:04.232052Z"
+  }
+ ]
+}

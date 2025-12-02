@@ -1,0 +1,223 @@
+{
+ "entityType": "rule",
+ "category": "simpleRule",
+ "data": {
+  "createdAt": "2025-07-07T08:32:56.389Z",
+  "updatedAt": "2025-07-21T11:15:01.063509Z",
+  "isDeleted": false,
+  "testedAt": "2025-07-21T11:15:01.062Z",
+  "publishedAt": "0001-01-01T00:00:00Z",
+  "entityId": "44d1416f-eb02-4df3-9098-5a840908ae25",
+  "name": "asdwe3",
+  "commitId": "commit-4fd51d82-be82-47fa-80ff-a63714ffe87e",
+  "status": "tested",
+  "lastVersion": "",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-07-07 08:32:56",
+   "timeStamp": "2025-07-07T08:32:56.389680068Z"
+  },
+  "customInput": {
+   "bnj": {
+ "name": "bnj",
+ "dataType": "dateTime",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": "2025-05-29T15:29:00+05:30",
+ "config": null,
+ "next": "",
+ "previous": "",
+ "schemaId": "bcd2e3c0-f6cf-47a6-b47f-1b59c933da38"
+}
+  },
+  "ruleChain": null,
+  "decisionTable": {
+   "rows": null,
+   "properties": null,
+   "results": null,
+   "firstRow": "",
+   "firstProperty": "",
+   "firstResult": "",
+   "firstAggOutputData": ""
+  },
+  "action": {
+   "then": {
+    "outputData": {
+     "jhm": {
+ "name": "jhm",
+ "dataType": "list",
+ "returnType": "list",
+ "value": "[\"AtulRaizada\",0,true]",
+ "next": "",
+ "executedValue": [
+  "AtulRaizada",
+  0,
+  true
+ ],
+ "attribute": "",
+ "source": "",
+ "schemaId": "1cb9e80f-83e9-43ac-8ef7-85dacb1478f6"
+}
+    },
+    "actionNode": {
+     
+    },
+    "firstOutputData": "jhm",
+    "firstActionNode": ""
+   },
+   "else": {
+    "outputData": {
+     
+    },
+    "actionNode": {
+     
+    },
+    "firstOutputData": "",
+    "firstActionNode": ""
+   }
+  },
+  "conditions": {
+   "nodes": {
+    "rhs_Q7rXx": {
+ "value": "2025-05-29T15:29:00+05:30",
+ "sourceType": "",
+ "name": "",
+ "operator": "",
+ "dataType": "dateTime",
+ "nodeType": "constant",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_02",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_01": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "",
+ "dataType": "",
+ "nodeType": "group",
+ "attribute": "",
+ "query": "",
+ "parent": "",
+ "children": [
+  "rule_02"
+ ],
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_02": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "eq",
+ "dataType": "dateTime",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_01",
+ "children": null,
+ "leftNode": [
+  "rule_03"
+ ],
+ "rightNode": [
+  "rhs_Q7rXx"
+ ],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_03": {
+ "value": null,
+ "sourceType": "customInput",
+ "name": "",
+ "operator": "",
+ "dataType": "dateTime",
+ "nodeType": "params",
+ "attribute": "bnj",
+ "query": "",
+ "parent": "rule_02",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+}
+   },
+   "startNode": "rule_01"
+  },
+  "firstCustomInput": "bnj",
+  "firstRuleChain": "",
+  "ruleSetPolicy": "",
+  "description": "",
+  "policy": "",
+  "version": "draft",
+  "comment": "",
+  "type": "simpleRule",
+  "dataSetId": "",
+  "ruleSet": null,
+  "settings": {
+   "startAt": "0001-01-01T00:00:00Z",
+   "endAt": "0001-01-01T00:00:00Z",
+   "event": null,
+   "api": {
+    "isEnabled": true,
+    "isPrivate": true
+   },
+   "isEnabled": true,
+   "auditIO": false,
+   "cachingInfo": {
+    "Enabled": false,
+    "Duration": {
+     "Value": 0,
+     "Unit": ""
+    },
+    "CacheKeys": ""
+   },
+   "timezone": "",
+   "dateFormat": "",
+   "timeout": 0,
+   "timeoutAsync": 0,
+   "timeoutCron": 0
+  },
+  "isDemo": false,
+  "warnings": [],
+  "schemaVersion": "0.1.1"
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-4fd51d82-be82-47fa-80ff-a63714ffe87e",
+   "entityType": "rule",
+   "entityId": "44d1416f-eb02-4df3-9098-5a840908ae25",
+   "entityVersion": "draft",
+   "entityNodeId": "output-then-jhm",
+   "dependencyType": "module_schema",
+   "dependencyId": "1cb9e80f-83e9-43ac-8ef7-85dacb1478f6",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-07-07T08:33:25.474144Z",
+   "updatedAt": "2025-07-07T08:33:31.543872Z"
+  },
+  {
+   "entityCommitId": "commit-4fd51d82-be82-47fa-80ff-a63714ffe87e",
+   "entityType": "rule",
+   "entityId": "44d1416f-eb02-4df3-9098-5a840908ae25",
+   "entityVersion": "draft",
+   "entityNodeId": "ci-bnj",
+   "dependencyType": "module_schema",
+   "dependencyId": "bcd2e3c0-f6cf-47a6-b47f-1b59c933da38",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-07-07T08:33:10.081225Z",
+   "updatedAt": "2025-07-07T08:33:31.546564Z"
+  }
+ ]
+}

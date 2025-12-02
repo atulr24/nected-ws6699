@@ -1,0 +1,21 @@
+{
+ "entityType": "module_schema",
+ "data": {
+  "createdAt": "2025-05-29T10:17:56.123Z",
+  "updatedAt": "2025-05-29T10:18:19.389174Z",
+  "isDeleted": false,
+  "entityId": "f5526df1-4573-4c63-b938-b7a4908fa50d",
+  "name": "bnbn",
+  "moduleId": "8a09d3df-fda3-4f65-aeef-8dcd565bca3d",
+  "dataType": "date",
+  "usageType": "optional",
+  "options": [
+   {
+    "value": "2025-05-28"
+   },
+   {
+    "value": "2025-05-29"
+   }
+  ]
+ }
+}

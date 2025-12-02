@@ -1,0 +1,538 @@
+{
+ "entityType": "rule",
+ "category": "simpleRule",
+ "data": {
+  "createdAt": "2025-07-24T17:07:50.772Z",
+  "updatedAt": "2025-07-28T06:17:04.773754Z",
+  "isDeleted": false,
+  "testedAt": "2025-07-24T17:11:51.97Z",
+  "publishedAt": "0001-01-01T00:00:00Z",
+  "entityId": "730e0cf4-bd62-408c-8570-c44bb1c766ee",
+  "name": "SR0092",
+  "commitId": "commit-1b682f5b-91ea-4535-8396-39812751aad0",
+  "status": "draft",
+  "lastVersion": "",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-07-24 17:07:50",
+   "timeStamp": "2025-07-24T17:07:50.772877161Z"
+  },
+  "customInput": {
+   "Date": {
+ "name": "Date",
+ "dataType": "date",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": "2025-07-24",
+ "config": {
+  
+ },
+ "next": "Datetime",
+ "previous": "Namews",
+ "schemaId": ""
+},
+   "Datetime": {
+ "name": "Datetime",
+ "dataType": "dateTime",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": "2025-07-24T21:40:00+05:30",
+ "config": {
+  
+ },
+ "next": "listjson",
+ "previous": "Date",
+ "schemaId": ""
+},
+   "NAme1": {
+ "name": "NAme1",
+ "dataType": "string",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": "",
+ "config": null,
+ "next": "Name2",
+ "previous": "Name23",
+ "schemaId": ""
+},
+   "Name": {
+ "name": "Name",
+ "dataType": "json",
+ "isOptional": true,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": {
+  
+ },
+ "config": {
+  
+ },
+ "next": "Namews",
+ "previous": "",
+ "schemaId": ""
+},
+   "Name2": {
+ "name": "Name2",
+ "dataType": "string",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": "",
+ "config": null,
+ "next": "Name3",
+ "previous": "NAme1",
+ "schemaId": ""
+},
+   "Name23": {
+ "name": "Name23",
+ "dataType": "string",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": "",
+ "config": null,
+ "next": "NAme1",
+ "previous": "listjson",
+ "schemaId": ""
+},
+   "Name3": {
+ "name": "Name3",
+ "dataType": "string",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": "",
+ "config": null,
+ "next": "",
+ "previous": "Name2",
+ "schemaId": ""
+},
+   "Namews": {
+ "name": "Namews",
+ "dataType": "string",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": "Atul",
+ "config": {
+  
+ },
+ "next": "Date",
+ "previous": "Name",
+ "schemaId": ""
+},
+   "listjson": {
+ "name": "listjson",
+ "dataType": "list",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": [
+  {
+   "isActive": true,
+   "settings": {
+ "notifications": {
+ "email": true,
+ "sms": false
+},
+ "theme": "dark"
+},
+   "user": {
+ "email": "alice@example.com",
+ "id": 101,
+ "name": "Alice"
+}
+  },
+  {
+   "isActive": false,
+   "settings": {
+ "notifications": {
+ "email": false,
+ "sms": true
+},
+ "theme": "light"
+},
+   "user": {
+ "email": "bob@example.com",
+ "id": 102,
+ "name": "Bob"
+}
+  },
+  {
+   "isActive": true,
+   "settings": {
+ "notifications": {
+ "email": true,
+ "sms": true
+},
+ "theme": "dark"
+},
+   "user": {
+ "email": "charlie@example.com",
+ "id": 103,
+ "name": "Charlie"
+}
+  },
+  {
+   "isActive": false,
+   "settings": {
+ "notifications": {
+ "email": true,
+ "sms": false
+},
+ "theme": "light"
+},
+   "user": {
+ "email": "diana@example.com",
+ "id": 104,
+ "name": "Diana"
+}
+  },
+  {
+   "isActive": true,
+   "settings": {
+ "notifications": {
+ "email": false,
+ "sms": false
+},
+ "theme": "dark"
+},
+   "user": {
+ "email": "ethan@example.com",
+ "id": 105,
+ "name": "Ethan"
+}
+  },
+  {
+   "isActive": true,
+   "settings": {
+ "notifications": {
+ "email": true,
+ "sms": true
+},
+ "theme": "light"
+},
+   "user": {
+ "email": "fiona@example.com",
+ "id": 106,
+ "name": "Fiona"
+}
+  }
+ ],
+ "config": {
+  
+ },
+ "next": "Name23",
+ "previous": "Datetime",
+ "schemaId": ""
+}
+  },
+  "ruleChain": null,
+  "decisionTable": {
+   "rows": null,
+   "properties": null,
+   "results": null,
+   "firstRow": "",
+   "firstProperty": "",
+   "firstResult": "",
+   "firstAggOutputData": ""
+  },
+  "action": {
+   "then": {
+    "outputData": {
+     
+    },
+    "actionNode": {
+     
+    },
+    "firstOutputData": "",
+    "firstActionNode": ""
+   },
+   "else": {
+    "outputData": {
+     "key_name_1": {
+ "name": "key_name_1",
+ "dataType": "list",
+ "returnType": "",
+ "value": null,
+ "next": "",
+ "executedValue": null,
+ "attribute": "matchedItems",
+ "source": "condition_21",
+ "schemaId": ""
+}
+    },
+    "actionNode": {
+     
+    },
+    "firstOutputData": "key_name_1",
+    "firstActionNode": ""
+   }
+  },
+  "conditions": {
+   "nodes": {
+    "c_HVqeqM": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "eq",
+ "dataType": "dateTime",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_01",
+ "children": null,
+ "leftNode": [
+  "lhs_0KANKl"
+ ],
+ "rightNode": [
+  "rhs_OLk66P"
+ ],
+ "siblingIndex": 2,
+ "returnType": ""
+},
+    "cc_UZC6zm": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "any",
+ "dataType": "numeric",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "gc_I9qDNW",
+ "children": null,
+ "leftNode": [
+  "pc_Jq8HTr"
+ ],
+ "rightNode": [],
+ "siblingIndex": 0,
+ "returnType": ""
+},
+    "gc_I9qDNW": {
+ "value": null,
+ "sourceType": "",
+ "name": "Path1",
+ "operator": "",
+ "dataType": "",
+ "nodeType": "group",
+ "attribute": "",
+ "query": "",
+ "parent": "",
+ "children": [
+  "cc_UZC6zm"
+ ],
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 0,
+ "returnType": ""
+},
+    "lhs_0KANKl": {
+ "value": null,
+ "sourceType": "customInput",
+ "name": "",
+ "operator": "",
+ "dataType": "dateTime",
+ "nodeType": "params",
+ "attribute": "Datetime",
+ "query": "",
+ "parent": "c_HVqeqM",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 2,
+ "returnType": ""
+},
+    "p_fVJE86": {
+ "value": null,
+ "sourceType": "customInput",
+ "name": "",
+ "operator": "",
+ "dataType": "",
+ "nodeType": "params",
+ "attribute": "listjson[0].user.id",
+ "query": "",
+ "parent": "rhs_M4MFPm",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "pc_Jq8HTr": {
+ "value": null,
+ "sourceType": "list",
+ "name": "",
+ "operator": "",
+ "dataType": "numeric",
+ "nodeType": "params",
+ "attribute": "item.user.id",
+ "query": "",
+ "parent": "cc_UZC6zm",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 0,
+ "returnType": ""
+},
+    "rhs_M4MFPm": {
+ "value": {
+  "aggOperator": "eq",
+  "compareNodeId": "p_fVJE86",
+  "filterKeys": [
+ {
+  "label": "user.id",
+  "type": "(101)",
+  "value": "item.user.id"
+ }
+],
+  "startNodeId": "gc_I9qDNW"
+ },
+ "sourceType": "",
+ "name": "condition_21",
+ "operator": "",
+ "dataType": "list",
+ "nodeType": "listFilter",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_02",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rhs_OLk66P": {
+ "value": "2025-07-31T16:06:22+05:30",
+ "sourceType": "",
+ "name": "",
+ "operator": "",
+ "dataType": "dateTime",
+ "nodeType": "noCodeFunc",
+ "attribute": "",
+ "query": "",
+ "parent": "c_HVqeqM",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_01": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "and",
+ "dataType": "",
+ "nodeType": "group",
+ "attribute": "",
+ "query": "",
+ "parent": "",
+ "children": [
+  "rule_02",
+  "c_HVqeqM"
+ ],
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_02": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "sumFilter",
+ "dataType": "list",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_01",
+ "children": null,
+ "leftNode": [
+  "rule_03"
+ ],
+ "rightNode": [
+  "rhs_M4MFPm"
+ ],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_03": {
+ "value": null,
+ "sourceType": "customInput",
+ "name": "",
+ "operator": "",
+ "dataType": "list",
+ "nodeType": "params",
+ "attribute": "listjson",
+ "query": "",
+ "parent": "rule_02",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+}
+   },
+   "startNode": "rule_01"
+  },
+  "firstCustomInput": "Name",
+  "firstRuleChain": "",
+  "ruleSetPolicy": "",
+  "description": "",
+  "policy": "",
+  "version": "draft",
+  "comment": "",
+  "type": "simpleRule",
+  "dataSetId": "",
+  "ruleSet": null,
+  "settings": {
+   "startAt": "0001-01-01T00:00:00Z",
+   "endAt": "0001-01-01T00:00:00Z",
+   "event": null,
+   "api": {
+    "isEnabled": true,
+    "isPrivate": true
+   },
+   "isEnabled": true,
+   "auditIO": false,
+   "cachingInfo": {
+    "Enabled": false,
+    "Duration": {
+     "Value": 0,
+     "Unit": ""
+    },
+    "CacheKeys": ""
+   },
+   "timezone": "",
+   "dateFormat": "in",
+   "timeout": 0,
+   "timeoutAsync": 0,
+   "timeoutCron": 0
+  },
+  "isDemo": false,
+  "warnings": [],
+  "schemaVersion": "0.1.1"
+ }
+}

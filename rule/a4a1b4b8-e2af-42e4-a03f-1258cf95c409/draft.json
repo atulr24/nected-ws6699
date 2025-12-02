@@ -1,0 +1,659 @@
+{
+ "entityType": "rule",
+ "category": "ruleSet",
+ "data": {
+  "createdAt": "2025-03-04T09:36:01.042Z",
+  "updatedAt": "2025-07-24T17:07:26.398306Z",
+  "isDeleted": false,
+  "testedAt": "2025-07-24T17:07:26.397Z",
+  "publishedAt": "0001-01-01T00:00:00Z",
+  "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+  "name": "RuleSetLoad",
+  "commitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+  "status": "tested",
+  "lastVersion": "",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-03-04 09:36:01",
+   "timeStamp": "2025-03-04T09:36:01.042298314Z"
+  },
+  "customInput": {
+   "Name": {
+ "name": "Name",
+ "dataType": "string",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "Name",
+ "sourceType": "",
+ "executedValue": "Atul",
+ "config": {
+  
+ },
+ "next": "",
+ "previous": "",
+ "schemaId": ""
+}
+  },
+  "ruleChain": {
+   "0d3687bb-3649-4ce1-ba55-6459936b3d77": {
+ "prevRuleId": "e218411d-1085-4e1c-bd6b-444b4af23ed6",
+ "nextRuleId": "5f0841a3-7d8a-4dff-9edd-f8183f121a9d",
+ "isEnabled": true
+},
+   "10828bc2-6fcc-479f-b766-d80597c48b92": {
+ "prevRuleId": "69a19301-6d6c-4f27-87eb-50f0aa07bb37",
+ "nextRuleId": "e4226390-fe7a-47ec-84da-de8971951ed7",
+ "isEnabled": true
+},
+   "26748541-a174-4da0-b732-75a3ee8647af": {
+ "prevRuleId": "a0185ead-70fc-4aee-bed3-09fe615ade82",
+ "nextRuleId": "cbb5e14d-63bb-4e73-9112-9962144f1a4b",
+ "isEnabled": true
+},
+   "292f6208-d449-449e-9f73-0020fda9ac80": {
+ "prevRuleId": "e08f1f1e-955f-4e2b-981a-51afa19d82b9",
+ "nextRuleId": "e4519a52-50a7-402f-bc18-27b1c244f358",
+ "isEnabled": true
+},
+   "36538b84-78d0-4c14-819b-12bdd9fb0189": {
+ "prevRuleId": "3fb9793f-09df-41d0-b285-2d089c00b40f",
+ "nextRuleId": "e218411d-1085-4e1c-bd6b-444b4af23ed6",
+ "isEnabled": true
+},
+   "3797f8ce-03c9-4302-addc-600bbf12d83d": {
+ "prevRuleId": "cbb5e14d-63bb-4e73-9112-9962144f1a4b",
+ "nextRuleId": "cc9cdf56-e620-4cb6-be43-17dfb58b1cef",
+ "isEnabled": true
+},
+   "3af2ae47-1ea0-4496-8e0d-95c7f9c960d9": {
+ "prevRuleId": "43020848-f1d0-40d1-82d5-6535f4f46000",
+ "nextRuleId": "",
+ "isEnabled": true
+},
+   "3fb9793f-09df-41d0-b285-2d089c00b40f": {
+ "prevRuleId": "a4a8f85a-55f0-4d36-8e26-7d8893b6ecfe",
+ "nextRuleId": "36538b84-78d0-4c14-819b-12bdd9fb0189",
+ "isEnabled": true
+},
+   "43020848-f1d0-40d1-82d5-6535f4f46000": {
+ "prevRuleId": "e4519a52-50a7-402f-bc18-27b1c244f358",
+ "nextRuleId": "3af2ae47-1ea0-4496-8e0d-95c7f9c960d9",
+ "isEnabled": true
+},
+   "5126409d-c6e3-485a-9f3e-a98ff14ac50e": {
+ "prevRuleId": "e4226390-fe7a-47ec-84da-de8971951ed7",
+ "nextRuleId": "53fc35a7-eed5-4443-a3f4-538021a80246",
+ "isEnabled": true
+},
+   "53fc35a7-eed5-4443-a3f4-538021a80246": {
+ "prevRuleId": "5126409d-c6e3-485a-9f3e-a98ff14ac50e",
+ "nextRuleId": "a4a8f85a-55f0-4d36-8e26-7d8893b6ecfe",
+ "isEnabled": true
+},
+   "556f1055-f71e-4e1a-a72c-e9c760a218ab": {
+ "prevRuleId": "70dfaaf9-f410-48b9-9178-cb29b3ee1543",
+ "nextRuleId": "69a19301-6d6c-4f27-87eb-50f0aa07bb37",
+ "isEnabled": true
+},
+   "5f0841a3-7d8a-4dff-9edd-f8183f121a9d": {
+ "prevRuleId": "0d3687bb-3649-4ce1-ba55-6459936b3d77",
+ "nextRuleId": "a0185ead-70fc-4aee-bed3-09fe615ade82",
+ "isEnabled": true
+},
+   "69a19301-6d6c-4f27-87eb-50f0aa07bb37": {
+ "prevRuleId": "556f1055-f71e-4e1a-a72c-e9c760a218ab",
+ "nextRuleId": "10828bc2-6fcc-479f-b766-d80597c48b92",
+ "isEnabled": true
+},
+   "70dfaaf9-f410-48b9-9178-cb29b3ee1543": {
+ "prevRuleId": "f3acd4e8-8aca-4ed0-a204-d9c3f555465d",
+ "nextRuleId": "556f1055-f71e-4e1a-a72c-e9c760a218ab",
+ "isEnabled": true
+},
+   "a0185ead-70fc-4aee-bed3-09fe615ade82": {
+ "prevRuleId": "5f0841a3-7d8a-4dff-9edd-f8183f121a9d",
+ "nextRuleId": "26748541-a174-4da0-b732-75a3ee8647af",
+ "isEnabled": true
+},
+   "a4a8f85a-55f0-4d36-8e26-7d8893b6ecfe": {
+ "prevRuleId": "53fc35a7-eed5-4443-a3f4-538021a80246",
+ "nextRuleId": "3fb9793f-09df-41d0-b285-2d089c00b40f",
+ "isEnabled": true
+},
+   "b093d9ee-669c-4d45-b6b3-5310bad1d1ae": {
+ "prevRuleId": "fe1bf028-0e44-439e-b4a6-b35ddf29d45c",
+ "nextRuleId": "bdeb3bd7-a2b7-475a-984f-37341c3d103d",
+ "isEnabled": true
+},
+   "bdeb3bd7-a2b7-475a-984f-37341c3d103d": {
+ "prevRuleId": "b093d9ee-669c-4d45-b6b3-5310bad1d1ae",
+ "nextRuleId": "e08f1f1e-955f-4e2b-981a-51afa19d82b9",
+ "isEnabled": true
+},
+   "cbb5e14d-63bb-4e73-9112-9962144f1a4b": {
+ "prevRuleId": "26748541-a174-4da0-b732-75a3ee8647af",
+ "nextRuleId": "3797f8ce-03c9-4302-addc-600bbf12d83d",
+ "isEnabled": true
+},
+   "cc9cdf56-e620-4cb6-be43-17dfb58b1cef": {
+ "prevRuleId": "3797f8ce-03c9-4302-addc-600bbf12d83d",
+ "nextRuleId": "fe1bf028-0e44-439e-b4a6-b35ddf29d45c",
+ "isEnabled": true
+},
+   "e08f1f1e-955f-4e2b-981a-51afa19d82b9": {
+ "prevRuleId": "bdeb3bd7-a2b7-475a-984f-37341c3d103d",
+ "nextRuleId": "292f6208-d449-449e-9f73-0020fda9ac80",
+ "isEnabled": true
+},
+   "e218411d-1085-4e1c-bd6b-444b4af23ed6": {
+ "prevRuleId": "36538b84-78d0-4c14-819b-12bdd9fb0189",
+ "nextRuleId": "0d3687bb-3649-4ce1-ba55-6459936b3d77",
+ "isEnabled": true
+},
+   "e2b01b28-94b4-48e2-ad39-310f16939fa2": {
+ "prevRuleId": "",
+ "nextRuleId": "f68f5301-7130-4fae-9f76-2085c06917f9",
+ "isEnabled": true
+},
+   "e4226390-fe7a-47ec-84da-de8971951ed7": {
+ "prevRuleId": "10828bc2-6fcc-479f-b766-d80597c48b92",
+ "nextRuleId": "5126409d-c6e3-485a-9f3e-a98ff14ac50e",
+ "isEnabled": true
+},
+   "e4519a52-50a7-402f-bc18-27b1c244f358": {
+ "prevRuleId": "292f6208-d449-449e-9f73-0020fda9ac80",
+ "nextRuleId": "43020848-f1d0-40d1-82d5-6535f4f46000",
+ "isEnabled": true
+},
+   "f3acd4e8-8aca-4ed0-a204-d9c3f555465d": {
+ "prevRuleId": "f68f5301-7130-4fae-9f76-2085c06917f9",
+ "nextRuleId": "70dfaaf9-f410-48b9-9178-cb29b3ee1543",
+ "isEnabled": true
+},
+   "f68f5301-7130-4fae-9f76-2085c06917f9": {
+ "prevRuleId": "e2b01b28-94b4-48e2-ad39-310f16939fa2",
+ "nextRuleId": "f3acd4e8-8aca-4ed0-a204-d9c3f555465d",
+ "isEnabled": true
+},
+   "fe1bf028-0e44-439e-b4a6-b35ddf29d45c": {
+ "prevRuleId": "cc9cdf56-e620-4cb6-be43-17dfb58b1cef",
+ "nextRuleId": "b093d9ee-669c-4d45-b6b3-5310bad1d1ae",
+ "isEnabled": true
+}
+  },
+  "decisionTable": {
+   "rows": null,
+   "properties": null,
+   "results": null,
+   "firstRow": "",
+   "firstProperty": "",
+   "firstResult": "",
+   "firstAggOutputData": ""
+  },
+  "action": {
+   "then": {
+    "outputData": null,
+    "actionNode": null,
+    "firstOutputData": "",
+    "firstActionNode": ""
+   },
+   "else": {
+    "outputData": null,
+    "actionNode": null,
+    "firstOutputData": "",
+    "firstActionNode": ""
+   }
+  },
+  "conditions": {
+   "nodes": null,
+   "startNode": ""
+  },
+  "firstCustomInput": "",
+  "firstRuleChain": "e2b01b28-94b4-48e2-ad39-310f16939fa2",
+  "ruleSetPolicy": "evaluteAll",
+  "description": "",
+  "policy": "",
+  "version": "draft",
+  "comment": "",
+  "type": "ruleSet",
+  "dataSetId": null,
+  "ruleSet": [
+   "e2b01b28-94b4-48e2-ad39-310f16939fa2",
+   "f68f5301-7130-4fae-9f76-2085c06917f9",
+   "f3acd4e8-8aca-4ed0-a204-d9c3f555465d",
+   "70dfaaf9-f410-48b9-9178-cb29b3ee1543",
+   "556f1055-f71e-4e1a-a72c-e9c760a218ab",
+   "69a19301-6d6c-4f27-87eb-50f0aa07bb37",
+   "10828bc2-6fcc-479f-b766-d80597c48b92",
+   "e4226390-fe7a-47ec-84da-de8971951ed7",
+   "5126409d-c6e3-485a-9f3e-a98ff14ac50e",
+   "53fc35a7-eed5-4443-a3f4-538021a80246",
+   "a4a8f85a-55f0-4d36-8e26-7d8893b6ecfe",
+   "3fb9793f-09df-41d0-b285-2d089c00b40f",
+   "36538b84-78d0-4c14-819b-12bdd9fb0189",
+   "e218411d-1085-4e1c-bd6b-444b4af23ed6",
+   "0d3687bb-3649-4ce1-ba55-6459936b3d77",
+   "5f0841a3-7d8a-4dff-9edd-f8183f121a9d",
+   "a0185ead-70fc-4aee-bed3-09fe615ade82",
+   "26748541-a174-4da0-b732-75a3ee8647af",
+   "cbb5e14d-63bb-4e73-9112-9962144f1a4b",
+   "3797f8ce-03c9-4302-addc-600bbf12d83d",
+   "cc9cdf56-e620-4cb6-be43-17dfb58b1cef",
+   "fe1bf028-0e44-439e-b4a6-b35ddf29d45c",
+   "b093d9ee-669c-4d45-b6b3-5310bad1d1ae",
+   "bdeb3bd7-a2b7-475a-984f-37341c3d103d",
+   "e08f1f1e-955f-4e2b-981a-51afa19d82b9",
+   "292f6208-d449-449e-9f73-0020fda9ac80",
+   "e4519a52-50a7-402f-bc18-27b1c244f358",
+   "43020848-f1d0-40d1-82d5-6535f4f46000",
+   "3af2ae47-1ea0-4496-8e0d-95c7f9c960d9"
+  ],
+  "settings": {
+   "startAt": "0001-01-01T00:00:00Z",
+   "endAt": "0001-01-01T00:00:00Z",
+   "event": null,
+   "api": {
+    "isEnabled": true,
+    "isPrivate": false
+   },
+   "isEnabled": true,
+   "auditIO": false,
+   "cachingInfo": {
+    "Enabled": false,
+    "Duration": {
+     "Value": 0,
+     "Unit": "d"
+    },
+    "CacheKeys": ""
+   },
+   "timezone": "",
+   "dateFormat": "in",
+   "timeout": 0,
+   "timeoutAsync": 0,
+   "timeoutCron": 0
+  },
+  "isDemo": false,
+  "warnings": null,
+  "schemaVersion": "0.1.1"
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "a0185ead-70fc-4aee-bed3-09fe615ade82",
+   "dependencyType": "rule",
+   "dependencyId": "a0185ead-70fc-4aee-bed3-09fe615ade82",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.248757Z",
+   "updatedAt": "2025-07-24T17:03:14.78579Z"
+  },
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "5f0841a3-7d8a-4dff-9edd-f8183f121a9d",
+   "dependencyType": "rule",
+   "dependencyId": "5f0841a3-7d8a-4dff-9edd-f8183f121a9d",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.248017Z",
+   "updatedAt": "2025-07-24T17:03:14.786665Z"
+  },
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "53fc35a7-eed5-4443-a3f4-538021a80246",
+   "dependencyType": "rule",
+   "dependencyId": "53fc35a7-eed5-4443-a3f4-538021a80246",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.247305Z",
+   "updatedAt": "2025-07-24T17:03:14.787503Z"
+  },
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "10828bc2-6fcc-479f-b766-d80597c48b92",
+   "dependencyType": "rule",
+   "dependencyId": "10828bc2-6fcc-479f-b766-d80597c48b92",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.244027Z",
+   "updatedAt": "2025-07-24T17:03:14.788359Z"
+  },
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "26748541-a174-4da0-b732-75a3ee8647af",
+   "dependencyType": "rule",
+   "dependencyId": "26748541-a174-4da0-b732-75a3ee8647af",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.241678Z",
+   "updatedAt": "2025-07-24T17:03:14.789126Z"
+  },
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "e218411d-1085-4e1c-bd6b-444b4af23ed6",
+   "dependencyType": "rule",
+   "dependencyId": "e218411d-1085-4e1c-bd6b-444b4af23ed6",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.240716Z",
+   "updatedAt": "2025-07-24T17:03:14.790008Z"
+  },
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "70dfaaf9-f410-48b9-9178-cb29b3ee1543",
+   "dependencyType": "rule",
+   "dependencyId": "70dfaaf9-f410-48b9-9178-cb29b3ee1543",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.239915Z",
+   "updatedAt": "2025-07-24T17:03:14.79085Z"
+  },
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "e4519a52-50a7-402f-bc18-27b1c244f358",
+   "dependencyType": "rule",
+   "dependencyId": "e4519a52-50a7-402f-bc18-27b1c244f358",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.236179Z",
+   "updatedAt": "2025-07-24T17:03:14.793528Z"
+  },
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "292f6208-d449-449e-9f73-0020fda9ac80",
+   "dependencyType": "rule",
+   "dependencyId": "292f6208-d449-449e-9f73-0020fda9ac80",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.2329Z",
+   "updatedAt": "2025-07-24T17:03:14.794439Z"
+  },
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "e08f1f1e-955f-4e2b-981a-51afa19d82b9",
+   "dependencyType": "rule",
+   "dependencyId": "e08f1f1e-955f-4e2b-981a-51afa19d82b9",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.232108Z",
+   "updatedAt": "2025-07-24T17:03:14.795401Z"
+  },
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "f3acd4e8-8aca-4ed0-a204-d9c3f555465d",
+   "dependencyType": "rule",
+   "dependencyId": "f3acd4e8-8aca-4ed0-a204-d9c3f555465d",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.231402Z",
+   "updatedAt": "2025-07-24T17:03:14.796197Z"
+  },
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "3fb9793f-09df-41d0-b285-2d089c00b40f",
+   "dependencyType": "rule",
+   "dependencyId": "3fb9793f-09df-41d0-b285-2d089c00b40f",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.225716Z",
+   "updatedAt": "2025-07-24T17:03:14.796965Z"
+  },
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "a4a8f85a-55f0-4d36-8e26-7d8893b6ecfe",
+   "dependencyType": "rule",
+   "dependencyId": "a4a8f85a-55f0-4d36-8e26-7d8893b6ecfe",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.22486Z",
+   "updatedAt": "2025-07-24T17:03:14.79792Z"
+  },
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "43020848-f1d0-40d1-82d5-6535f4f46000",
+   "dependencyType": "rule",
+   "dependencyId": "43020848-f1d0-40d1-82d5-6535f4f46000",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.22204Z",
+   "updatedAt": "2025-07-24T17:03:14.798899Z"
+  },
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "3797f8ce-03c9-4302-addc-600bbf12d83d",
+   "dependencyType": "rule",
+   "dependencyId": "3797f8ce-03c9-4302-addc-600bbf12d83d",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.221166Z",
+   "updatedAt": "2025-07-24T17:03:14.799833Z"
+  },
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "5126409d-c6e3-485a-9f3e-a98ff14ac50e",
+   "dependencyType": "rule",
+   "dependencyId": "5126409d-c6e3-485a-9f3e-a98ff14ac50e",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.220639Z",
+   "updatedAt": "2025-07-24T17:03:14.80077Z"
+  },
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "3af2ae47-1ea0-4496-8e0d-95c7f9c960d9",
+   "dependencyType": "rule",
+   "dependencyId": "3af2ae47-1ea0-4496-8e0d-95c7f9c960d9",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.150975Z",
+   "updatedAt": "2025-07-24T17:03:14.801723Z"
+  },
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "cc9cdf56-e620-4cb6-be43-17dfb58b1cef",
+   "dependencyType": "rule",
+   "dependencyId": "cc9cdf56-e620-4cb6-be43-17dfb58b1cef",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.147608Z",
+   "updatedAt": "2025-07-24T17:03:14.802481Z"
+  },
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "e2b01b28-94b4-48e2-ad39-310f16939fa2",
+   "dependencyType": "rule",
+   "dependencyId": "e2b01b28-94b4-48e2-ad39-310f16939fa2",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.14672Z",
+   "updatedAt": "2025-07-24T17:03:14.803447Z"
+  },
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "e4226390-fe7a-47ec-84da-de8971951ed7",
+   "dependencyType": "rule",
+   "dependencyId": "e4226390-fe7a-47ec-84da-de8971951ed7",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.145857Z",
+   "updatedAt": "2025-07-24T17:03:14.804307Z"
+  },
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "69a19301-6d6c-4f27-87eb-50f0aa07bb37",
+   "dependencyType": "rule",
+   "dependencyId": "69a19301-6d6c-4f27-87eb-50f0aa07bb37",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.144971Z",
+   "updatedAt": "2025-07-24T17:03:14.805174Z"
+  },
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "bdeb3bd7-a2b7-475a-984f-37341c3d103d",
+   "dependencyType": "rule",
+   "dependencyId": "bdeb3bd7-a2b7-475a-984f-37341c3d103d",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.143095Z",
+   "updatedAt": "2025-07-24T17:03:14.805979Z"
+  },
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "cbb5e14d-63bb-4e73-9112-9962144f1a4b",
+   "dependencyType": "rule",
+   "dependencyId": "cbb5e14d-63bb-4e73-9112-9962144f1a4b",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.142109Z",
+   "updatedAt": "2025-07-24T17:03:14.806862Z"
+  },
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "b093d9ee-669c-4d45-b6b3-5310bad1d1ae",
+   "dependencyType": "rule",
+   "dependencyId": "b093d9ee-669c-4d45-b6b3-5310bad1d1ae",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.140653Z",
+   "updatedAt": "2025-07-24T17:03:14.807729Z"
+  },
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "fe1bf028-0e44-439e-b4a6-b35ddf29d45c",
+   "dependencyType": "rule",
+   "dependencyId": "fe1bf028-0e44-439e-b4a6-b35ddf29d45c",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.139948Z",
+   "updatedAt": "2025-07-24T17:03:14.808573Z"
+  },
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "0d3687bb-3649-4ce1-ba55-6459936b3d77",
+   "dependencyType": "rule",
+   "dependencyId": "0d3687bb-3649-4ce1-ba55-6459936b3d77",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.139096Z",
+   "updatedAt": "2025-07-24T17:03:14.80932Z"
+  },
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "556f1055-f71e-4e1a-a72c-e9c760a218ab",
+   "dependencyType": "rule",
+   "dependencyId": "556f1055-f71e-4e1a-a72c-e9c760a218ab",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.138321Z",
+   "updatedAt": "2025-07-24T17:03:14.810291Z"
+  },
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "36538b84-78d0-4c14-819b-12bdd9fb0189",
+   "dependencyType": "rule",
+   "dependencyId": "36538b84-78d0-4c14-819b-12bdd9fb0189",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.129116Z",
+   "updatedAt": "2025-07-24T17:03:14.811133Z"
+  },
+  {
+   "entityCommitId": "commit-5a678237-68f2-4904-8095-1ba12850de52",
+   "entityType": "rule",
+   "entityId": "a4a1b4b8-e2af-42e4-a03f-1258cf95c409",
+   "entityVersion": "draft",
+   "entityNodeId": "f68f5301-7130-4fae-9f76-2085c06917f9",
+   "dependencyType": "rule",
+   "dependencyId": "f68f5301-7130-4fae-9f76-2085c06917f9",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-03-04T09:36:01.128224Z",
+   "updatedAt": "2025-07-24T17:03:14.811868Z"
+  }
+ ]
+}

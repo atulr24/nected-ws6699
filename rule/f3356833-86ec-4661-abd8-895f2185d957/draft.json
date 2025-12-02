@@ -1,0 +1,175 @@
+{
+ "entityType": "rule",
+ "category": "ruleSet",
+ "data": {
+  "createdAt": "2025-09-23T09:47:12.905Z",
+  "updatedAt": "2025-12-01T12:33:46.210381Z",
+  "isDeleted": false,
+  "testedAt": "2025-12-01T12:33:46.209Z",
+  "publishedAt": "2025-09-23T10:29:06.335Z",
+  "entityId": "f3356833-86ec-4661-abd8-895f2185d957",
+  "name": "Ruleset100",
+  "commitId": "commit-a0de7c0d-edf0-4f78-8dd5-157c9ce8996d",
+  "status": "tested",
+  "lastVersion": "0.20",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Forked from 0.20",
+   "timeStamp": "2025-09-23T12:48:02.223543142Z"
+  },
+  "customInput": {
+   "Name": {
+ "name": "Name",
+ "dataType": "string",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": "Atul",
+ "config": {
+  
+ },
+ "next": "",
+ "previous": "",
+ "schemaId": ""
+},
+   "New_Name": {
+ "name": "New_Name",
+ "dataType": "string",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": "Raizada",
+ "config": {
+  
+ },
+ "next": "",
+ "previous": "",
+ "schemaId": ""
+},
+   "bbn": {
+ "name": "bbn",
+ "dataType": "string",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": "bn",
+ "config": {
+  
+ },
+ "next": "",
+ "previous": "",
+ "schemaId": ""
+},
+   "new": {
+ "name": "new",
+ "dataType": "boolean",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": "",
+ "config": {
+  
+ },
+ "next": "",
+ "previous": "",
+ "schemaId": ""
+}
+  },
+  "ruleChain": {
+   "f4ce6725-2d70-47c1-a56d-8453a9420c71": {
+ "prevRuleId": "",
+ "nextRuleId": "",
+ "isEnabled": true
+}
+  },
+  "decisionTable": {
+   "rows": null,
+   "properties": null,
+   "results": null,
+   "firstRow": "",
+   "firstProperty": "",
+   "firstResult": "",
+   "firstAggOutputData": ""
+  },
+  "action": {
+   "then": {
+    "outputData": null,
+    "actionNode": null,
+    "firstOutputData": "",
+    "firstActionNode": ""
+   },
+   "else": {
+    "outputData": null,
+    "actionNode": null,
+    "firstOutputData": "",
+    "firstActionNode": ""
+   }
+  },
+  "conditions": {
+   "nodes": null,
+   "startNode": ""
+  },
+  "firstCustomInput": "",
+  "firstRuleChain": "f4ce6725-2d70-47c1-a56d-8453a9420c71",
+  "ruleSetPolicy": "first",
+  "description": "",
+  "policy": "",
+  "version": "draft",
+  "comment": "",
+  "type": "ruleSet",
+  "dataSetId": null,
+  "ruleSet": [
+   "f4ce6725-2d70-47c1-a56d-8453a9420c71"
+  ],
+  "settings": {
+   "startAt": "0001-01-01T00:00:00Z",
+   "endAt": "0001-01-01T00:00:00Z",
+   "event": null,
+   "api": {
+    "isEnabled": true,
+    "isPrivate": false
+   },
+   "isEnabled": true,
+   "auditIO": false,
+   "cachingInfo": {
+    "Enabled": false,
+    "Duration": {
+     "Value": 0,
+     "Unit": "d"
+    },
+    "CacheKeys": ""
+   },
+   "timezone": "",
+   "dateFormat": "in",
+   "timeout": 0,
+   "timeoutAsync": 0,
+   "timeoutCron": 0
+  },
+  "isDemo": false,
+  "warnings": null,
+  "schemaVersion": "0.1.1"
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-a0de7c0d-edf0-4f78-8dd5-157c9ce8996d",
+   "entityType": "rule",
+   "entityId": "f3356833-86ec-4661-abd8-895f2185d957",
+   "entityVersion": "draft",
+   "entityNodeId": "f4ce6725-2d70-47c1-a56d-8453a9420c71",
+   "dependencyType": "rule",
+   "dependencyId": "f4ce6725-2d70-47c1-a56d-8453a9420c71",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-09-23T12:48:02.233465Z",
+   "updatedAt": "2025-09-23T12:48:02.233465Z"
+  }
+ ]
+}

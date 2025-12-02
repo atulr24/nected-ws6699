@@ -1,0 +1,16 @@
+{
+ "entityType": "connector",
+ "category": "snowflake",
+ "data": {
+  "createdAt": "2025-04-28T13:24:58.08Z",
+  "updatedAt": "2025-07-24T07:01:38.52301Z",
+  "isDeleted": false,
+  "entityId": "e4f6f03d-50cd-4cfa-b232-5a971699cb6a",
+  "name": "snowFlake",
+  "isDemo": false,
+  "category": "database",
+  "isSource": true,
+  "isAction": true,
+  "isTrigger": true
+ }
+}

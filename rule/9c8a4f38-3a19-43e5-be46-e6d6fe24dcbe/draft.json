@@ -1,0 +1,159 @@
+{
+ "entityType": "rule",
+ "category": "ruleSet",
+ "data": {
+  "createdAt": "2025-09-23T12:49:24.203Z",
+  "updatedAt": "2025-09-23T12:53:13.520723Z",
+  "isDeleted": false,
+  "testedAt": "2025-09-23T12:49:32.94Z",
+  "publishedAt": "0001-01-01T00:00:00Z",
+  "entityId": "9c8a4f38-3a19-43e5-be46-e6d6fe24dcbe",
+  "name": "ruleset90",
+  "commitId": "commit-3e79f074-63ed-479d-bd4a-4c7182e7c682",
+  "status": "draft",
+  "lastVersion": "",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-09-23 12:49:24",
+   "timeStamp": "2025-09-23T12:49:24.203617067Z"
+  },
+  "customInput": {
+   "nam1": {
+ "name": "nam1",
+ "dataType": "string",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": "autl",
+ "config": {
+  
+ },
+ "next": "",
+ "previous": "",
+ "schemaId": ""
+},
+   "nam3": {
+ "name": "nam3",
+ "dataType": "numeric",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": "",
+ "config": {
+  
+ },
+ "next": "",
+ "previous": "",
+ "schemaId": ""
+},
+   "name2": {
+ "name": "name2",
+ "dataType": "string",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "",
+ "sourceType": "",
+ "executedValue": "gg",
+ "config": {
+  
+ },
+ "next": "",
+ "previous": "",
+ "schemaId": ""
+}
+  },
+  "ruleChain": {
+   "e59ede34-2734-458f-8c5a-b7e6d32e9601": {
+ "prevRuleId": "",
+ "nextRuleId": "",
+ "isEnabled": true
+}
+  },
+  "decisionTable": {
+   "rows": null,
+   "properties": null,
+   "results": null,
+   "firstRow": "",
+   "firstProperty": "",
+   "firstResult": "",
+   "firstAggOutputData": ""
+  },
+  "action": {
+   "then": {
+    "outputData": null,
+    "actionNode": null,
+    "firstOutputData": "",
+    "firstActionNode": ""
+   },
+   "else": {
+    "outputData": null,
+    "actionNode": null,
+    "firstOutputData": "",
+    "firstActionNode": ""
+   }
+  },
+  "conditions": {
+   "nodes": null,
+   "startNode": ""
+  },
+  "firstCustomInput": "",
+  "firstRuleChain": "e59ede34-2734-458f-8c5a-b7e6d32e9601",
+  "ruleSetPolicy": "first",
+  "description": "",
+  "policy": "",
+  "version": "draft",
+  "comment": "",
+  "type": "ruleSet",
+  "dataSetId": null,
+  "ruleSet": [
+   "e59ede34-2734-458f-8c5a-b7e6d32e9601"
+  ],
+  "settings": {
+   "startAt": "0001-01-01T00:00:00Z",
+   "endAt": "0001-01-01T00:00:00Z",
+   "event": null,
+   "api": {
+    "isEnabled": true,
+    "isPrivate": true
+   },
+   "isEnabled": true,
+   "auditIO": false,
+   "cachingInfo": {
+    "Enabled": false,
+    "Duration": {
+     "Value": 0,
+     "Unit": ""
+    },
+    "CacheKeys": ""
+   },
+   "timezone": "",
+   "dateFormat": "in",
+   "timeout": 0,
+   "timeoutAsync": 0,
+   "timeoutCron": 0
+  },
+  "isDemo": false,
+  "warnings": null,
+  "schemaVersion": "0.1.1"
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-3e79f074-63ed-479d-bd4a-4c7182e7c682",
+   "entityType": "rule",
+   "entityId": "9c8a4f38-3a19-43e5-be46-e6d6fe24dcbe",
+   "entityVersion": "draft",
+   "entityNodeId": "e59ede34-2734-458f-8c5a-b7e6d32e9601",
+   "dependencyType": "rule",
+   "dependencyId": "e59ede34-2734-458f-8c5a-b7e6d32e9601",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-09-23T12:49:29.582264Z",
+   "updatedAt": "2025-09-23T12:53:13.52942Z"
+  }
+ ]
+}

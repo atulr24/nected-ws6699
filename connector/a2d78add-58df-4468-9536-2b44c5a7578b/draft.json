@@ -1,0 +1,16 @@
+{
+ "entityType": "connector",
+ "category": "gsheet",
+ "data": {
+  "createdAt": "2025-02-07T10:35:44.135Z",
+  "updatedAt": "2025-07-24T09:46:18.169306Z",
+  "isDeleted": false,
+  "entityId": "a2d78add-58df-4468-9536-2b44c5a7578b",
+  "name": "Gsheet",
+  "isDemo": false,
+  "category": "third-party",
+  "isSource": true,
+  "isAction": true,
+  "isTrigger": false
+ }
+}

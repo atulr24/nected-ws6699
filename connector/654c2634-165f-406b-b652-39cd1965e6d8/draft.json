@@ -1,0 +1,16 @@
+{
+ "entityType": "connector",
+ "category": "restAPI",
+ "data": {
+  "createdAt": "2025-04-15T06:46:03.511Z",
+  "updatedAt": "2025-05-12T06:11:08.346781Z",
+  "isDeleted": false,
+  "entityId": "654c2634-165f-406b-b652-39cd1965e6d8",
+  "name": "MockUpdateAPI",
+  "isDemo": false,
+  "category": "api",
+  "isSource": false,
+  "isAction": true,
+  "isTrigger": true
+ }
+}

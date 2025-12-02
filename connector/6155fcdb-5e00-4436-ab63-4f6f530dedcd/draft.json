@@ -1,0 +1,16 @@
+{
+ "entityType": "connector",
+ "category": "restAPI",
+ "data": {
+  "createdAt": "2025-06-09T07:14:58.785Z",
+  "updatedAt": "2025-06-09T07:22:37.855683Z",
+  "isDeleted": false,
+  "entityId": "6155fcdb-5e00-4436-ab63-4f6f530dedcd",
+  "name": "TestXML",
+  "isDemo": false,
+  "category": "api",
+  "isSource": false,
+  "isAction": true,
+  "isTrigger": true
+ }
+}

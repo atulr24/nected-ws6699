@@ -1,0 +1,283 @@
+{
+ "entityType": "rule",
+ "category": "simpleRule",
+ "data": {
+  "createdAt": "2025-02-28T10:56:07.873Z",
+  "updatedAt": "2025-02-28T12:00:24.480033Z",
+  "isDeleted": false,
+  "testedAt": "2025-02-28T12:00:24.479Z",
+  "publishedAt": "0001-01-01T00:00:00Z",
+  "entityId": "dc43b21b-23c5-494a-8940-a3ac901b68aa",
+  "name": "sdd",
+  "commitId": "commit-55ee6342-3382-4811-b5e0-a7413df53e38",
+  "status": "tested",
+  "lastVersion": "",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-02-28 10:56:07",
+   "timeStamp": "2025-02-28T10:56:07.873002886Z"
+  },
+  "customInput": {
+   "Test": {
+ "name": "Test",
+ "dataType": "date",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "Date",
+ "sourceType": "dataSet",
+ "executedValue": "2025-02-07",
+ "config": null,
+ "next": "",
+ "previous": "",
+ "schemaId": ""
+}
+  },
+  "ruleChain": null,
+  "decisionTable": {
+   "rows": null,
+   "properties": null,
+   "results": null,
+   "firstRow": "",
+   "firstProperty": "",
+   "firstResult": "",
+   "firstAggOutputData": ""
+  },
+  "action": {
+   "then": {
+    "outputData": {
+     "key_name_1": {
+ "name": "key_name_1",
+ "dataType": "date",
+ "returnType": "date",
+ "value": "2025-02-28",
+ "next": "key_name_2",
+ "executedValue": "2025-02-28",
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "key_name_2": {
+ "name": "key_name_2",
+ "dataType": "json",
+ "returnType": "json",
+ "value": "{\n \t\"_comment 1\": \"This is a standard JSON. which supports input params, database attributes etc. as tokensied atrributes. Allowed list of token is available at the above link.\"\n}",
+ "next": "",
+ "executedValue": {
+  "_comment 1": "This is a standard JSON. which supports input params, database attributes etc. as tokensied atrributes. Allowed list of token is available at the above link."
+ },
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+}
+    },
+    "actionNode": {
+     
+    },
+    "firstOutputData": "key_name_1",
+    "firstActionNode": ""
+   },
+   "else": {
+    "outputData": {
+     "key_name_1": {
+ "name": "key_name_1",
+ "dataType": "jsFormula",
+ "returnType": "string",
+ "value": "AES_ENCRYPT(\"{{.globalVar.TestDate}}\",\"{{.globalVar.TestTime}}\",\"CBC\")",
+ "next": "key_name_2",
+ "executedValue": "aDiMM6UyU8nwF5UzkuoVDv6uEyBLZHubiMavNmeqQoaiGESFGUNd+JCIxGIiFD7C",
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "key_name_2": {
+ "name": "key_name_2",
+ "dataType": "json",
+ "returnType": "",
+ "value": "{\n \t\"_comment 1\": \"This is a standard JSON. which supports input params, database attributes etc. as tokensied atrributes. Allowed list of token is available at the above link.\"\n}",
+ "next": "",
+ "executedValue": {
+  "_comment 1": "This is a standard JSON. which supports input params, database attributes etc. as tokensied atrributes. Allowed list of token is available at the above link."
+ },
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+}
+    },
+    "actionNode": {
+     
+    },
+    "firstOutputData": "key_name_1",
+    "firstActionNode": ""
+   }
+  },
+  "conditions": {
+   "nodes": {
+    "rule_01": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "",
+ "dataType": "",
+ "nodeType": "group",
+ "attribute": "",
+ "query": "",
+ "parent": "",
+ "children": [
+  "rule_02"
+ ],
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_02": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "eq",
+ "dataType": "date",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_01",
+ "children": null,
+ "leftNode": [
+  "rule_03"
+ ],
+ "rightNode": [
+  "rule_m7onsal5psze1upstt"
+ ],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_03": {
+ "value": null,
+ "sourceType": "globalVar",
+ "name": "",
+ "operator": "",
+ "dataType": "date",
+ "nodeType": "params",
+ "attribute": "TestDate",
+ "query": "",
+ "parent": "rule_02",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_m7onsal5psze1upstt": {
+ "value": "",
+ "sourceType": "globalVar",
+ "name": "",
+ "operator": "",
+ "dataType": "date",
+ "nodeType": "params",
+ "attribute": "validDate",
+ "query": "",
+ "parent": "rule_02",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+}
+   },
+   "startNode": "rule_01"
+  },
+  "firstCustomInput": "Test",
+  "firstRuleChain": "",
+  "ruleSetPolicy": "",
+  "description": "",
+  "policy": "",
+  "version": "draft",
+  "comment": "",
+  "type": "simpleRule",
+  "dataSetId": "5a732a76-ab85-4ee0-9fce-7e220df6d157",
+  "ruleSet": null,
+  "settings": {
+   "startAt": "0001-01-01T00:00:00Z",
+   "endAt": "0001-01-01T00:00:00Z",
+   "event": null,
+   "api": {
+    "isEnabled": true,
+    "isPrivate": true
+   },
+   "isEnabled": true,
+   "auditIO": false,
+   "cachingInfo": {
+    "Enabled": false,
+    "Duration": {
+     "Value": 0,
+     "Unit": ""
+    },
+    "CacheKeys": ""
+   },
+   "timezone": "",
+   "dateFormat": "",
+   "timeout": 0,
+   "timeoutAsync": 0,
+   "timeoutCron": 0
+  },
+  "isDemo": false,
+  "warnings": [
+   "Dataset is attached in rule input but not used inside any condition or used only with Any operator."
+  ],
+  "schemaVersion": "0.1.1"
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-55ee6342-3382-4811-b5e0-a7413df53e38",
+   "entityType": "rule",
+   "entityId": "dc43b21b-23c5-494a-8940-a3ac901b68aa",
+   "entityVersion": "draft",
+   "entityNodeId": "dataSet",
+   "dependencyType": "dataSet",
+   "dependencyId": "5a732a76-ab85-4ee0-9fce-7e220df6d157",
+   "dependencyVersion": "draft",
+   "isDeleted": false,
+   "createdAt": "2025-02-28T11:10:53.52326Z",
+   "updatedAt": "2025-02-28T12:00:11.579965Z"
+  },
+  {
+   "entityCommitId": "commit-55ee6342-3382-4811-b5e0-a7413df53e38",
+   "entityType": "rule",
+   "entityId": "dc43b21b-23c5-494a-8940-a3ac901b68aa",
+   "entityVersion": "draft",
+   "entityNodeId": "TestTime",
+   "dependencyType": "variable",
+   "dependencyId": "a2f80a7c-4714-4cf3-9474-9baf06fcc220",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-02-28T10:59:06.56104Z",
+   "updatedAt": "2025-02-28T12:00:11.582197Z"
+  },
+  {
+   "entityCommitId": "commit-55ee6342-3382-4811-b5e0-a7413df53e38",
+   "entityType": "rule",
+   "entityId": "dc43b21b-23c5-494a-8940-a3ac901b68aa",
+   "entityVersion": "draft",
+   "entityNodeId": "validDate",
+   "dependencyType": "variable",
+   "dependencyId": "e3eb0347-18b6-42d1-8207-8877b63858eb",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-02-28T10:57:10.478002Z",
+   "updatedAt": "2025-02-28T12:00:11.581362Z"
+  },
+  {
+   "entityCommitId": "commit-55ee6342-3382-4811-b5e0-a7413df53e38",
+   "entityType": "rule",
+   "entityId": "dc43b21b-23c5-494a-8940-a3ac901b68aa",
+   "entityVersion": "draft",
+   "entityNodeId": "TestDate",
+   "dependencyType": "variable",
+   "dependencyId": "c831a45a-f5d4-4b7b-8963-8f3df9ba6154",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-02-28T10:57:02.45842Z",
+   "updatedAt": "2025-02-28T12:00:11.580686Z"
+  }
+ ]
+}

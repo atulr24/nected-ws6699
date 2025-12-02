@@ -1,0 +1,16 @@
+{
+ "entityType": "connector",
+ "category": "slack",
+ "data": {
+  "createdAt": "2025-02-13T08:50:37.153Z",
+  "updatedAt": "2025-09-03T12:27:02.716706Z",
+  "isDeleted": false,
+  "entityId": "e289bd38-f84c-420b-b6bb-cb153098a03e",
+  "name": "TestSlack",
+  "isDemo": false,
+  "category": "third-party",
+  "isSource": false,
+  "isAction": true,
+  "isTrigger": false
+ }
+}

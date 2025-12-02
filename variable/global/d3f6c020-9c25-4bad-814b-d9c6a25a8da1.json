@@ -1,0 +1,27 @@
+{
+ "entityType": "variable",
+ "data": {
+  "createdAt": "2025-03-10T06:48:43.115Z",
+  "updatedAt": "2025-04-30T11:41:25.331172Z",
+  "isDeleted": false,
+  "commitId": "",
+  "status": "",
+  "lastVersion": "",
+  "isLive": null,
+  "commitInfo": {
+   "timeStamp": "0001-01-01T00:00:00Z"
+  },
+  "entityId": "d3f6c020-9c25-4bad-814b-d9c6a25a8da1",
+  "name": "hgbmn",
+  "category": "globalVar",
+  "scope": "workspace",
+  "dataType": "dateTime",
+  "value": {
+   "data": "2025-04-30T17:20:05+05:45",
+   "isSecret": false,
+   "canReset": false
+  },
+  "isFunction": false,
+  "functionName": ""
+ }
+}

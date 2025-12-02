@@ -1,0 +1,16 @@
+{
+ "entityType": "connector",
+ "category": "gsheet",
+ "data": {
+  "createdAt": "2025-08-19T09:07:13.013Z",
+  "updatedAt": "2025-08-19T09:07:13.013Z",
+  "isDeleted": false,
+  "entityId": "d516a23a-36ea-4581-aada-06ae3dfde85f",
+  "name": "wjjk",
+  "isDemo": false,
+  "category": "third-party",
+  "isSource": true,
+  "isAction": true,
+  "isTrigger": false
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "entityType": "module_schema",
+ "data": {
+  "createdAt": "2025-02-27T11:58:59.891Z",
+  "updatedAt": "2025-02-27T12:00:38.709544Z",
+  "isDeleted": false,
+  "entityId": "c22515d2-ec4f-484a-aec0-c94f39dc07c9",
+  "name": "adas",
+  "moduleId": "d6a861e8-429d-470b-abed-c18b4aa43ed3",
+  "dataType": "date",
+  "usageType": "optional",
+  "options": [
+   {
+    "value": "24/02/1997"
+   }
+  ]
+ }
+}

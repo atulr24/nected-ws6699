@@ -1,0 +1,35 @@
+{
+ "entityType": "module_schema",
+ "data": {
+  "createdAt": "2025-05-29T09:40:44.333Z",
+  "updatedAt": "2025-05-29T09:41:19.635198Z",
+  "isDeleted": false,
+  "entityId": "81568af2-2352-4b22-9f2f-bac33830e3aa",
+  "name": "nm",
+  "moduleId": "15814c4a-9421-4fec-abf2-1ff026afb66f",
+  "dataType": "json",
+  "usageType": "optional",
+  "options": [
+   {
+    "value": {
+     "Fname": "Atul"
+    }
+   },
+   {
+    "value": {
+     "LName": "Raizada"
+    }
+   },
+   {
+    "value": {
+     "isTrue": true,
+     "key_name_2": {
+ "key_name_1": {
+ "key_name_1": []
+}
+}
+    }
+   }
+  ]
+ }
+}

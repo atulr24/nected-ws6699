@@ -1,0 +1,16 @@
+{
+ "entityType": "connector",
+ "category": "postgres",
+ "data": {
+  "createdAt": "2025-02-13T10:15:52.66Z",
+  "updatedAt": "2025-02-13T10:20:16.035627Z",
+  "isDeleted": false,
+  "entityId": "c9731bab-c878-4c8c-a86b-dd7d40b7bea1",
+  "name": "pg13",
+  "isDemo": false,
+  "category": "database",
+  "isSource": true,
+  "isAction": true,
+  "isTrigger": true
+ }
+}

@@ -1,0 +1,305 @@
+{
+ "entityType": "rule",
+ "category": "simpleRule",
+ "live": true,
+ "data": {
+  "createdAt": "2025-04-30T10:50:21.643Z",
+  "updatedAt": "2025-05-12T10:43:03.335Z",
+  "isDeleted": false,
+  "testedAt": "2025-05-12T10:42:42.6Z",
+  "publishedAt": "2025-05-12T10:43:03.329Z",
+  "entityId": "a9ddfddb-8634-47e5-bd81-d16d88248934",
+  "name": "SimpleRule11",
+  "commitId": "commit-abb40ad0-c8d1-4d31-a364-d79c5be6fa55",
+  "status": "published",
+  "lastVersion": "draft",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Forked from 1.40",
+   "description": "v5",
+   "timeStamp": "2025-05-12T10:43:03.328Z"
+  },
+  "customInput": {
+   "Name": {
+ "name": "Name",
+ "dataType": "string",
+ "isOptional": false,
+ "isNullable": false,
+ "isCaseSensitive": false,
+ "attribute": "title",
+ "sourceType": "dataSet",
+ "executedValue": "The Perils of Pauline",
+ "config": {
+  
+ },
+ "next": "",
+ "previous": "",
+ "schemaId": ""
+}
+  },
+  "ruleChain": null,
+  "decisionTable": {
+   "rows": null,
+   "properties": null,
+   "results": null,
+   "firstRow": "",
+   "firstProperty": "",
+   "firstResult": "",
+   "firstAggOutputData": ""
+  },
+  "action": {
+   "then": {
+    "outputData": {
+     "key_name_1": {
+ "name": "key_name_1",
+ "dataType": "jsFormula",
+ "returnType": "string",
+ "value": "\"{{.globalVar.NameGlobal}}\" + \n\" {{.globalVar.StaticJson.environment}}\"",
+ "next": "key_name_2",
+ "executedValue": "Updaed1239889 staging",
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "key_name_2": {
+ "name": "key_name_2",
+ "dataType": "numeric",
+ "returnType": "",
+ "value": null,
+ "next": "key_name_3",
+ "executedValue": 0,
+ "attribute": "AgeGLoabal",
+ "source": "globalVar",
+ "schemaId": ""
+},
+     "key_name_3": {
+ "name": "key_name_3",
+ "dataType": "numeric",
+ "returnType": "",
+ "value": null,
+ "next": "",
+ "executedValue": 0,
+ "attribute": "AgeGLoabal",
+ "source": "globalVar",
+ "schemaId": ""
+}
+    },
+    "actionNode": {
+     
+    },
+    "firstOutputData": "key_name_1",
+    "firstActionNode": ""
+   },
+   "else": {
+    "outputData": {
+     "key_name_1": {
+ "name": "key_name_1",
+ "dataType": "jsFormula",
+ "returnType": "string",
+ "value": "\"{{.globalVar.NameGlobal}}\"",
+ "next": "key_name_2",
+ "executedValue": "Updaed1239889",
+ "attribute": "",
+ "source": "",
+ "schemaId": ""
+},
+     "key_name_2": {
+ "name": "key_name_2",
+ "dataType": "numeric",
+ "returnType": "",
+ "value": null,
+ "next": "key_name_3",
+ "executedValue": 0,
+ "attribute": "AgeGLoabal",
+ "source": "globalVar",
+ "schemaId": ""
+},
+     "key_name_3": {
+ "name": "key_name_3",
+ "dataType": "numeric",
+ "returnType": "",
+ "value": null,
+ "next": "",
+ "executedValue": 0,
+ "attribute": "AgeGLoabal",
+ "source": "globalVar",
+ "schemaId": ""
+}
+    },
+    "actionNode": {
+     
+    },
+    "firstOutputData": "key_name_1",
+    "firstActionNode": ""
+   }
+  },
+  "conditions": {
+   "nodes": {
+    "rule_01": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "or",
+ "dataType": "",
+ "nodeType": "group",
+ "attribute": "",
+ "query": "",
+ "parent": "",
+ "children": [
+  "rule_02"
+ ],
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_02": {
+ "value": null,
+ "sourceType": "",
+ "name": "",
+ "operator": "eq",
+ "dataType": "string",
+ "nodeType": "condition",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_01",
+ "children": null,
+ "leftNode": [
+  "rule_03"
+ ],
+ "rightNode": [
+  "rule_ma3uflwsqta2klcu08f"
+ ],
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_03": {
+ "value": null,
+ "sourceType": "customInput",
+ "name": "",
+ "operator": "",
+ "dataType": "string",
+ "nodeType": "params",
+ "attribute": "Name",
+ "query": "",
+ "parent": "rule_02",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+},
+    "rule_ma3uflwsqta2klcu08f": {
+ "value": "The Perils of Pauline",
+ "sourceType": "",
+ "name": "",
+ "operator": "",
+ "dataType": "string",
+ "nodeType": "constant",
+ "attribute": "",
+ "query": "",
+ "parent": "rule_02",
+ "children": null,
+ "leftNode": null,
+ "rightNode": null,
+ "siblingIndex": 1,
+ "returnType": ""
+}
+   },
+   "startNode": "rule_01"
+  },
+  "firstCustomInput": "Name",
+  "firstRuleChain": "",
+  "ruleSetPolicy": "",
+  "description": "",
+  "policy": "",
+  "version": "1.50",
+  "comment": "",
+  "type": "simpleRule",
+  "dataSetId": "e4bf494f-12ac-488d-bb94-561332d9ff2e",
+  "ruleSet": null,
+  "settings": {
+   "startAt": "0001-01-01T00:00:00Z",
+   "endAt": "0001-01-01T00:00:00Z",
+   "event": null,
+   "api": {
+    "isEnabled": true,
+    "isPrivate": true
+   },
+   "isEnabled": true,
+   "auditIO": false,
+   "cachingInfo": {
+    "Enabled": false,
+    "Duration": {
+     "Value": 0,
+     "Unit": "d"
+    },
+    "CacheKeys": ""
+   },
+   "timezone": "Australia/Currie",
+   "dateFormat": "in",
+   "timeout": 0,
+   "timeoutAsync": 0,
+   "timeoutCron": 0
+  },
+  "isDemo": false,
+  "warnings": [
+   "Dataset is attached in rule input but not used inside any condition or used only with Any operator."
+  ],
+  "schemaVersion": "0.1.1"
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-abb40ad0-c8d1-4d31-a364-d79c5be6fa55",
+   "entityType": "rule",
+   "entityId": "a9ddfddb-8634-47e5-bd81-d16d88248934",
+   "entityVersion": "1.50",
+   "entityNodeId": "dataSet",
+   "dependencyType": "dataSet",
+   "dependencyId": "e4bf494f-12ac-488d-bb94-561332d9ff2e",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-05-12T10:41:12.134816Z",
+   "updatedAt": "2025-05-12T10:43:03.405623Z"
+  },
+  {
+   "entityCommitId": "commit-abb40ad0-c8d1-4d31-a364-d79c5be6fa55",
+   "entityType": "rule",
+   "entityId": "a9ddfddb-8634-47e5-bd81-d16d88248934",
+   "entityVersion": "1.50",
+   "entityNodeId": "AgeGLoabal",
+   "dependencyType": "variable",
+   "dependencyId": "9be9e88e-7535-4980-9fc5-131c282330f1",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-05-01T09:16:22.917388Z",
+   "updatedAt": "2025-05-12T10:43:03.405623Z"
+  },
+  {
+   "entityCommitId": "commit-abb40ad0-c8d1-4d31-a364-d79c5be6fa55",
+   "entityType": "rule",
+   "entityId": "a9ddfddb-8634-47e5-bd81-d16d88248934",
+   "entityVersion": "1.50",
+   "entityNodeId": "StaticJson",
+   "dependencyType": "variable",
+   "dependencyId": "d1b86383-4647-4173-b64f-08930dffb638",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-05-01T09:16:22.916604Z",
+   "updatedAt": "2025-05-12T10:43:03.405623Z"
+  },
+  {
+   "entityCommitId": "commit-abb40ad0-c8d1-4d31-a364-d79c5be6fa55",
+   "entityType": "rule",
+   "entityId": "a9ddfddb-8634-47e5-bd81-d16d88248934",
+   "entityVersion": "1.50",
+   "entityNodeId": "NameGlobal",
+   "dependencyType": "variable",
+   "dependencyId": "1dd0b8f3-10b2-4331-a8dd-7ce45a07af27",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-05-01T09:16:22.915598Z",
+   "updatedAt": "2025-05-12T10:43:03.405623Z"
+  }
+ ]
+}

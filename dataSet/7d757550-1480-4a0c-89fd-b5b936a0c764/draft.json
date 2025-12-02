@@ -1,0 +1,61 @@
+{
+ "entityType": "dataSet",
+ "category": "dataSet",
+ "data": {
+  "createdAt": "2025-07-24T11:18:47.397Z",
+  "updatedAt": "2025-07-24T11:19:58.609878Z",
+  "isDeleted": false,
+  "publishedAt": "0001-01-01T00:00:00Z",
+  "testedAt": "0001-01-01T00:00:00Z",
+  "entityId": "7d757550-1480-4a0c-89fd-b5b936a0c764",
+  "name": "NewSheet89sjksdsdfhfjsdfej",
+  "commitId": "commit-c5e46512-f369-45e9-8202-6a5eea860eb9",
+  "status": "draft",
+  "lastVersion": "",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-07-24 11:18:47",
+   "timeStamp": "2025-07-24T11:18:47.395490426Z"
+  },
+  "fields": null,
+  "description": "",
+  "query": "",
+  "params": {
+   "file": {
+ "label": "Employees",
+ "value": "1lI5G1xHg18JwP04ibnkQPT0pCYgPE6r68B3URMfrc98"
+},
+   "isShared": true,
+   "sheet": {
+ "label": "Sheet80",
+ "value": 1800829955
+}
+  },
+  "version": "draft",
+  "connectorId": "3481419d-6e22-4661-8319-e568d1a6c9b5",
+  "isDemo": false,
+  "settings": {
+   "durationUnit": "m",
+   "rowLimit": 1000,
+   "durationValue": 5,
+   "cacheEnabled": true,
+   "timezone": "Asia/Calcutta",
+   "dateFormat": "in"
+  }
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-c5e46512-f369-45e9-8202-6a5eea860eb9",
+   "entityType": "dataSet",
+   "entityId": "7d757550-1480-4a0c-89fd-b5b936a0c764",
+   "entityVersion": "draft",
+   "entityNodeId": "connector",
+   "dependencyType": "connector",
+   "dependencyId": "3481419d-6e22-4661-8319-e568d1a6c9b5",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-07-24T11:18:47.406624Z",
+   "updatedAt": "2025-07-24T11:19:58.614687Z"
+  }
+ ]
+}

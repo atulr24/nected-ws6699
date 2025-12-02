@@ -1,0 +1,73 @@
+{
+ "entityType": "dataSet",
+ "category": "dataSet",
+ "data": {
+  "createdAt": "2025-02-17T07:08:56.809Z",
+  "updatedAt": "2025-02-17T07:26:16.656006Z",
+  "isDeleted": false,
+  "publishedAt": "2025-02-17T07:26:16.64Z",
+  "testedAt": "2025-02-17T07:24:54.675Z",
+  "entityId": "890e0559-c08c-4dea-8a56-1869ad08c238",
+  "name": "Untitled23234",
+  "commitId": "commit-ef6edbee-8d11-4db9-9301-039fdbabc4d9",
+  "status": "published",
+  "lastVersion": "draft",
+  "isLive": true,
+  "commitInfo": {
+   "title": "Forked from 0.10",
+   "description": "nb",
+   "timeStamp": "2025-02-17T07:26:16.638Z"
+  },
+  "fields": {
+   "Designation": {
+ "ColumnName": "D",
+ "DataType": "string",
+ "Order": 4,
+ "ExecutedValue": "QA"
+},
+   "Empid": {
+ "ColumnName": "B",
+ "DataType": "numeric",
+ "Order": 2,
+ "ExecutedValue": 1
+},
+   "Name": {
+ "ColumnName": "A",
+ "DataType": "string",
+ "Order": 1,
+ "ExecutedValue": "Atul"
+},
+   "Salary": {
+ "ColumnName": "C",
+ "DataType": "numeric",
+ "Order": 3,
+ "ExecutedValue": 1000
+}
+  },
+  "description": "",
+  "query": "",
+  "params": {
+   "file": {
+ "label": "Issues DTOptimize",
+ "value": "1JFg5UtNQlTfjeI_VEG_rdihS58fYQwkgLCBBnVxIz_w"
+},
+   "hasHeader": true,
+   "isShared": true,
+   "sheet": {
+ "label": "Sheet2",
+ "value": 705750561
+}
+  },
+  "version": "0.20",
+  "connectorId": "3481419d-6e22-4661-8319-e568d1a6c9b5",
+  "isDemo": false,
+  "settings": {
+   "durationUnit": "m",
+   "rowLimit": 1000,
+   "durationValue": 5,
+   "cacheEnabled": true,
+   "timezone": "",
+   "dateFormat": ""
+  }
+ }
+}

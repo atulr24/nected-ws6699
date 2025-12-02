@@ -1,0 +1,53 @@
+{
+ "entityType": "dataSet",
+ "category": "dataSet",
+ "data": {
+  "createdAt": "2025-02-13T10:16:40.286Z",
+  "updatedAt": "2025-02-13T10:16:40.286Z",
+  "isDeleted": false,
+  "publishedAt": "0001-01-01T00:00:00Z",
+  "testedAt": "0001-01-01T00:00:00Z",
+  "entityId": "4a29b51d-2444-4c91-9e74-723c9022fa13",
+  "name": "Untitlednnn",
+  "commitId": "commit-4c5cd04d-77e3-48f3-a439-5ec9a562c281",
+  "status": "draft",
+  "lastVersion": "",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-02-13 10:16:40",
+   "timeStamp": "2025-02-13T10:16:40.285885032Z"
+  },
+  "fields": null,
+  "description": "",
+  "query": "",
+  "params": {
+   
+  },
+  "version": "draft",
+  "connectorId": "c9731bab-c878-4c8c-a86b-dd7d40b7bea1",
+  "isDemo": false,
+  "settings": {
+   "durationUnit": "m",
+   "rowLimit": 1000,
+   "durationValue": 5,
+   "cacheEnabled": true,
+   "timezone": "",
+   "dateFormat": ""
+  }
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-4c5cd04d-77e3-48f3-a439-5ec9a562c281",
+   "entityType": "dataSet",
+   "entityId": "4a29b51d-2444-4c91-9e74-723c9022fa13",
+   "entityVersion": "draft",
+   "entityNodeId": "connector",
+   "dependencyType": "connector",
+   "dependencyId": "c9731bab-c878-4c8c-a86b-dd7d40b7bea1",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-02-13T10:16:40.292408Z",
+   "updatedAt": "2025-02-13T10:16:40.292408Z"
+  }
+ ]
+}
